@@ -1,6 +1,23 @@
 {
- "updated": "2026-11-29T12:10:40+00:00",
+ "updated": "2026-11-29T12:40:46+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=587109",
+   "title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
+   "url": "https://www.freightwaves.com/news/borderlands-mexico-tariffs-squeeze-north-american-automakers-as-chinese-rivals-gain-ground",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Diesel",
+    "Tariffs"
+   ],
+   "excerpt": "Borderlands Mexico is a weekly rundown of developments in the world of United States-Mexico cross-border trucking and trade. This week in Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground; Mexico’s exports surge 30% in October; and Maersk rolls out 2%…",
+   "published": "2026-11-29T12:00:00+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=587115",
    "title": "Been a long time: Expeditors meets analysts, discloses revenue shares",
@@ -1157,22 +1174,6 @@
    ],
    "excerpt": "Despite a dip in overall cargo theft metrics during the third quarter, freight security analysts warn that criminal networks are adapting their tactics ahead of the holiday shipping rush, exploiting legitimate credentials, striking truck stops during daytime hours and targeting high-value…",
    "published": "2026-11-23T18:40:57+00:00"
-  },
-  {
-   "id": "https://www.dat.com/blog/?p=27752",
-   "title": "Dry Van Report: Large carriers are adding trucks, but only where a contract is waiting",
-   "url": "https://www.dat.com/blog/dry-van-report-large-carriers-are-adding-trucks-but-only-where-a-contract-is-waiting",
-   "source": "DAT iQ",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Diesel"
-   ],
-   "excerpt": "Dry van spot linehaul rates paid to carriers averaged $2.29 per mile last week, minus fuel, up 2.9%, or $0.06 per mile, from the week before. Rates climbed 37.5%, or $0.63 per mile, year over year and held 25.2%, or $0.46 per mile, above the nine-year seasonal average of $1.83 per mile.",
-   "published": "2026-11-23T18:22:18+00:00"
   }
  ]
 }
