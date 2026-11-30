@@ -1,6 +1,80 @@
 {
- "updated": "2026-11-30T20:02:17+00:00",
+ "updated": "2026-11-30T22:04:04+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=587245",
+   "title": "Cutting the cardboard: VC-backed Paccurate seeks packaging efficiency",
+   "url": "https://www.freightwaves.com/news/cutting-the-cardboard-vc-backed-paccurate-seeks-packaging-efficiency",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "An LTL truck being loaded efficiently has always had the element of a Jenga puzzle, with software helping to drive decisions on the best way of packing diverse shapes and weights into the available trailer space. Paccurate is a VC-funded “small but mighty” software company (by their own…",
+   "published": "2026-11-30T21:48:56+00:00"
+  },
+  {
+   "id": "https://www.dat.com/blog/?p=27775",
+   "title": "Reefer Report: Rates post biggest November gain in 11 years of data",
+   "url": "https://www.dat.com/blog/reefer-report-rates-post-biggest-november-gain-in-11-years-of-data",
+   "source": "DAT iQ",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Rates",
+    "Diesel"
+   ],
+   "excerpt": "Reefer spot linehaul rates paid to carriers averaged $2.91 per mile last week, minus fuel, up 3.4%, or $0.10 per mile, from the week before. Rates climbed 37.4%, or $0.80 per mile, year over year and held 30.6%, or $0.68 per mile, above the nine-year seasonal average of $2.23 per mile, near the top…",
+   "published": "2026-11-30T20:42:04+00:00"
+  },
+  {
+   "id": "https://www.dat.com/blog/?p=27771",
+   "title": "Flatbed Report: Farm equipment sales sit 30% below normal as harvest ends",
+   "url": "https://www.dat.com/blog/flatbed-report-farm-equipment-sales-sit-30-below-normal-as-harvest-ends",
+   "source": "DAT iQ",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Rates",
+    "Diesel"
+   ],
+   "excerpt": "Flatbed spot linehaul rates paid to carriers averaged $2.62 per mile last week, minus fuel, up 0.9%, or $0.03 per mile, from the week before. Rates climbed 31.9%, or $0.63 per mile, year over year and held 26.2%, or $0.55 per mile, above the nine-year seasonal average of $2.07 per mile, near the…",
+   "published": "2026-11-30T20:27:52+00:00"
+  },
+  {
+   "id": "https://www.dat.com/blog/?p=27768",
+   "title": "Dry Van Report: Single-family housing permits point to a softer spring",
+   "url": "https://www.dat.com/blog/dry-van-report-single-family-housing-permits-point-to-a-softer-spring",
+   "source": "DAT iQ",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Rates",
+    "Diesel"
+   ],
+   "excerpt": "Dry van spot linehaul rates paid to carriers averaged $2.40 per mile last week, minus fuel, up 5.9%, or $0.14 per mile, from the week before. Rates climbed 38.8%, or $0.67 per mile, year over year and held 28.6%, or $0.54 per mile, above the nine-year seasonal average of $1.86 per mile, near the…",
+   "published": "2026-11-30T20:12:54+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=104950",
+   "title": "Ticket cameras are spreading. Drivers could pay the price",
+   "url": "https://landline.media/ticket-cameras-are-spreading-drivers-could-pay-the-price/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "Speed cameras and red-light cameras are spreading. Some states are fighting over the rules. See where drivers face fines and where voters get a say.",
+   "published": "2026-11-30T20:10:31+00:00"
+  },
   {
    "id": "https://www.dcvelocity.com/transportation/trucking/last-mile/fareye-says-appliance-fleets-and-retailers-must-balance-black-friday-cyber-monday-deliveries",
    "title": "FarEye says appliance fleets and retailers must balance Black Friday & Cyber Monday deliveries",
@@ -1089,76 +1163,6 @@
    ],
    "excerpt": "ATA’s For-Hire Truck Tonnage Index equaled 114 in October, compared with 116.1 in September. But the index was up 1.8% year over year in both October and September.",
    "published": "2026-11-24T20:51:05+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16542703",
-   "title": "Why trucking lawsuit awards are surging despite falling crash rates",
-   "url": "https://www.ccjdigital.com/business/insurance/article/16542703/staged-crashes-and-litigation-funding-drive-trucking-verdicts-ilr-says",
-   "source": "CCJ",
-   "audience": [
-    "Broker"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "Medical referral networks, broker liability claims, anchoring tactics and a growing litigation-funding industry are pushing up truck accident awards, which have a median of $3 million across 334 cases since mid-2023, according to a report from the U.S.",
-   "published": "2026-11-24T19:35:23+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=586997",
-   "title": "J.B. Hunt urges STB to reject Union Pacific–Norfolk Southern merger",
-   "url": "https://www.freightwaves.com/news/j-b-hunt-urges-stb-to-reject-union-pacific-norfolk-southern-merger",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "J.B. Hunt Transport is urging the Surface Transportation Board to reject Union Pacific’s (NYSE: UNP ) proposed merger with Norfolk Southern (NYSE: NSC ), arguing that the deal overstates potential shipper savings and truck-to-rail growth while threatening competition and service reliability.",
-   "published": "2026-11-24T19:24:27+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=104901",
-   "title": "Did DOT flip on congestion pricing? Not so fast",
-   "url": "https://landline.media/did-dot-flip-on-congestion-pricing-not-so-fast/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "FHWA's grant pitch listed congestion pricing as eligible, then quietly deleted it. Here’s why cities shouldn't expect a dime.",
-   "published": "2026-11-24T18:59:24+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=104897",
-   "title": "Diesel tax scam rakes in millions, ends in prison time",
-   "url": "https://landline.media/diesel-tax-scam-rakes-in-millions-ends-in-prison-time/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Diesel",
-    "Fraud"
-   ],
-   "excerpt": "For more than five years, a California resident illegally sold tax-exempt diesel. The result was nearly $5 million in fraudulent profits.",
-   "published": "2026-11-24T18:57:07+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=104893",
-   "title": "Texas truck drivers could face a new round of road rules",
-   "url": "https://landline.media/texas-truck-drivers-could-face-a-new-round-of-road-rules/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "Texas truck drivers could face tougher rules on the road. Here’s what proposed bills say about CDLs, parking bans and crash recovery costs.",
-   "published": "2026-11-24T18:55:08+00:00"
   }
  ]
 }
