@@ -1,6 +1,18 @@
 {
- "updated": "2026-11-30T16:02:17+00:00",
+ "updated": "2026-11-30T16:32:04+00:00",
  "items": [
+  {
+   "id": "https://www.ccjdigital.com/16579297",
+   "title": "Tips for growing internal talent",
+   "url": "https://www.ccjdigital.com/business/workforce-development/article/16579297/fleet-employee-retention-how-talent-development-reduces-turnover",
+   "source": "CCJ",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "Employee development doesn't begin when someone is identified as a future leader, but rather the moment a new hire walks through the door. Today's workforce expects more than a paycheck. Employees want opportunities to grow, learn new skills and build meaningful careers.",
+   "published": "2026-11-30T15:57:24+00:00"
+  },
   {
    "id": "https://www.ttnews.com/articles/california-fmcsa-new-york-cdl",
    "title": "California cites New York CDL ruling in $158M FMCSA dispute",
@@ -1157,20 +1169,6 @@
    ],
    "excerpt": "The e-commerce giant released a call to action for city customers to speak out against the Delivery Protection Act, or face increased order costs of up to $5.",
    "published": "2026-11-24T14:50:45+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=586942",
-   "title": "Uber Freight makes a very public break with Gartner’s Quadrant",
-   "url": "https://www.freightwaves.com/news/uber-freight-makes-a-very-public-break-with-gartners-quadrant",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "Uber Freight’s CEO has publicly come out with the company’s decision to no longer cooperate with Gartner when the technology and management advisory company does future work on the Magic Quadrant designation for Uber Freight. Gartner’s latest interactions with Uber Freight (NYSE: UBER) over its…",
-   "published": "2026-11-24T14:50:09+00:00"
   }
  ]
 }
