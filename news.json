@@ -1,6 +1,20 @@
 {
- "updated": "2026-11-30T18:02:06+00:00",
+ "updated": "2026-11-30T18:32:10+00:00",
  "items": [
+  {
+   "id": "https://landline.media/?p=104935",
+   "title": "Denied: FMCSA again rejects prison transport company’s exemption",
+   "url": "https://landline.media/denied-fmcsa-again-rejects-prison-transport-companys-exemption/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "Truck safety groups told FMCSA to reject a prison transportation company’s hours-of-service exemption. The agency listened.",
+   "published": "2026-11-30T18:30:39+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=587175",
    "title": "US authorities crack down on $5.8B fake postal label problem",
@@ -1151,21 +1165,6 @@
    ],
    "excerpt": "The duties are expected to target economies accused of hurting American industry by subsidizing their domestic manufacturers.",
    "published": "2026-11-24T15:23:04+00:00"
-  },
-  {
-   "id": "https://www.supplychaindive.com/news/fedex-ups-upcoming-rate-hikes-what-shippers-should-know/875495/",
-   "title": "FedEx, UPS’ upcoming rate hikes: What shippers should know",
-   "url": "https://www.supplychaindive.com/news/fedex-ups-upcoming-rate-hikes-what-shippers-should-know/875495/",
-   "source": "Supply Chain Dive",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "The carriers are deploying another 5.9% average price increase, but changes under the surface could squeeze customers' budgets further, experts said.",
-   "published": "2026-11-24T15:21:00+00:00"
   }
  ]
 }
