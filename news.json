@@ -1,6 +1,87 @@
 {
- "updated": "2026-11-30T04:57:25+00:00",
+ "updated": "2026-11-30T12:16:42+00:00",
  "items": [
+  {
+   "id": "https://theloadstar.com/?p=329183",
+   "title": "OceanX: Net zero dead?; reliability sucks; forwarding M&A no ‘Kindergeburtstag’; Freightos",
+   "url": "https://theloadstar.com/oceanx-net-zero-dead-reliability-sucks-forwarding-m-freightos/",
+   "source": "The Loadstar",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "Another round of tariffs, that’s the latest pre-Christmas present we got. Nothing takes effect before late January, but it seems time to punch all key trading partners in the face before heading to deal-making around the G20 summit in that Florida Golf Club of TACO in mid-December… Never mind?…",
+   "published": "2026-11-30T11:45:01+00:00"
+  },
+  {
+   "id": "https://www.truckingdive.com/spons/preparing-your-fleet-for-el-nino-means-giving-drivers-alerts-they-can-act-o/875436/",
+   "title": "Preparing your fleet for El Niño means giving drivers alerts they can act on",
+   "url": "https://www.truckingdive.com/spons/preparing-your-fleet-for-el-nino-means-giving-drivers-alerts-they-can-act-o/875436/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "Don’t let El Niño catch your fleet off guard. Put actionable alerts in the cab.",
+   "published": "2026-11-30T10:00:00+00:00"
+  },
+  {
+   "id": "https://www.supplychaindive.com/spons/leaders-say-ai-is-making-room-for-a-new-kind-of-procurement-team/875581/",
+   "title": "Leaders say AI is making room for a new kind of procurement team",
+   "url": "https://www.supplychaindive.com/spons/leaders-say-ai-is-making-room-for-a-new-kind-of-procurement-team/875581/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "A recent survey of 150 procurement leaders explored the challenges they face and how they expect AI to change their work, roles and teams’ skill sets.",
+   "published": "2026-11-30T10:00:00+00:00"
+  },
+  {
+   "id": "https://www.ccjdigital.com/16542447",
+   "title": "Afternoon hours, not rush hour, pose peak alert risks for fleets, study finds",
+   "url": "https://www.ccjdigital.com/technology/driver-coaching-and-scorecarding/article/16542447/commercial-fleet-safety-why-midday-driving-poses-the-highest-risk",
+   "source": "CCJ",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "Drivers trigger the highest volume of serious safety alerts not during the congested morning or evening rush hours, but in the middle of the afternoon, according to Netradyne data analysis. A study of 18.3 million severe on-road alerts by artificial intelligence technology company Netradyne found…",
+   "published": "2026-11-30T09:11:00+00:00"
+  },
+  {
+   "id": "https://theloadstar.com/?p=329172",
+   "title": "DHL, K+N et al: your warehouse AI runs on chips Washington just embargoed",
+   "url": "https://theloadstar.com/dhl-kn-et-al-your-warehouse-ai-runs-on-chips-washington-just-embargoed/",
+   "source": "The Loadstar",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "Make no mistake: US export controls are creating a two-tier compute world – and global logistics operators are about to discover they have a new infrastructure fragmentation problem. The logistics industry has spent the past three years persuading itself that AI is a warehouse problem: a question…",
+   "published": "2026-11-30T08:17:44+00:00"
+  },
+  {
+   "id": "https://www.ccjdigital.com/16425435",
+   "title": "Transportation companies ramp up hiring and marketing as revenue rises",
+   "url": "https://www.ccjdigital.com/workforce/recruiting-retention/article/16425435/transportation-companies-ramp-up-hiring-and-marketing-as-revenue-rises",
+   "source": "CCJ",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "Trucking news and briefs for Monday, Nov. 30, 2026: Transportation sales and marketing investments surge Transportation and logistics companies are accelerating investments in sales and marketing to capture growth, even as internal measurement systems lag behind expansion, according to the 2026…",
+   "published": "2026-11-30T07:31:00+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=587109",
    "title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
@@ -1086,94 +1167,6 @@
    ],
    "excerpt": "LM Group News Editor Jeff Berman interviewed Marcos Carias, North American Economist, at Coface, about various trade-related topics, including: tariffs, USMCA; the impact of AI data center buildouts on trade; and USTR investigations, among other topics, in the Q&A below.",
    "published": "2026-11-23T19:42:00+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=104883",
-   "title": "One by one, non-domiciled CDL holders seek exemption",
-   "url": "https://landline.media/one-by-one-non-domiciled-cdl-holders-seek-exemption/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Rates",
-    "Regulation"
-   ],
-   "excerpt": "Nearly 200,000 non-domiciled CDL holders are being forced out of the freight market. Some of those drivers are asking for their individual cases to be reviewed.",
-   "published": "2026-11-23T19:26:16+00:00"
-  },
-  {
-   "id": "https://www.dat.com/blog/?p=27759",
-   "title": "Reefer Report: Rates climb into Thanksgiving as demand outruns trucks",
-   "url": "https://www.dat.com/blog/reefer-report-rates-climb-into-thanksgiving-as-demand-outruns-trucks",
-   "source": "DAT iQ",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Diesel"
-   ],
-   "excerpt": "Reefer spot linehaul rates paid to carriers averaged $2.84 per mile last week, minus fuel, up 3.5%, or $0.10 per mile, from the week before. Rates climbed 35.8%, or $0.75 per mile, year over year and held 27.9%, or $0.62 per mile, above the nine-year seasonal average of $2.22 per mile, near the top…",
-   "published": "2026-11-23T19:24:14+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=104879",
-   "title": "Suspended CDL, numerous violations sack Louisiana truck driver in Missouri",
-   "url": "https://landline.media/suspended-cdl-numerous-violations-sack-louisiana-truck-driver-in-missouri/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "In a two-day span, a truck driver with a suspended CDL was pulled over by the same law enforcement officer and arrested.",
-   "published": "2026-11-23T19:23:29+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=104875",
-   "title": "Get a grip: Officials approve new chain-up assistance program",
-   "url": "https://landline.media/get-a-grip-officials-approve-new-chain-up-assistance-program/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "Colorado officials say “very few” truckers know how to install tire chains in winter weather. A new program aims to give truckers a hand.",
-   "published": "2026-11-23T19:20:10+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/port-truckers-hurdles-import-record",
-   "title": "Port truckers face cargo hurdles as imports hit record",
-   "url": "https://www.ttnews.com/articles/port-truckers-hurdles-import-record",
-   "source": "Transport Topics",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Tariffs",
-    "Ports/Rail"
-   ],
-   "excerpt": "U.S. port truckers grappled with cargo fluidity issues that prevented them from taking full advantage of an ongoing surge in container volumes during October.",
-   "published": "2026-11-23T19:00:00+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16542446",
-   "title": "Cargo thieves pivot to compromised inboxes and truck stops ahead of holiday rush",
-   "url": "https://www.ccjdigital.com/technology/cybersecurity/article/16542446/freight-fraud-and-cargo-theft-shift-ahead-of-2026-peak-season",
-   "source": "CCJ",
-   "audience": [
-    "Broker"
-   ],
-   "tags": [
-    "Fraud"
-   ],
-   "excerpt": "Despite a dip in overall cargo theft metrics during the third quarter, freight security analysts warn that criminal networks are adapting their tactics ahead of the holiday shipping rush, exploiting legitimate credentials, striking truck stops during daytime hours and targeting high-value…",
-   "published": "2026-11-23T18:40:57+00:00"
   }
  ]
 }

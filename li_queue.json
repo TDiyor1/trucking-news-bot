@@ -1,4 +1,48 @@
 {
  "last_digest": "2026-11-29",
- "queue": []
+ "queue": [
+  {
+   "id": "https://theloadstar.com/?p=329172",
+   "title": "DHL, K+N et al: your warehouse AI runs on chips Washington just embargoed",
+   "url": "https://theloadstar.com/dhl-kn-et-al-your-warehouse-ai-runs-on-chips-washington-just-embargoed/",
+   "source": "The Loadstar",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "Make no mistake: US export controls are creating a two-tier compute world – and global logistics operators are about to discover they have a new infrastructure fragmentation problem. The logistics industry has spent the past three years persuading itself that AI is a warehouse problem: a question…",
+   "published": "2026-11-30T08:17:44+00:00"
+  },
+  {
+   "id": "https://www.supplychaindive.com/spons/leaders-say-ai-is-making-room-for-a-new-kind-of-procurement-team/875581/",
+   "title": "Leaders say AI is making room for a new kind of procurement team",
+   "url": "https://www.supplychaindive.com/spons/leaders-say-ai-is-making-room-for-a-new-kind-of-procurement-team/875581/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "A recent survey of 150 procurement leaders explored the challenges they face and how they expect AI to change their work, roles and teams’ skill sets.",
+   "published": "2026-11-30T10:00:00+00:00"
+  },
+  {
+   "id": "https://theloadstar.com/?p=329183",
+   "title": "OceanX: Net zero dead?; reliability sucks; forwarding M&A no ‘Kindergeburtstag’; Freightos",
+   "url": "https://theloadstar.com/oceanx-net-zero-dead-reliability-sucks-forwarding-m-freightos/",
+   "source": "The Loadstar",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "Another round of tariffs, that’s the latest pre-Christmas present we got. Nothing takes effect before late January, but it seems time to punch all key trading partners in the face before heading to deal-making around the G20 summit in that Florida Golf Club of TACO in mid-December… Never mind?…",
+   "published": "2026-11-30T11:45:01+00:00"
+  }
+ ]
 }
