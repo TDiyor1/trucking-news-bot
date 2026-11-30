@@ -1,6 +1,33 @@
 {
- "updated": "2026-11-30T19:02:20+00:00",
+ "updated": "2026-11-30T19:32:17+00:00",
  "items": [
+  {
+   "id": "https://www.dcvelocity.com/transportation/trucking/last-mile/fareye-says-appliance-fleets-and-retailers-must-balance-black-friday-cyber-monday-deliveries",
+   "title": "FarEye says appliance fleets and retailers must balance Black Friday & Cyber Monday deliveries",
+   "url": "https://www.dcvelocity.com/transportation/trucking/last-mile/fareye-says-appliance-fleets-and-retailers-must-balance-black-friday-cyber-monday-deliveries",
+   "source": "DC Velocity",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Capacity"
+   ],
+   "excerpt": "Fleets and retailers delivering bulky appliances must plan ahead of the winter peak in order to ensure they have enough trucking capacity to balance Black Friday orders with Cyber Monday orders, according to last mile management tech provider FarEye. According to FarEye, that approach is crucial…",
+   "published": "2026-11-30T19:27:07+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=104945",
+   "title": "Delaware to increase tolls at major bridge crossing",
+   "url": "https://landline.media/delaware-to-increase-tolls-at-major-bridge-crossing/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "Tolls are set to increase along a popular bridge crossing in Delaware. Find out how much they’ll go up and where those funds will go.",
+   "published": "2026-11-30T19:07:05+00:00"
+  },
   {
    "id": "https://landline.media/?p=104941",
    "title": "Imagine losing your rig over $15",
@@ -1132,38 +1159,6 @@
    "tags": [],
    "excerpt": "Texas truck drivers could face tougher rules on the road. Here’s what proposed bills say about CDLs, parking bans and crash recovery costs.",
    "published": "2026-11-24T18:55:08+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=104889",
-   "title": "Boom goes the fireworks exemptions",
-   "url": "https://landline.media/boom-goes-the-fireworks-exemptions/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "Another fireworks company has been added to the list of exemptions from hours-of-service regulations around the July 4 holiday.",
-   "published": "2026-11-24T18:49:13+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=586986",
-   "title": "SONAR PPI Outlook Holds Strong at 76 Despite Narrowing Rate Spread",
-   "url": "https://www.freightwaves.com/news/sonar-ppi-outlook-holds-strong-at-76-despite-narrowing-rate-spread",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Capacity",
-    "Ports/Rail"
-   ],
-   "excerpt": "Rail volume hit a new five-year high and the spot-to-contract spread narrowed to its closest level to breakeven since the beginning of October. Rejections jumped 91 basis points to their highest reading since late October. The three-month outlook slips a point to 76.",
-   "published": "2026-11-24T18:20:02+00:00"
   }
  ]
 }
