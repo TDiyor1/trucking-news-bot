@@ -1,6 +1,18 @@
 {
- "updated": "2026-11-30T16:32:04+00:00",
+ "updated": "2026-11-30T17:02:02+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=587175",
+   "title": "US authorities crack down on $5.8B fake postal label problem",
+   "url": "https://www.freightwaves.com/news/us-authorities-crack-down-on-5-8b-fake-postal-label-problem",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "Two logistics companies and their owner have agreed to pay $300,000 and permanently cease using the U.S. Postal Service to mail parcels to settle charges that they shipped thousands of packages with counterfeit labels, amid warnings that the agency’s enforcement program has holes.",
+   "published": "2026-11-30T16:18:16+00:00"
+  },
   {
    "id": "https://www.ccjdigital.com/16579297",
    "title": "Tips for growing internal talent",
@@ -1154,21 +1166,6 @@
    ],
    "excerpt": "The carriers are deploying another 5.9% average price increase, but changes under the surface could squeeze customers' budgets further, experts said.",
    "published": "2026-11-24T15:21:00+00:00"
-  },
-  {
-   "id": "https://www.supplychaindive.com/news/amazon-enlists-customers-in-fight-against-nyc-delivery-worker-bill/875500/",
-   "title": "Amazon enlists customers in fight against NYC delivery worker bill",
-   "url": "https://www.supplychaindive.com/news/amazon-enlists-customers-in-fight-against-nyc-delivery-worker-bill/875500/",
-   "source": "Supply Chain Dive",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "The e-commerce giant released a call to action for city customers to speak out against the Delivery Protection Act, or face increased order costs of up to $5.",
-   "published": "2026-11-24T14:50:45+00:00"
   }
  ]
 }
