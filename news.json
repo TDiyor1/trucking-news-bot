@@ -1,6 +1,184 @@
 {
- "updated": "2026-11-30T12:16:42+00:00",
+ "updated": "2026-11-30T16:02:17+00:00",
  "items": [
+  {
+   "id": "https://www.ttnews.com/articles/california-fmcsa-new-york-cdl",
+   "title": "California cites New York CDL ruling in $158M FMCSA dispute",
+   "url": "https://www.ttnews.com/articles/california-fmcsa-new-york-cdl",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "California made its request the same day the U.S. Court of Appeals for the Second Circuit sided with New York in its challenge to FMCSA’s withholding of funds.",
+   "published": "2026-11-30T15:44:17+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587153",
+   "title": "Trump administration proposes fresh tariffs of up to 35% on 14 countries",
+   "url": "https://www.freightwaves.com/news/trump-administration-proposes-fresh-tariffs-of-up-to-35-on-14-countries",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "The Trump administration is proposing new tariffs of up to 35% on imports from 14 countries, including major manufacturing hubs such as China, the European Union, Vietnam and India. The Office of the United States Trade Representative (USTR) announced Wednesday that it had determined manufacturing…",
+   "published": "2026-11-30T15:17:47+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/vinfast-buys-mexico-plant",
+   "title": "VinFast buys Mercedes, Nissan’s Mexico plant for $370M",
+   "url": "https://www.ttnews.com/articles/vinfast-buys-mexico-plant",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs",
+    "Capacity"
+   ],
+   "excerpt": "The deal will give VinFast a factory in Aguascalientes with a capacity to make 200,000 vehicles annually, the company said Nov. 30.",
+   "published": "2026-11-30T15:15:53+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/oregon-weigh-station-stings",
+   "title": "Oregon weigh station stings uncover 500 violations",
+   "url": "https://www.ttnews.com/articles/oregon-weigh-station-stings",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "From Oct. 4 to Nov. 6, Oregon Department of Transportation enlisted law enforcement in three operations targeting truckers who bypass mandatory weigh stations.",
+   "published": "2026-11-30T15:05:28+00:00"
+  },
+  {
+   "id": "https://www.logisticsmgmt.com/article/intermodal_volumes_enter_home_stretch_of_2026_in_strong_shape_reports_iana",
+   "title": "Intermodal volumes enter home stretch of 2026 in strong shape, reports IANA",
+   "url": "https://www.logisticsmgmt.com/article/intermodal_volumes_enter_home_stretch_of_2026_in_strong_shape_reports_iana",
+   "source": "Logistics Management",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "October intermodal volumes continued to remain on strong growth track in October, according to data provided to LM by the Intermodal Association of North America (IANA). Total October volume, at 1,721,053 units, posted a 6.4% annual gain, slightly above September’s 6.1% annual increase, and also…",
+   "published": "2026-11-30T15:02:00+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/trailer-lease-fraud-trucking",
+   "title": "Perspective: Trailer lease fraud is a problem for trucking",
+   "url": "https://www.ttnews.com/articles/trailer-lease-fraud-trucking",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Fraud"
+   ],
+   "excerpt": "A scheme known as “double trailer leasing” has escalated in recent months, targeting owner-operators looking for quick access to equipment, writes Premier Trailer Leasing's Sarah Bradbury.",
+   "published": "2026-11-30T15:00:00+00:00"
+  },
+  {
+   "id": "https://www.truckingdive.com/news/commercial-auto-insurance-rates-spike-in-some-areas/875565/",
+   "title": "Commercial auto insurance rates spike in some areas",
+   "url": "https://www.truckingdive.com/news/commercial-auto-insurance-rates-spike-in-some-areas/875565/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "Truckers are facing increased costs, but higher rates can still make hauling freight make sense for businesses.",
+   "published": "2026-11-30T14:49:00+00:00"
+  },
+  {
+   "id": "https://www.truckingdive.com/news/phone-based-payments-platform-adds-refuel-to-its-mix/875724/",
+   "title": "Phone-based payments platform adds Refuel to its mix",
+   "url": "https://www.truckingdive.com/news/phone-based-payments-platform-adds-refuel-to-its-mix/875724/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "Piston's cardless system for fuel now includes another gas station's network — involving 246 locations in the South.",
+   "published": "2026-11-30T14:48:00+00:00"
+  },
+  {
+   "id": "https://www.truckingdive.com/news/idaho-transportation-department-picks-quarterhill-for-18m-project/874917/",
+   "title": "Idaho Transportation Department picks Quarterhill for $1.8M project",
+   "url": "https://www.truckingdive.com/news/idaho-transportation-department-picks-quarterhill-for-18m-project/874917/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "The contract includes support for commercial vehicle screening systems, such as weigh-in-motion technology and enforcement cameras.",
+   "published": "2026-11-30T14:48:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587148",
+   "title": "Hormuz crisis pushes container shipping spot rates up 300% to US West Coast",
+   "url": "https://www.freightwaves.com/news/hormuz-crisis-pushes-container-shipping-spot-rates-up-300-to-us-west-coast",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Rates",
+    "Ports/Rail"
+   ],
+   "excerpt": "Spot ocean container rates on Asia–United States and Asia– Europe routes are moving in opposite directions, and the gap in how much shippers pay remains substantial. “There are contrasting fortunes across Far East fronthauls into Europe and the U.S.” said Xeneta Chief Analyst Peter Sand, “but the…",
+   "published": "2026-11-30T14:47:47+00:00"
+  },
+  {
+   "id": "https://www.logisticsmgmt.com/article/happy_returns_survey_finds_that_retailers_expect_19_of_2026_holiday_sales_to_come_back_as_returns",
+   "title": "Happy Returns survey finds that retailers expect 19% of 2026 holiday sales to come back as returns",
+   "url": "https://www.logisticsmgmt.com/article/happy_returns_survey_finds_that_retailers_expect_19_of_2026_holiday_sales_to_come_back_as_returns",
+   "source": "Logistics Management",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Rates",
+    "Fraud"
+   ],
+   "excerpt": "Retailers expect 19% of their holiday sales to be returned this year, and 69% anticipate more return fraud during the season, according to Happy Returns’ Returns Happen 2026 report. Shoppers surveyed expect to make 47% of their holiday purchases online, up from 43% in last year’s survey.",
+   "published": "2026-11-30T14:25:00+00:00"
+  },
+  {
+   "id": "https://www.freightcaviar.com/stories/rxo-rejects-ch-robinson-again",
+   "title": "🎣 RXO Rejected C.H. Robinson Twice",
+   "url": "https://www.freightcaviar.com/stories/rxo-rejects-ch-robinson-again",
+   "source": "Freight Caviar",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Capacity"
+   ],
+   "excerpt": "C.H. Robinson’s SEC filing reveals the bargaining behind the deal and RXO’s forecast for capacity, demand, and profits.",
+   "published": "2026-11-30T13:55:00+00:00"
+  },
   {
    "id": "https://theloadstar.com/?p=329183",
    "title": "OceanX: Net zero dead?; reliability sucks; forwarding M&A no ‘Kindergeburtstag’; Freightos",
@@ -993,180 +1171,6 @@
    "tags": [],
    "excerpt": "Uber Freight’s CEO has publicly come out with the company’s decision to no longer cooperate with Gartner when the technology and management advisory company does future work on the Magic Quadrant designation for Uber Freight. Gartner’s latest interactions with Uber Freight (NYSE: UBER) over its…",
    "published": "2026-11-24T14:50:09+00:00"
-  },
-  {
-   "id": "https://www.logisticsmgmt.com/article/u.s_logistics_real_estate_market_sees_sustained_demand_as_vacancy_rates_tighten_reports_prologis",
-   "title": "U.S. logistics real estate market sees sustained demand as vacancy rates tighten, reports Prologis",
-   "url": "https://www.logisticsmgmt.com/article/u.s_logistics_real_estate_market_sees_sustained_demand_as_vacancy_rates_tighten_reports_prologis",
-   "source": "Logistics Management",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "United States logistics real estate market activity is continuing to see strong traction, which continues to reflect health the healthy flow of goods. That was a key theme in the new edition of the Industrial Business Indicator (IBI), which was recently issued by San Francisco-based real estate…",
-   "published": "2026-11-24T14:12:00+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/americas-car-mart-chapter-11",
-   "title": "Subprime auto dealer America’s Car-Mart files for Chapter 11",
-   "url": "https://www.ttnews.com/articles/americas-car-mart-chapter-11",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Capacity"
-   ],
-   "excerpt": "The company has struggled to emerge from its performance rut, constrained by reduced inventory and limited capacity to write new loans.",
-   "published": "2026-11-24T14:09:13+00:00"
-  },
-  {
-   "id": "https://www.truckingdive.com/news/alabama-trucking-association-names-interim-president/875418/",
-   "title": "Alabama Trucking Association names interim president",
-   "url": "https://www.truckingdive.com/news/alabama-trucking-association-names-interim-president/875418/",
-   "source": "Trucking Dive",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "Former board chairman Chris Cooper will lead the state organization beginning Dec. 1.",
-   "published": "2026-11-24T14:02:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=586469",
-   "title": "Why Air Cargo Rates Rose in 2026 and What Comes Next",
-   "url": "https://www.freightwaves.com/news/why-air-cargo-rates-rose-in-2026-and-what-comes-next",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Rates",
-    "Capacity"
-   ],
-   "excerpt": "Rates, capacity, earnings and the supply chain risks shaping air cargo into 2027 A review of 2026 air cargo demand, rates and capacity, carrier and forwarder earnings, and how much slack the system has left, using SONAR data. EXECUTIVE SUMMARY Air cargo entered 2026 expecting lower rates and got…",
-   "published": "2026-11-24T13:49:23+00:00"
-  },
-  {
-   "id": "https://theloadstar.com/?p=328952",
-   "title": "AI pulls logistics 3 ways – sell-off and rebound show selective rotation",
-   "url": "https://theloadstar.com/ai-pulls-logistics-3-ways-sell-off-and-rebound-show-selective-rotation/",
-   "source": "The Loadstar",
-   "audience": [
-    "Broker"
-   ],
-   "tags": [
-    "Tech"
-   ],
-   "excerpt": "For much of the past year AI looked like the only trade in town, taking more than four-fifths of US venture capital deal value through September and about a fifth of corporate debt issuance, although the average S&P 500 stock kept pace with the headline index, which the AI giants dominate.",
-   "published": "2026-11-24T11:56:21+00:00"
-  },
-  {
-   "id": "https://theloadstar.com/?p=328953",
-   "title": "Port of Manzanillo gears up for expansion as box traffic grows",
-   "url": "https://theloadstar.com/port-of-manzanillo-gears-up-for-expansion-as-box-traffic-grows/",
-   "source": "The Loadstar",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Tariffs",
-    "Capacity",
-    "Ports/Rail"
-   ],
-   "excerpt": "Mexico’s premier Pacific gateway is moving closer to a massive expansion after the national environmental agency gave its conditional approval for the first phase of the Puerto Nuevo Manzanillo project. This is a M$118.39bn (US$6.26bn) initiative to boost the port’s operating area from 450ha to…",
-   "published": "2026-11-24T11:10:53+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=586953",
-   "title": "Port of Oakland charging up 300 Tesla Semi trucks for zero-emission freight corridor",
-   "url": "https://www.freightwaves.com/news/port-of-oakland-buying-300-tesla-semi-trucks-for-zero-emission-freight-corridor",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tech",
-    "Ports/Rail"
-   ],
-   "excerpt": "The Port of Oakland and heavy-duty charging provider WattEV have opened a public electric truck charging depot, pairing new infrastructure with a planned purchase of 300 Tesla Semis to expand zero-emission freight service across Northern California and beyond.",
-   "published": "2026-11-24T11:05:00+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16542301",
-   "title": "Connected tech shifts trucking maintenance from reactive fixes to planned service",
-   "url": "https://www.ccjdigital.com/maintenance/service-and-repair/article/16542301/connected-fleet-tech-cutting-truck-downtime-maintenance-costs",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "Trucking fleets face mounting pressure to minimize unexpected breakdowns and control rising maintenance expenses, and truck and engine OEMs have taken note. Real-time engine telemetry, predictive analytics and over-the-air software updates have shifted fleet maintenance from reactive repairs to…",
-   "published": "2026-11-24T07:46:00+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16542569",
-   "title": "Driveline recall hits Volvo, Mack trucks",
-   "url": "https://www.ccjdigital.com/maintenance/article/16542569/driveline-recall-hits-volvo-mack-trucks",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "Trucking news and briefs for Tuesday, Nov. 24, 2026: Mack, Volvo join driveline recall Volvo Trucks North America and Mack Trucks are the latest truck makers to recall trucks due to an issue with Cummins-Meritor drivelines, joining Daimler Trucks North America and Paccar, which recalled nearly…",
-   "published": "2026-11-24T06:34:00+00:00"
-  },
-  {
-   "id": "https://joc.com/article/author-of-ballot-measure-hails-job-protections-for-la-port-workers-6328260",
-   "title": "Author of ballot measure hails job protections for LA port workers",
-   "url": "https://joc.com/article/author-of-ballot-measure-hails-job-protections-for-la-port-workers-6328260",
-   "source": "JOC",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "Measure PRT, approved overwhelmingly by voters on Nov. 3, will impact how the Los Angeles Harbor Department assesses the impact of marine terminal development projects on workers' jobs.",
-   "published": "2026-11-23T21:31:14+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16542500",
-   "title": "Five petitions to FMCSA to allow non-domiciled CDL renewals",
-   "url": "https://www.ccjdigital.com/regulations/article/16542500/five-petitions-to-fmcsa-to-allow-nondomiciled-cdl-renewals",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "The Federal Motor Carrier Safety Administration is requesting public feedback on requests from four individuals seeking to have their non-domiciled CDLs renewed or reinstated, and another requesting relief for certain classifications of immigrants. Each of the applicants’ situations vary due to…",
-   "published": "2026-11-23T20:03:49+00:00"
-  },
-  {
-   "id": "https://www.logisticsmgmt.com/article/qa_marcos_carias_north_american_economist_at_coface",
-   "title": "Q&A: Marcos Carias, North American Economist, at Coface",
-   "url": "https://www.logisticsmgmt.com/article/qa_marcos_carias_north_american_economist_at_coface",
-   "source": "Logistics Management",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Tariffs",
-    "Tech"
-   ],
-   "excerpt": "LM Group News Editor Jeff Berman interviewed Marcos Carias, North American Economist, at Coface, about various trade-related topics, including: tariffs, USMCA; the impact of AI data center buildouts on trade; and USTR investigations, among other topics, in the Q&A below.",
-   "published": "2026-11-23T19:42:00+00:00"
   }
  ]
 }
