@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:58:11+00:00",
+ "updated": "2026-12-01T20:28:12+00:00",
  "items": [
   {
    "id": "https://landline.media/?p=104968",
@@ -27,6 +27,18 @@
    "tags": [],
    "excerpt": "Park Graph, a new truck parking service, says lot owners keep more of every booking. Could that mean cheaper parking for you? Here's how it works.",
    "published": "2026-12-01T19:40:16+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587341",
+   "title": "FedEx orders 16 Boeing 777 freighter aircraft to replace MD-11s",
+   "url": "https://www.freightwaves.com/news/fedex-orders-16-large-777-freighter-aircraft-from-boeing",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "FedEx Corp. is the first integrated express carrier to commit to a next-generation widebody freighter aircraft, announcing on Tuesday that it has signed an agreement with Boeing to purchase eight current-model 777 cargo jets and eight 777-8s over the next seven years.",
+   "published": "2026-12-01T19:26:49+00:00"
   },
   {
    "id": "https://landline.media/?p=104958",
@@ -131,6 +143,20 @@
    "published": "2026-12-01T17:00:00+00:00"
   },
   {
+   "id": "https://www.logisticsmgmt.com/article/national_diesel_average_declines_for_fifth_consecutive_week_reports_eia",
+   "title": "National diesel average declines, for fifth consecutive week, reports EIA",
+   "url": "https://www.logisticsmgmt.com/article/national_diesel_average_declines_for_fifth_consecutive_week_reports_eia",
+   "source": "Logistics Management",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Diesel"
+   ],
+   "excerpt": "The national average price per gallon of diesel gasoline declined for the fifth consecutive week, according to data issued today by the Department of Energy’s Energy Information Administration (EIA). For the week of November 30, the national average price per gallon, at $5.474, saw a $0.221-cent…",
+   "published": "2026-12-01T16:26:00+00:00"
+  },
+  {
    "id": "https://www.freightwaves.com/?p=587304",
    "title": "U.S. manufacturing sees 11th month of expansion; 55.4 PMI beats consensus",
    "url": "https://www.freightwaves.com/news/manufacturing-activity-logs-11th-month-of-expansion-55-4-beats-consensus",
@@ -204,6 +230,23 @@
    ],
    "excerpt": "Accepted truckload volume and rail volume fell sharply to their lowest readings of 2026 as shippers curtailed activity for the Thanksgiving holiday; spot rates climbed to $3.72, their highest level since early July, as carrier availability also shrank during the break and pushed up pricing on loads…",
    "published": "2026-12-01T15:23:57+00:00"
+  },
+  {
+   "id": "https://www.logisticsmgmt.com/article/2026_the_year_uncertainty_became_the_new_operating_reality",
+   "title": "2026: The year uncertainty became the new operating reality.",
+   "url": "https://www.logisticsmgmt.com/article/2026_the_year_uncertainty_became_the_new_operating_reality",
+   "source": "Logistics Management",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Capacity",
+    "Ports/Rail"
+   ],
+   "excerpt": "If there’s one thing we’ve learned over the past few years, it’s that logistics management professionals have become remarkably good at dealing with the unexpected. Step back, take a breath, and think about what we’ve just experienced. We've navigated a global pandemic, historic port congestion,…",
+   "published": "2026-12-01T15:15:00+00:00"
   },
   {
    "id": "https://www.freightwaves.com/?p=587281",
@@ -1102,55 +1145,6 @@
    "tags": [],
    "excerpt": "Trailer demand stayed strong in October, with both FTR and ACT Research reporting strong order activity that indicates pent-up replacement demand and rising backlogs. FTR’s October data shows net orders of 38,385 units, an 11% decline from September but a 142% jump from a year earlier.",
    "published": "2026-11-25T23:02:27+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16542161",
-   "title": "Capacity attrition lifts Q3 freight rates as carriers hold the line on fleet growth",
-   "url": "https://www.ccjdigital.com/economic-trends/freight-demand/article/16542161/2027-freight-rate-outlook-trucking-leaders-cite-supply-squeeze",
-   "source": "CCJ",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Capacity",
-    "Ports/Rail"
-   ],
-   "excerpt": "Publicly traded trucking executives told Wall Street analysts during third-quarter earnings calls that a long-awaited freight recovery is taking hold but is driven not by a surge in consumer or industrial demand, but by a sustained contraction in available trucks and drivers.",
-   "published": "2026-11-25T23:00:00+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16425093",
-   "title": "Autonomous trucking’s best-ever business case is less than 2 years away, report finds",
-   "url": "https://www.ccjdigital.com/equipment-controls/autonomous/article/16425093/autonomous-trucking-cost-parity-projected-for-2028",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Tech"
-   ],
-   "excerpt": "The economic tipping point for driverless freight might be closer than you think. Autonomous trucking is projected to reach cost parity with conventional human-driven rigs at roughly $2.60 per mile around 2028 in the U.S., according to according to Kearney and MIT Mobility Initiative projections.…",
-   "published": "2026-11-25T23:00:00+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16542717",
-   "title": "5 metrics auto transport businesses should be watching",
-   "url": "https://www.ccjdigital.com/business/growth-strategies/article/16542717/5-auto-transport-metrics-to-track-for-better-lane-profitability",
-   "source": "CCJ",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Diesel",
-    "Capacity"
-   ],
-   "excerpt": "Every completed auto transport load generates data on rates, mileage, fuel, routes and performance. But a single load rarely tells you much on its own. The value comes from looking at data over time, where patterns emerge that affect profitability, capacity and efficiency.",
-   "published": "2026-11-25T19:40:00+00:00"
   }
  ]
 }
