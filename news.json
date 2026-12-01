@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-01T16:57:54+00:00",
+ "updated": "2026-12-01T17:27:57+00:00",
  "items": [
+  {
+   "id": "https://www.ttnews.com/articles/augment-raises-100m-logistics",
+   "title": "Augment raises $100 million for logistics AI software",
+   "url": "https://www.ttnews.com/articles/augment-raises-100m-logistics",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "Augment said it raised $100 million to expand its business and develop software that logistics companies use to book loads and track shipments.",
+   "published": "2026-12-01T17:15:00+00:00"
+  },
   {
    "id": "https://www.ttnews.com/articles/edge-topkit-maximizes-fuel-efficiency",
    "title": "Edge Topkit+® maximizes fuel efficiency",
@@ -1140,21 +1154,6 @@
    ],
    "excerpt": "Container spot rates from Asia to the United States are easing after months of elevated pricing . SONAR data contributor Freightos (NASDAQ: CRGO ) showed Asia–U.S. West Coast prices down 6% this past week to $7,985 per forty-foot container. Asia–U.S. East Coast prices held level at $9,854 per FEU.…",
    "published": "2026-11-25T17:18:32+00:00"
-  },
-  {
-   "id": "https://www.dcvelocity.com/supply-chain/other-services/green-logistics/dual-fuel-fleet-set-to-meet-20-of-liner-energy-demand-by-2030",
-   "title": "Dual-fuel fleet set to meet 20% of liner energy demand by 2030",
-   "url": "https://www.dcvelocity.com/supply-chain/other-services/green-logistics/dual-fuel-fleet-set-to-meet-20-of-liner-energy-demand-by-2030",
-   "source": "DC Velocity",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "By around 2030, ships already operating or on order that are capable of using renewable marine fuels are expected to account for more than 20% of liner shipping’s total energy demand, demonstrating the scale of potential demand for renewable fuels, according to the World Shipping Council (WSC).…",
-   "published": "2026-11-25T17:16:25+00:00"
   }
  ]
 }
