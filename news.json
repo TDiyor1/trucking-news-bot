@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-01T20:58:13+00:00",
+ "updated": "2026-12-01T20:58:30+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=587361",
+   "title": "More than a third of Port of Long Beach import containers wait 9 days or more for rail",
+   "url": "https://www.freightwaves.com/news/more-than-a-third-of-port-of-long-beach-import-containers-wait-9-days-or-more-for-rail",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "Is it time to cancel Christmas? More than a third of rail-bound containers entering the busiest U.S import gateway sit for 9 or more days before getting a lift inland. On Nov. 30, 38.3% of import boxes waiting for on-dock trains at Los Angeles had sat 9+ days, against 35.9% as of Dec.",
+   "published": "2026-12-01T20:38:55+00:00"
+  },
   {
    "id": "https://landline.media/?p=104974",
    "title": "Is trucking oversight failing? Senator wants answers",
@@ -1134,20 +1148,6 @@
    ],
    "excerpt": "FedEx ( CCJ Top 250 , No. 1) is preparing for what it calls its smartest peak holiday season yet, combining its global industrial network with digital intelligence, artificial intelligence and predictive analytics for greater transparency and control over their shipments.",
    "published": "2026-11-26T06:37:00+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16543024",
-   "title": "Truck tonnage dipped in October but remains up for the year",
-   "url": "https://www.ccjdigital.com/economic-trends/article/16543024/truck-tonnage-dipped-in-october-but-remains-up-for-the-year",
-   "source": "CCJ",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "Trucking news and briefs for Thursday, Nov. 26, 2026: Tonnage dipped in October from September but remained up y/y Trucking activity in the United States declined by 1.8% in October after gaining 2.7% in September, according to the American Trucking Associations’ advanced seasonally adjusted…",
-   "published": "2026-11-26T06:30:00+00:00"
   }
  ]
 }
