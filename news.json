@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:27:52+00:00",
+ "updated": "2026-12-01T16:57:54+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/edge-topkit-maximizes-fuel-efficiency",
@@ -14,6 +14,18 @@
    ],
    "excerpt": "With diesel near $6 a gallon, fuel has become the cost fleets can least afford to ignore.&nbsp;The next-generation EDGE TOPKIT+® from TRANSTEX meets it head-on: a proven 4.4% fuel savings, a stronger and simpler design, and a lifetime warranty.",
    "published": "2026-12-01T17:00:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587304",
+   "title": "U.S. manufacturing sees 11th month of expansion; 55.4 PMI beats consensus",
+   "url": "https://www.freightwaves.com/news/manufacturing-activity-logs-11th-month-of-expansion-55-4-beats-consensus",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "U.S. manufacturing activity expanded for an 11th straight month in November, according to a survey of manufacturing supply executives released Tuesday. Despite cost pressures , respondents returned positive readings for all five key subindexes. The Institute for Supply Management’s Manufacturing…",
+   "published": "2026-12-01T16:25:09+00:00"
   },
   {
    "id": "https://www.truckingdive.com/news/wattev-opens-charging-station-at-port-of-oakland/875681/",
@@ -1143,23 +1155,6 @@
    ],
    "excerpt": "By around 2030, ships already operating or on order that are capable of using renewable marine fuels are expected to account for more than 20% of liner shipping’s total energy demand, demonstrating the scale of potential demand for renewable fuels, according to the World Shipping Council (WSC).…",
    "published": "2026-11-25T17:16:25+00:00"
-  },
-  {
-   "id": "https://www.supplychaindive.com/news/us-readies-tariffs-over-manufacturing-capacity-production-concerns/875639/",
-   "title": "US readies tariffs over manufacturing capacity, production concerns",
-   "url": "https://www.supplychaindive.com/news/us-readies-tariffs-over-manufacturing-capacity-production-concerns/875639/",
-   "source": "Supply Chain Dive",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs",
-    "Capacity"
-   ],
-   "excerpt": "The proposed levies, ranging from 15% to 35%, target goods from China, the European Union and 12 other partners following a Section 301 probe earlier this year.",
-   "published": "2026-11-25T16:34:26+00:00"
   }
  ]
 }
