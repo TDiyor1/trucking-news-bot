@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-01T21:58:15+00:00",
+ "updated": "2026-12-01T22:28:21+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=587383",
+   "title": "Bonds to buy RXO ready to roll at C.H. Robinson; ratings agencies check in",
+   "url": "https://www.freightwaves.com/news/bonds-to-buy-rxo-ready-to-roll-at-c-h-robinson-ratings-agencies-check-in",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "C.H. Robinson is on the verge of its $3 billion debt offering to finance the acquisition of RXO, with the two key bond ratings agencies holding the company’s ratings where they were prior to the announcement of the deal. However, the actions taken Monday by S&P Global Ratings and Moody’s do…",
+   "published": "2026-12-01T21:45:46+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=587361",
    "title": "More than a third of Port of Long Beach import containers wait 9 days or more for rail",
@@ -1134,20 +1148,6 @@
    ],
    "excerpt": "After a spell in the doldrums, the US warehousing sector has caught a fresh tailwind – with AI a key factor, promising lasting demand. And Prologis is in expansion mode: the logistics real estate powerhouse is set to break ground on a 1m sq ft warehouse in the Chicago area, a single-storey,…",
    "published": "2026-11-26T11:39:43+00:00"
-  },
-  {
-   "id": "https://theloadstar.com/?p=329062",
-   "title": "The quiet merger: BNSF & JB Hunt build their case, one container at a time",
-   "url": "https://theloadstar.com/the-quiet-merger-bnsf-jb-hunt-build-their-case-one-container-at-a-time/",
-   "source": "The Loadstar",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "The proposed UP-NS combination was supposed to demonstrate why a transcontinental railroad was necessary. Instead, it has accelerated the creation of something that may prove it isn’t. In early March, I argued that the proposed Union Pacific-Norfolk Southern merger was forcing CSX and BNSF into…",
-   "published": "2026-11-26T11:38:09+00:00"
   }
  ]
 }
