@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T20:58:30+00:00",
+ "updated": "2026-12-01T21:28:17+00:00",
  "items": [
   {
    "id": "https://www.freightwaves.com/?p=587361",
@@ -84,6 +84,20 @@
    ],
    "excerpt": "Technically, the freight market remains in an upcycle, but fragility could make it one of the most short-lived.",
    "published": "2026-12-01T19:17:45+00:00"
+  },
+  {
+   "id": "https://www.dcvelocity.com/editorial/featured/augment-raises-100m-in-series-b-funding",
+   "title": "Augment raises $100M in series B funding",
+   "url": "https://www.dcvelocity.com/editorial/featured/augment-raises-100m-in-series-b-funding",
+   "source": "DC Velocity",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "San Francisco-based AI company Augment has raised $100 million in Series B funding, bringing the start-up’s total funding to $210 million, the company said Tuesday. The supply chain-focused AI company offers an agentic AI teammate called Augie to help clients execute complex supply chain workflows.…",
+   "published": "2026-12-01T18:31:05+00:00"
   },
   {
    "id": "https://joc.com/article/fuel-benchmarker-breakthrough-acquires-maritime-data-provider-6333142",
@@ -1134,20 +1148,6 @@
    ],
    "excerpt": "The proposed UP-NS combination was supposed to demonstrate why a transcontinental railroad was necessary. Instead, it has accelerated the creation of something that may prove it isn’t. In early March, I argued that the proposed Union Pacific-Norfolk Southern merger was forcing CSX and BNSF into…",
    "published": "2026-11-26T11:38:09+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16424915",
-   "title": "FedEx deploys AI, robotics and security upgrades for peak season",
-   "url": "https://www.ccjdigital.com/technology/artificial-intelligence/article/16424915/fedex-preps-smart-peak-season-with-ai-and-new-tracking-tools",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Tech"
-   ],
-   "excerpt": "FedEx ( CCJ Top 250 , No. 1) is preparing for what it calls its smartest peak holiday season yet, combining its global industrial network with digital intelligence, artificial intelligence and predictive analytics for greater transparency and control over their shipments.",
-   "published": "2026-11-26T06:37:00+00:00"
   }
  ]
 }
