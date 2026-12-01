@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-01T20:28:12+00:00",
+ "updated": "2026-12-01T20:58:13+00:00",
  "items": [
+  {
+   "id": "https://landline.media/?p=104974",
+   "title": "Is trucking oversight failing? Senator wants answers",
+   "url": "https://landline.media/is-trucking-oversight-failing-senator-wants-answers/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Fraud"
+   ],
+   "excerpt": "A string of recent reports has highlighted fraud and its connection to the trucking industry. Now, one Senator is sounding the alarm.",
+   "published": "2026-12-01T20:29:41+00:00"
+  },
   {
    "id": "https://landline.media/?p=104968",
    "title": "Dec. 11 highway bill deadline looms. What does it mean?",
@@ -1133,18 +1148,6 @@
    "tags": [],
    "excerpt": "Trucking news and briefs for Thursday, Nov. 26, 2026: Tonnage dipped in October from September but remained up y/y Trucking activity in the United States declined by 1.8% in October after gaining 2.7% in September, according to the American Trucking Associations’ advanced seasonally adjusted…",
    "published": "2026-11-26T06:30:00+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16542516",
-   "title": "Pent-up demand is driving trailer orders",
-   "url": "https://www.ccjdigital.com/economic-trends/article/16542516/trailer-orders-stay-strong-as-backlogs-build",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "Trailer demand stayed strong in October, with both FTR and ACT Research reporting strong order activity that indicates pent-up replacement demand and rising backlogs. FTR’s October data shows net orders of 38,385 units, an 11% decline from September but a 142% jump from a year earlier.",
-   "published": "2026-11-25T23:02:27+00:00"
   }
  ]
 }
