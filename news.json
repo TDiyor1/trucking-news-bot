@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-01T17:27:57+00:00",
+ "updated": "2026-12-01T17:58:00+00:00",
  "items": [
+  {
+   "id": "https://www.dcvelocity.com/finance-strategy/procurement/gartner-survey-finds-low-value-of-ai-in-procurement",
+   "title": "Gartner survey finds low value of AI in procurement",
+   "url": "https://www.dcvelocity.com/finance-strategy/procurement/gartner-survey-finds-low-value-of-ai-in-procurement",
+   "source": "DC Velocity",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "AI is delivering less value in purchasing costs and commercial outcomes than in other key business areas, according to a Gartner survey of chief procurement officers (CPOs). By the numbers, only 23% of CPOs reported “very high value” from AI in purchasing costs and commercial outcomes, compared…",
+   "published": "2026-12-01T17:38:43+00:00"
+  },
+  {
+   "id": "https://www.dcvelocity.com/logistics/warehousing/warehouse-utilization-drops-to-10-month-low-but-prices-stay-high",
+   "title": "Warehouse utilization drops to 10-month low, but prices stay high",
+   "url": "https://www.dcvelocity.com/logistics/warehousing/warehouse-utilization-drops-to-10-month-low-but-prices-stay-high",
+   "source": "DC Velocity",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "A measure of warehouse utilization fell to a 10-month low in October, yet available space kept shrinking and warehousing prices jumped 7.2 points, according to the storage trailer rental network company Warehouse on Wheels (WOW). Warehouses across the U.S.",
+   "published": "2026-12-01T17:30:52+00:00"
+  },
   {
    "id": "https://www.ttnews.com/articles/augment-raises-100m-logistics",
    "title": "Augment raises $100 million for logistics AI software",
@@ -14,6 +43,21 @@
    ],
    "excerpt": "Augment said it raised $100 million to expand its business and develop software that logistics companies use to book loads and track shipments.",
    "published": "2026-12-01T17:15:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587317",
+   "title": "Freight distress hits Texas as bankruptcies, layoffs mount",
+   "url": "https://www.freightwaves.com/news/freight-distress-hits-texas-as-bankruptcies-layoffs-mount",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Capacity"
+   ],
+   "excerpt": "Financial distress continues to ripple through the U.S. trucking and logistics industry, with six transportation-related companies filing for bankruptcy in recent months and logistics providers announcing hundreds of job cuts in Texas amid the holiday season .",
+   "published": "2026-12-01T17:10:35+00:00"
   },
   {
    "id": "https://www.ttnews.com/articles/edge-topkit-maximizes-fuel-efficiency",
@@ -1108,52 +1152,6 @@
    ],
    "excerpt": "Regulators need a third-party certification process for electronic logging devices as part of their crackdown on trucking fraud, a step recommended by the American Trucking Associations.",
    "published": "2026-11-25T18:40:15+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=104907",
-   "title": "Autonomous trucks are hitting the road. Are the laws ready?",
-   "url": "https://landline.media/autonomous-trucks-are-hitting-the-road-are-the-laws-ready/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Tech"
-   ],
-   "excerpt": "Autonomous trucks are raising tough questions about road safety, trucking jobs and who takes responsibility. States are weighing new rules.",
-   "published": "2026-11-25T18:17:54+00:00"
-  },
-  {
-   "id": "https://www.dcvelocity.com/technology/artificial-intelligence/tech-funding-will-rise-in-2027-but-ai-investors-will-demand-measurable-savings",
-   "title": "Tech funding will rise in 2027, but AI investors will demand measurable savings",
-   "url": "https://www.dcvelocity.com/technology/artificial-intelligence/tech-funding-will-rise-in-2027-but-ai-investors-will-demand-measurable-savings",
-   "source": "DC Velocity",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Rates",
-    "Tech",
-    "Ports/Rail"
-   ],
-   "excerpt": "Dealmaking in logistics technology surged in 2026 and funding is on course to rise, but a softer 2027 freight market will reward only the artificial intelligence (AI) that is embedded in clear workflows and delivers measurable savings, according to a report from Norwegian logistics AI company Deep…",
-   "published": "2026-11-25T17:20:58+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587075",
-   "title": "Asia-US West Coast container spot rates fall below $8,000 as US avoids LA-Long Beach port strike",
-   "url": "https://www.freightwaves.com/news/asia-us-west-coast-container-spot-rates-fall-below-8000-as-us-avoids-la-long-beach-port-strike",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Ports/Rail"
-   ],
-   "excerpt": "Container spot rates from Asia to the United States are easing after months of elevated pricing . SONAR data contributor Freightos (NASDAQ: CRGO ) showed Asia–U.S. West Coast prices down 6% this past week to $7,985 per forty-foot container. Asia–U.S. East Coast prices held level at $9,854 per FEU.…",
-   "published": "2026-11-25T17:18:32+00:00"
   }
  ]
 }
