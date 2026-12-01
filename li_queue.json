@@ -1,4 +1,65 @@
 {
  "last_digest": "2026-12-01",
- "queue": []
+ "queue": [
+  {
+   "id": "https://www.freightwaves.com/?p=587281",
+   "title": "Diesel’s slide at pump continues, with variances in price estimates",
+   "url": "https://www.freightwaves.com/news/diesels-slide-at-pump-continues-with-variances-in-price-estimates",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Diesel"
+   ],
+   "excerpt": "The downward march in diesel prices is continuing, with the benchmark number used for most fuel surcharges now down almost 88 cents/gallon over just five weeks. The Department of Energy/Energy Information Administration average weekly retail diesel price fell 22.1 cts/g Monday, published Tuesday,…",
+   "published": "2026-12-01T15:14:41+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587285",
+   "title": "SONAR Pricing Power Index Falls to 66 as Thanksgiving Slows Freight",
+   "url": "https://www.freightwaves.com/news/sonar-pricing-power-index-falls-to-66-as-thanksgiving-slows-freight",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Rates",
+    "Ports/Rail"
+   ],
+   "excerpt": "Accepted truckload volume and rail volume fell sharply to their lowest readings of 2026 as shippers curtailed activity for the Thanksgiving holiday; spot rates climbed to $3.72, their highest level since early July, as carrier availability also shrank during the break and pushed up pricing on loads…",
+   "published": "2026-12-01T15:23:57+00:00"
+  },
+  {
+   "id": "https://www.supplychaindive.com/news/williams-sonoma-reports-port-congestion-in-the-us-higher-transport-costs/875629/",
+   "title": "Williams-Sonoma reports port congestion in the US, higher transport costs",
+   "url": "https://www.supplychaindive.com/news/williams-sonoma-reports-port-congestion-in-the-us-higher-transport-costs/875629/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "The retailer has increased its expedited shipping for customers due to delays from rail and port congestion, leading to elevated fuel expenses.",
+   "published": "2026-12-01T15:41:59+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/republicans-epa-nox-2027",
+   "title": "Republicans push EPA to speed up rulemaking on NOx emissions",
+   "url": "https://www.ttnews.com/articles/republicans-epa-nox-2027",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "The long-awaited rule, which is set to take effect Jan. 1, would amend a rule finalized in January 2023 during the Biden administration.",
+   "published": "2026-12-01T15:45:08+00:00"
+  }
+ ]
 }

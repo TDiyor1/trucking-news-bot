@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-01T15:28:12+00:00",
+ "updated": "2026-12-01T15:57:51+00:00",
  "items": [
+  {
+   "id": "https://www.ttnews.com/articles/republicans-epa-nox-2027",
+   "title": "Republicans push EPA to speed up rulemaking on NOx emissions",
+   "url": "https://www.ttnews.com/articles/republicans-epa-nox-2027",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "The long-awaited rule, which is set to take effect Jan. 1, would amend a rule finalized in January 2023 during the Biden administration.",
+   "published": "2026-12-01T15:45:08+00:00"
+  },
+  {
+   "id": "https://www.supplychaindive.com/news/williams-sonoma-reports-port-congestion-in-the-us-higher-transport-costs/875629/",
+   "title": "Williams-Sonoma reports port congestion in the US, higher transport costs",
+   "url": "https://www.supplychaindive.com/news/williams-sonoma-reports-port-congestion-in-the-us-higher-transport-costs/875629/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "The retailer has increased its expedited shipping for customers due to delays from rail and port congestion, leading to elevated fuel expenses.",
+   "published": "2026-12-01T15:41:59+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587285",
+   "title": "SONAR Pricing Power Index Falls to 66 as Thanksgiving Slows Freight",
+   "url": "https://www.freightwaves.com/news/sonar-pricing-power-index-falls-to-66-as-thanksgiving-slows-freight",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Rates",
+    "Ports/Rail"
+   ],
+   "excerpt": "Accepted truckload volume and rail volume fell sharply to their lowest readings of 2026 as shippers curtailed activity for the Thanksgiving holiday; spot rates climbed to $3.72, their highest level since early July, as carrier availability also shrank during the break and pushed up pricing on loads…",
+   "published": "2026-12-01T15:23:57+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587281",
+   "title": "Diesel’s slide at pump continues, with variances in price estimates",
+   "url": "https://www.freightwaves.com/news/diesels-slide-at-pump-continues-with-variances-in-price-estimates",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Diesel"
+   ],
+   "excerpt": "The downward march in diesel prices is continuing, with the benchmark number used for most fuel surcharges now down almost 88 cents/gallon over just five weeks. The Department of Energy/Energy Information Administration average weekly retail diesel price fell 22.1 cts/g Monday, published Tuesday,…",
+   "published": "2026-12-01T15:14:41+00:00"
+  },
   {
    "id": "https://www.ttnews.com/articles/iraq-signal-oil-output-boost",
    "title": "Iraq signals it wants oil output boost amid OPEC spat",
@@ -1097,70 +1157,6 @@
    ],
    "excerpt": "Insights from Supply Chain Day at F3 2026, plus the SONAR data behind them Published: November 2026 | GoSONAR.com | Data Source: SONAR Volatility is a finance problem now Supply chain volatility used to show up on the loading dock. In 2026, it shows up in the budget variance report.",
    "published": "2026-11-25T16:09:32+00:00"
-  },
-  {
-   "id": "https://www.logisticsmgmt.com/article/ustr_targets_14_u.s_trading_partners_in_section_301_investigation_proposes_tariffs_of_up_to_35",
-   "title": "USTR targets 14 U.S. trading partners in Section 301 investigation, proposes tariffs of up to 35%",
-   "url": "https://www.logisticsmgmt.com/article/ustr_targets_14_u.s_trading_partners_in_section_301_investigation_proposes_tariffs_of_up_to_35",
-   "source": "Logistics Management",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs",
-    "Capacity"
-   ],
-   "excerpt": "As was widely expected in recent days, earlier today, the Office of the United States Trade Representative (USTR) stated that under Section 301 of the Trade Act of 1974 that “the acts, policies, and practices” of 14 United States countries and trading partners, which are related to structural…",
-   "published": "2026-11-25T16:05:00+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/asian-steel-imports-surge-us",
-   "title": "Asian steel gains ground in U.S. despite 50% tariffs",
-   "url": "https://www.ttnews.com/articles/asian-steel-imports-surge-us",
-   "source": "Transport Topics",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "Cheaper Asian imports are gaining traction with U.S. steel buyers despite tariffs, as a data center construction boom squeezes domestic supplies and drives up prices.",
-   "published": "2026-11-25T15:18:16+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/trump-rebuilds-tariff-wall",
-   "title": "Trump rebuilds tariff wall with new import taxes",
-   "url": "https://www.ttnews.com/articles/trump-rebuilds-tariff-wall",
-   "source": "Transport Topics",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "The U.S. plans to impose new import taxes on goods from China, the European Union and a dozen other economies, in a move to rebuild President Donald Trump’s sweeping global tariff agenda.",
-   "published": "2026-11-25T15:14:00+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/new-us-tariff-proposals-nov-2026",
-   "title": "Here are the proposed U.S. tariff rates by economy",
-   "url": "https://www.ttnews.com/articles/new-us-tariff-proposals-nov-2026",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Tariffs"
-   ],
-   "excerpt": "Here are the U.S. trading partners affected by the new tariffs crafted by the Trump administration and the proposed deal rates.",
-   "published": "2026-11-25T14:44:48+00:00"
   }
  ]
 }
