@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-02T10:47:16+00:00",
+ "updated": "2026-12-02T11:44:16+00:00",
  "items": [
+  {
+   "id": "https://theloadstar.com/?p=329350",
+   "title": "Tradelanes: The ill wind that blows LatAm perishables shippers no good",
+   "url": "https://theloadstar.com/the-ill-wind-that-blows-latam-perishables-shippers-no-good/",
+   "source": "The Loadstar",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "Spare a thought for exporters from South America: while many perishables shippers face seriously depleted export sales – the impact of El Niño on their crops – others are worried over regulatory hurdles or airport disruptions getting in the way of sales.",
+   "published": "2026-12-02T11:31:12+00:00"
+  },
   {
    "id": "https://www.ccjdigital.com/16579620",
    "title": "Top 250 HHG fleet names new leader",
@@ -1131,21 +1145,6 @@
    ],
    "excerpt": "Is it the beginning of the end for airfreight’s new best friend? Following new US export controls, Nvidia has reportedly told its manufacturing partners to stop shipping servers containing its chips to Malaysia, Singapore, Thailand, and Indonesia. According to the UK Financial Times today, citing…",
    "published": "2026-11-26T12:56:46+00:00"
-  },
-  {
-   "id": "https://theloadstar.com/?p=329099",
-   "title": "Cargo crime gangs are patient, and they ‘plan around the calendar’",
-   "url": "https://theloadstar.com/cargo-crime-gangs-are-patient-and-they-plan-around-the-calendar/",
-   "source": "The Loadstar",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Fraud"
-   ],
-   "excerpt": "Criminals posing as truck drivers and dispatchers are infiltrating US haulage firms to steal shipments, with data centre hardware and metals among the most sought-after commodities this year. In its Thanksgiving cargo theft warning, Verisk CargoNet said criminals were exploiting staff shortages and…",
-   "published": "2026-11-26T12:30:04+00:00"
   }
  ]
 }
