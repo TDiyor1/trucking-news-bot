@@ -1,6 +1,134 @@
 {
- "updated": "2026-12-02T11:44:16+00:00",
+ "updated": "2026-12-02T15:38:22+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=587445",
+   "title": "BMW pays $24M to settle US claim of tariff fraud",
+   "url": "https://www.freightwaves.com/news/bmw-pays-24m-to-settle-us-claim-of-tariff-fraud",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs",
+    "Fraud"
+   ],
+   "excerpt": "BMW of North America and two affiliates have agreed to pay the U.S. government $23.7 million to resolve allegations of duty evasion on custom-made roof rails imported for the automaker’s X7 SUVs, the Department of Justice said Tuesday. The settlement resolves allegations that BMW, for six years…",
+   "published": "2026-12-02T15:12:58+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/russian-tanker-diesel-abort",
+   "title": "Russian tanker carrying diesel aborts journey to New Jersey",
+   "url": "https://www.ttnews.com/articles/russian-tanker-diesel-abort",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Diesel"
+   ],
+   "excerpt": "The tanker’s movements underline that, almost two months after Trump announced a deal with Moscow, not a barrel of Russian diesel has actually arrived in the U.S.&nbsp;",
+   "published": "2026-12-02T15:12:52+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587437",
+   "title": "New U.S. tariffs on China goods sets up another trans-Pacific shipping rush",
+   "url": "https://www.freightwaves.com/news/new-u-s-tariffs-on-china-goods-sets-up-another-trans-pacific-shipping-rush",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Tariffs",
+    "Capacity"
+   ],
+   "excerpt": "A new round of proposed tariffs by the Trump administration could spark more frontloading by importers on the critical trans-Pacific trade lane, an analyst says. The U.S. Trade Representative this week said that the industrial practices of China, the European Union and 12 other countries create…",
+   "published": "2026-12-02T14:58:14+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587428",
+   "title": "Oregon, Texas sideline 63 trucks as safety enforcement intensifies",
+   "url": "https://www.freightwaves.com/news/oregon-texas-sideline-63-trucks-as-safety-enforcement-intensifies",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "Commercial vehicle enforcement officers across the U.S. and Canada have removed dozens of unsafe trucks and drivers from highways in recent weeks, uncovering hundreds of violations involving defective equipment, improper licensing, overweight freight and falsified electronic logging records.",
+   "published": "2026-12-02T14:52:46+00:00"
+  },
+  {
+   "id": "https://www.truckingdive.com/news/atri-trucking-congestion-costs-topped-128b-in-2024-despite-fewer-truck-mi/875992/",
+   "title": "ATRI: Trucking congestion costs topped $128B in 2024 despite fewer truck miles",
+   "url": "https://www.truckingdive.com/news/atri-trucking-congestion-costs-topped-128b-in-2024-despite-fewer-truck-mi/875992/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "The industry lost 1.24 billion hours in productivity that year, equal to more than 451,000 drivers sitting idle for a year.",
+   "published": "2026-12-02T14:48:00+00:00"
+  },
+  {
+   "id": "https://www.ccjdigital.com/16579210",
+   "title": "NACFE says fleet fuel economy is up 18% since 2010",
+   "url": "https://www.ccjdigital.com/trucks/article/16579210/nacfe-fleets-hit-record-796-mpg-in-linehaul",
+   "source": "CCJ",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "Fleets are increasingly equipping day cabs tractors with aerodynamic technology, said North American Council for Freight Efficiency Executive Director Mike Roeth at a news conference releasing NACFE’s 2026 Fleet Efficiency Study. “Conventional wisdom was, day cabs, they’re city traitors, they don’t…",
+   "published": "2026-12-02T14:40:01+00:00"
+  },
+  {
+   "id": "https://www.freightcaviar.com/stories/buffett-s-bet-on-freight-be0e",
+   "title": "🎣 Buffett’s Bet on Freight",
+   "url": "https://www.freightcaviar.com/stories/buffett-s-bet-on-freight-be0e",
+   "source": "Freight Caviar",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "The story behind Buffett’s $44 billion BNSF deal and where his railroad still gives trucks a run for their money.",
+   "published": "2026-12-02T14:30:06+00:00"
+  },
+  {
+   "id": "https://www.freightcaviar.com/stories/buffett-s-bet-on-freight",
+   "title": "🎣 Warren Buffett’s Bet on Freight",
+   "url": "https://www.freightcaviar.com/stories/buffett-s-bet-on-freight",
+   "source": "Freight Caviar",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "The story behind Buffett’s $44 billion BNSF deal and where his railroad still gives trucks a run for their money.",
+   "published": "2026-12-02T13:55:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587375",
+   "title": "Importers risk $5,000 per late ISF as customs enforcement tightens",
+   "url": "https://www.freightwaves.com/news/gnosis-customs-alarms-isf-penalties",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "Importers that miss the 24-hour deadline on their importer security filing, or ISF, for ocean cargo can face a $5,000 liquidated damages claim from U.S. Customs and Border Protection for each violation. A June executive order tells the Homeland Security secretary to step up enforcement of…",
+   "published": "2026-12-02T12:00:00+00:00"
+  },
   {
    "id": "https://theloadstar.com/?p=329350",
    "title": "Tradelanes: The ill wind that blows LatAm perishables shippers no good",
@@ -1018,133 +1146,6 @@
    "tags": [],
    "excerpt": "The most shocking thing about the recent investors day presentation held by Expeditors International is that it was taking place at all. Daniel Wall, the president and CEO of the asset-light freight forwarder–among several other services–conceded at the start of the November 18 investors day event…",
    "published": "2026-11-27T20:38:15+00:00"
-  },
-  {
-   "id": "https://www.dat.com/blog/?p=27763",
-   "title": "Reefer Produce Report: Thanksgiving week rates climb in Texas, Washington and Florida as California eases 3%",
-   "url": "https://www.dat.com/blog/reefer-produce-report-thanksgiving-week-rates-climb-in-texas-washington-and-florida-as-california-eases-3",
-   "source": "DAT iQ",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "California produce rates eased 3% week over week for Thanksgiving week, while South Texas crossings gained 10%, Washington 8% and Florida 12%, according to USDA. Against last year, every one of the 57 lanes with a year-ago match is higher, and the average is +44%.",
-   "published": "2026-11-27T17:09:16+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587100",
-   "title": "Weekly US rail freight climbs 4.7% as intermodal surges 8.3%",
-   "url": "https://www.freightwaves.com/news/weekly-us-rail-freight-climbs-4-7-as-intermodal-surges-8-3",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "U.S. rail traffic rose 4.7% for the week ending November 21 from a year ago, the Association of American Railroads said, as intermodal volume again drove gains. Containers and trailers improved 8.3% compared with the same week in 2025, while commodity carloads edged up 0.5%.",
-   "published": "2026-11-27T14:45:31+00:00"
-  },
-  {
-   "id": "https://theloadstar.com/?p=329066",
-   "title": "Alaska’s freighter expansion puts Hawaii cargo growth in focus",
-   "url": "https://theloadstar.com/alaskas-freighter-expansion-puts-hawaii-cargo-growth-in-focus/",
-   "source": "The Loadstar",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Capacity"
-   ],
-   "excerpt": "Alaska Air Group is doubling its dedicated freighter fleet as it looks to unlock cargo demand in Hawaii and build a more substantial international freight business. However, the challenge might be turning that additional aircraft capacity into sustainable revenue growth.",
-   "published": "2026-11-27T09:24:31+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16542040",
-   "title": "FedEx Freight to deliver 18,000+ Christmas trees to military families nationwide",
-   "url": "https://www.ccjdigital.com/ccj-top-250/article/16542040/fedex-freight-delivers-18000-christmas-trees-to-us-military-bases",
-   "source": "CCJ",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "FedEx Freight ( CCJ Top 250 , No. 1) will deliver more than 18,000 farm-grown Christmas trees to 100 military installations across the country this holiday season as part of the Trees for Troops program. Since the initiative began in 2005, the company has transported nearly 350,000 donated trees to…",
-   "published": "2026-11-27T08:59:00+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16543063",
-   "title": "Peterbilt updates Red Oval program for used trucks",
-   "url": "https://www.ccjdigital.com/maintenance/article/16543063/peterbilt-updates-red-oval-program-for-used-trucks",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "Trucking news and briefs for Friday, Nov. 27, 2026: Peterbilt expands Red Oval used-truck program Peterbilt Motors Company has announced enhancements to its Red Oval Certified Pre-Owned Program, including a new certification tier with warranty coverage included, as well as expanded warranty…",
-   "published": "2026-11-27T06:19:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587088",
-   "title": "Déjà vu in Miami as FedEx MD-11 freighter overshoots runway",
-   "url": "https://www.freightwaves.com/news/deja-vu-in-miami-as-fedex-md-11-freighter-overshoots-runway",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "A FedEx Corp. McDonnell Douglas MD-11 cargo jet overran the runway at Miami International Airport amid heavy rain and thunderstorms, causing the Federal Aviation Administration to issue a temporary ground stop of all flight activity during a busy holiday travel day.",
-   "published": "2026-11-26T15:36:05+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587090",
-   "title": "5 non-domiciled drivers want CDLs reinstated as battle separately moves through courts",
-   "url": "https://www.freightwaves.com/news/5-non-domiciled-drivers-want-cdls-reinstated-as-battle-separately-moves-through-courts",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "A simultaneous request by five truck drivers to have their CDLs reinstated after losing them through the change in federal policy regarding non-domiciled drivers is open for comments in the Federal Register, and already has attracted both support and pushback on the possibility.",
-   "published": "2026-11-26T15:28:28+00:00"
-  },
-  {
-   "id": "https://theloadstar.com/?p=329114",
-   "title": "Green shipping needs global, rather than costlier regional, rules",
-   "url": "https://theloadstar.com/green-shipping-needs-global-rather-than-costlier-regional-rules/",
-   "source": "The Loadstar",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "Surrendering the governance of maritime decarbonisation to fragmented and regional regulations could ultimately prove more expensive for the industry than a globally agreed framework, according to US Federal Maritime Commission chair Laura Di Bella. Speaking to The Loadstar on the sidelines of the…",
-   "published": "2026-11-26T13:15:58+00:00"
-  },
-  {
-   "id": "https://theloadstar.com/?p=329110",
-   "title": "Nvidia halts server shipments to Asian markets as new US export rules bite",
-   "url": "https://theloadstar.com/nvidia-halts-server-shipments-to-asian-markets-as-new-us-export-rules-bite/",
-   "source": "The Loadstar",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "Is it the beginning of the end for airfreight’s new best friend? Following new US export controls, Nvidia has reportedly told its manufacturing partners to stop shipping servers containing its chips to Malaysia, Singapore, Thailand, and Indonesia. According to the UK Financial Times today, citing…",
-   "published": "2026-11-26T12:56:46+00:00"
   }
  ]
 }
