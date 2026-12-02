@@ -1,4 +1,33 @@
 {
  "last_digest": "2026-12-02",
- "queue": []
+ "queue": [
+  {
+   "id": "https://www.freightwaves.com/?p=587453",
+   "title": "Waabi autonomous trucks haul cement for Crusoe’s AI data center buildout",
+   "url": "https://www.freightwaves.com/news/waabi-crusoe-autonomous-cement-data-center",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "Waabi’s self-driving trucks are delivering bulk cement from Dallas to a West Texas construction site where Crusoe is building an AI data center, the companies announced Wednesday. Detmar Logistics, a Houston-based dry bulk carrier, runs the loads, which Waabi and Crusoe describe as the first…",
+   "published": "2026-12-02T15:21:25+00:00"
+  },
+  {
+   "id": "https://www.truckingdive.com/news/jb-hunt-fine-tunes-freight-billing-with-ai-tool/876054/",
+   "title": "JB Hunt fine-tunes freight billing with AI tool",
+   "url": "https://www.truckingdive.com/news/jb-hunt-fine-tunes-freight-billing-with-ai-tool/876054/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "The carrier’s work with the start up Groundtruth has created a platform for more accurate invoicing, tech firm CEO Alex Rustioni said.",
+   "published": "2026-12-02T15:54:00+00:00"
+  }
+ ]
 }

@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-02T15:38:22+00:00",
+ "updated": "2026-12-02T16:08:25+00:00",
  "items": [
+  {
+   "id": "https://www.truckingdive.com/news/jb-hunt-fine-tunes-freight-billing-with-ai-tool/876054/",
+   "title": "JB Hunt fine-tunes freight billing with AI tool",
+   "url": "https://www.truckingdive.com/news/jb-hunt-fine-tunes-freight-billing-with-ai-tool/876054/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "The carrier’s work with the start up Groundtruth has created a platform for more accurate invoicing, tech firm CEO Alex Rustioni said.",
+   "published": "2026-12-02T15:54:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587453",
+   "title": "Waabi autonomous trucks haul cement for Crusoe’s AI data center buildout",
+   "url": "https://www.freightwaves.com/news/waabi-crusoe-autonomous-cement-data-center",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "Waabi’s self-driving trucks are delivering bulk cement from Dallas to a West Texas construction site where Crusoe is building an AI data center, the companies announced Wednesday. Detmar Logistics, a Houston-based dry bulk carrier, runs the loads, which Waabi and Crusoe describe as the first…",
+   "published": "2026-12-02T15:21:25+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=587445",
    "title": "BMW pays $24M to settle US claim of tariff fraud",
@@ -1117,35 +1145,6 @@
    "tags": [],
    "excerpt": "Trucking news and briefs for Monday, Nov. 30, 2026: Transportation sales and marketing investments surge Transportation and logistics companies are accelerating investments in sales and marketing to capture growth, even as internal measurement systems lag behind expansion, according to the 2026…",
    "published": "2026-11-30T07:31:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587109",
-   "title": "Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground",
-   "url": "https://www.freightwaves.com/news/borderlands-mexico-tariffs-squeeze-north-american-automakers-as-chinese-rivals-gain-ground",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Diesel",
-    "Tariffs"
-   ],
-   "excerpt": "Borderlands Mexico is a weekly rundown of developments in the world of United States-Mexico cross-border trucking and trade. This week in Borderlands Mexico: Tariffs squeeze North American automakers as Chinese rivals gain ground; Mexico’s exports surge 30% in October; and Maersk rolls out 2%…",
-   "published": "2026-11-29T12:00:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587115",
-   "title": "Been a long time: Expeditors meets analysts, discloses revenue shares",
-   "url": "https://www.freightwaves.com/news/been-a-long-time-expeditors-meets-analysts-discloses-revenue-shares",
-   "source": "FreightWaves",
-   "audience": [
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "The most shocking thing about the recent investors day presentation held by Expeditors International is that it was taking place at all. Daniel Wall, the president and CEO of the asset-light freight forwarder–among several other services–conceded at the start of the November 18 investors day event…",
-   "published": "2026-11-27T20:38:15+00:00"
   }
  ]
 }
