@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-02T20:38:38+00:00",
+ "updated": "2026-12-02T22:41:05+00:00",
  "items": [
+  {
+   "id": "https://www.ttnews.com/articles/us-copper-imports-drop",
+   "title": "U.S. copper imports fall as China premium rebounds",
+   "url": "https://www.ttnews.com/articles/us-copper-imports-drop",
+   "source": "Transport Topics",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "U.S. copper imports plunged by almost half in November as the tariff-driven trade that drew in huge volumes lost momentum.",
+   "published": "2026-12-02T21:30:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587496",
+   "title": "Werner flags $9.5M insurance hit to Q4",
+   "url": "https://www.freightwaves.com/news/werner-flags-9-5m-insurance-hit-to-q4",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "Werner Enterprises said Wednesday that it has agreed to a claim settlement tied to a 2024 accident, which will result in a $9.5-million insurance reserve charge in the fourth quarter. The item will likely weigh on the company’s fourth-quarter outlook , calling for sequential earnings improvement.…",
+   "published": "2026-12-02T20:28:43+00:00"
+  },
   {
    "id": "https://www.ttnews.com/articles/house-permitting-overhaul",
    "title": "House passes major bill to overhaul permitting process",
@@ -130,6 +157,20 @@
    "published": "2026-12-02T18:25:21+00:00"
   },
   {
+   "id": "https://www.logisticsmgmt.com/article/bipartisan_american_affordability_and_jobs_act_is_passed_by_the_house_earns_strong_industry_support",
+   "title": "Bipartisan American Affordability and Jobs Act is passed by the House, earns strong industry support",
+   "url": "https://www.logisticsmgmt.com/article/bipartisan_american_affordability_and_jobs_act_is_passed_by_the_house_earns_strong_industry_support",
+   "source": "Logistics Management",
+   "audience": [
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "Earlier this week, the United States House of Representatives passed permitting reform legislation, entitled the Bipartisan American Affordability and Jobs Act (BAAJA) by a 249-176 margin. The bill will now move to the White House to be signed by President Trump into law.",
+   "published": "2026-12-02T18:23:00+00:00"
+  },
+  {
    "id": "https://joc.com/article/global-power-shift-presents-mixed-bag-for-project-cargo-sector-analyst-6333658",
    "title": "Global power shift presents mixed bag for project cargo sector: analyst",
    "url": "https://joc.com/article/global-power-shift-presents-mixed-bag-for-project-cargo-sector-analyst-6333658",
@@ -170,6 +211,22 @@
    ],
    "excerpt": "The carrier’s work with the start up Groundtruth has created a platform for more accurate invoicing, tech firm CEO Alex Rustioni said.",
    "published": "2026-12-02T15:54:00+00:00"
+  },
+  {
+   "id": "https://www.supplychaindive.com/news/dollar-tree-feels-weight-of-tighter-trucking-market-fuel-costs/875878/",
+   "title": "Dollar Tree feels weight of tighter trucking market, fuel costs",
+   "url": "https://www.supplychaindive.com/news/dollar-tree-feels-weight-of-tighter-trucking-market-fuel-costs/875878/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Rates",
+    "Diesel"
+   ],
+   "excerpt": "The retailer has found mitigating higher transport expenses a challenge given a dearth of drivers and shifting contract rates.",
+   "published": "2026-12-02T15:48:04+00:00"
   },
   {
    "id": "https://www.freightwaves.com/?p=587453",
@@ -298,6 +355,21 @@
    ],
    "excerpt": "The story behind Buffett’s $44 billion BNSF deal and where his railroad still gives trucks a run for their money.",
    "published": "2026-12-02T13:55:00+00:00"
+  },
+  {
+   "id": "https://www.supplychaindive.com/news/cbp-preps-new-rules-for-foreign-businesses-to-import-goods-in-2027/876048/",
+   "title": "CBP preps new rules for foreign businesses to import goods in 2027",
+   "url": "https://www.supplychaindive.com/news/cbp-preps-new-rules-for-foreign-businesses-to-import-goods-in-2027/876048/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "Starting Jan. 5, non-U.S. importers or their brokers must be validated in a customs anti-terrorism program, while domestic firms will need to have proof of their status.",
+   "published": "2026-12-02T13:11:00+00:00"
   },
   {
    "id": "https://www.freightwaves.com/?p=587375",
@@ -1074,78 +1146,6 @@
    ],
    "excerpt": "The deal will give VinFast a factory in Aguascalientes with a capacity to make 200,000 vehicles annually, the company said Nov. 30.",
    "published": "2026-11-30T15:15:53+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/oregon-weigh-station-stings",
-   "title": "Oregon weigh station stings uncover 500 violations",
-   "url": "https://www.ttnews.com/articles/oregon-weigh-station-stings",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "From Oct. 4 to Nov. 6, Oregon Department of Transportation enlisted law enforcement in three operations targeting truckers who bypass mandatory weigh stations.",
-   "published": "2026-11-30T15:05:28+00:00"
-  },
-  {
-   "id": "https://www.logisticsmgmt.com/article/intermodal_volumes_enter_home_stretch_of_2026_in_strong_shape_reports_iana",
-   "title": "Intermodal volumes enter home stretch of 2026 in strong shape, reports IANA",
-   "url": "https://www.logisticsmgmt.com/article/intermodal_volumes_enter_home_stretch_of_2026_in_strong_shape_reports_iana",
-   "source": "Logistics Management",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "October intermodal volumes continued to remain on strong growth track in October, according to data provided to LM by the Intermodal Association of North America (IANA). Total October volume, at 1,721,053 units, posted a 6.4% annual gain, slightly above September’s 6.1% annual increase, and also…",
-   "published": "2026-11-30T15:02:00+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/trailer-lease-fraud-trucking",
-   "title": "Perspective: Trailer lease fraud is a problem for trucking",
-   "url": "https://www.ttnews.com/articles/trailer-lease-fraud-trucking",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Fraud"
-   ],
-   "excerpt": "A scheme known as “double trailer leasing” has escalated in recent months, targeting owner-operators looking for quick access to equipment, writes Premier Trailer Leasing's Sarah Bradbury.",
-   "published": "2026-11-30T15:00:00+00:00"
-  },
-  {
-   "id": "https://www.truckingdive.com/news/commercial-auto-insurance-rates-spike-in-some-areas/875565/",
-   "title": "Commercial auto insurance rates spike in some areas",
-   "url": "https://www.truckingdive.com/news/commercial-auto-insurance-rates-spike-in-some-areas/875565/",
-   "source": "Trucking Dive",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "Truckers are facing increased costs, but higher rates can still make hauling freight make sense for businesses.",
-   "published": "2026-11-30T14:49:00+00:00"
-  },
-  {
-   "id": "https://www.truckingdive.com/news/phone-based-payments-platform-adds-refuel-to-its-mix/875724/",
-   "title": "Phone-based payments platform adds Refuel to its mix",
-   "url": "https://www.truckingdive.com/news/phone-based-payments-platform-adds-refuel-to-its-mix/875724/",
-   "source": "Trucking Dive",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "Piston's cardless system for fuel now includes another gas station's network — involving 246 locations in the South.",
-   "published": "2026-11-30T14:48:00+00:00"
   }
  ]
 }
