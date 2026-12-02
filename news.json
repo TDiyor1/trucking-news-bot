@@ -1,6 +1,49 @@
 {
- "updated": "2026-12-02T18:38:34+00:00",
+ "updated": "2026-12-02T19:08:34+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=587326",
+   "title": "Flexe Spot Warehousing Index Now Live on FreightWaves SONAR",
+   "url": "https://www.freightwaves.com/news/flexe-spot-warehousing-index-now-live-on-freightwaves-sonar",
+   "source": "FreightWaves SONAR",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Rates",
+    "Ports/Rail"
+   ],
+   "excerpt": "SONAR users can now quickly see Flexe’s spot warehousing prices, nationally, right next to their truckload, ocean, and intermodal data Chattanooga, TN December 2, 2026—Flexe, the largest marketplace of flexible, on-demand warehousing in North America, is bringing the Flexe Spot Warehousing Index to…",
+   "published": "2026-12-02T19:00:00+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=104988",
+   "title": "J.B. Hunt to cough up $3.2M in tobacco settlement",
+   "url": "https://landline.media/j-b-hunt-to-cough-up-3-2m-in-tobacco-settlement/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "A proposed class of thousands of employees alleged that J.B. Hunt incorrectly charged tobacco users. The company has agreed to settle.",
+   "published": "2026-12-02T18:49:57+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=104983",
+   "title": "Diesel prices bite. Can state tax breaks help truckers?",
+   "url": "https://landline.media/diesel-prices-bite-can-state-tax-breaks-help-truckers/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Diesel"
+   ],
+   "excerpt": "High diesel prices are hitting truckers’ wallets. See which states cut fuel taxes, how much drivers could save and what rules still apply.",
+   "published": "2026-12-02T18:48:02+00:00"
+  },
   {
    "id": "https://www.ttnews.com/articles/diesel-tax-december-2026",
    "title": "New Jersey to trim diesel tax as other states extend relief",
@@ -1104,50 +1147,6 @@
    ],
    "excerpt": "Retailers expect 19% of their holiday sales to be returned this year, and 69% anticipate more return fraud during the season, according to Happy Returns’ Returns Happen 2026 report. Shoppers surveyed expect to make 47% of their holiday purchases online, up from 43% in last year’s survey.",
    "published": "2026-11-30T14:25:00+00:00"
-  },
-  {
-   "id": "https://www.freightcaviar.com/stories/rxo-rejects-ch-robinson-again",
-   "title": "🎣 RXO Rejected C.H. Robinson Twice",
-   "url": "https://www.freightcaviar.com/stories/rxo-rejects-ch-robinson-again",
-   "source": "Freight Caviar",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Capacity"
-   ],
-   "excerpt": "C.H. Robinson’s SEC filing reveals the bargaining behind the deal and RXO’s forecast for capacity, demand, and profits.",
-   "published": "2026-11-30T13:55:00+00:00"
-  },
-  {
-   "id": "https://theloadstar.com/?p=329183",
-   "title": "OceanX: Net zero dead?; reliability sucks; forwarding M&A no ‘Kindergeburtstag’; Freightos",
-   "url": "https://theloadstar.com/oceanx-net-zero-dead-reliability-sucks-forwarding-m-freightos/",
-   "source": "The Loadstar",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "Another round of tariffs, that’s the latest pre-Christmas present we got. Nothing takes effect before late January, but it seems time to punch all key trading partners in the face before heading to deal-making around the G20 summit in that Florida Golf Club of TACO in mid-December… Never mind?…",
-   "published": "2026-11-30T11:45:01+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587214",
-   "title": "Port Saint John advances global gateway ambitions with biggest-ever container ship call",
-   "url": "https://www.freightwaves.com/news/port-saint-john-advances-global-gateway-ambitions-with-biggest-ever-container-ship-call",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "An eastern Canadian port set a new mark as its continues to pursue growth ambitions to become a major gateway for the trans-Atlantic trade. The Santorini Express in early November became the largest container vessel to call Port Saint John to date. The Malta-flagged 8,258-TEU ship, built in 2026,…",
-   "published": "2026-11-30T11:01:00+00:00"
   }
  ]
 }
