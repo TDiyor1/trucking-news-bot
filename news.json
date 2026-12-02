@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-02T20:08:35+00:00",
+ "updated": "2026-12-02T20:38:38+00:00",
  "items": [
+  {
+   "id": "https://www.ttnews.com/articles/house-permitting-overhaul",
+   "title": "House passes major bill to overhaul permitting process",
+   "url": "https://www.ttnews.com/articles/house-permitting-overhaul",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "The legislation, named the Bipartisan American Affordability and Jobs Act, or BAAJA, now heads to President Donald Trump’s desk for his signature.",
+   "published": "2026-12-02T20:21:40+00:00"
+  },
+  {
+   "id": "https://joc.com/article/norfolk-southern-redesigning-atlanta-network-to-handle-growing-volumes-6333686",
+   "title": "Norfolk Southern redesigning Atlanta network to handle growing volumes",
+   "url": "https://joc.com/article/norfolk-southern-redesigning-atlanta-network-to-handle-growing-volumes-6333686",
+   "source": "JOC",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "A major infrastructure push by the railroad is centered around accommodating larger cargo flows through its Austell hub west of downtown Atlanta in the coming years.",
+   "published": "2026-12-02T20:12:15+00:00"
+  },
   {
    "id": "https://landline.media/?p=104992",
    "title": "UPS borrows OOIDA’s playbook to fight New York decal fees",
@@ -1116,36 +1146,6 @@
    "tags": [],
    "excerpt": "Piston's cardless system for fuel now includes another gas station's network — involving 246 locations in the South.",
    "published": "2026-11-30T14:48:00+00:00"
-  },
-  {
-   "id": "https://www.truckingdive.com/news/idaho-transportation-department-picks-quarterhill-for-18m-project/874917/",
-   "title": "Idaho Transportation Department picks Quarterhill for $1.8M project",
-   "url": "https://www.truckingdive.com/news/idaho-transportation-department-picks-quarterhill-for-18m-project/874917/",
-   "source": "Trucking Dive",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "The contract includes support for commercial vehicle screening systems, such as weigh-in-motion technology and enforcement cameras.",
-   "published": "2026-11-30T14:48:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587148",
-   "title": "Hormuz crisis pushes container shipping spot rates up 300% to US West Coast",
-   "url": "https://www.freightwaves.com/news/hormuz-crisis-pushes-container-shipping-spot-rates-up-300-to-us-west-coast",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Ports/Rail"
-   ],
-   "excerpt": "Spot ocean container rates on Asia–United States and Asia– Europe routes are moving in opposite directions, and the gap in how much shippers pay remains substantial. “There are contrasting fortunes across Far East fronthauls into Europe and the U.S.” said Xeneta Chief Analyst Peter Sand, “but the…",
-   "published": "2026-11-30T14:47:47+00:00"
   }
  ]
 }
