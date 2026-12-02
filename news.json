@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-02T19:38:30+00:00",
+ "updated": "2026-12-02T20:08:35+00:00",
  "items": [
+  {
+   "id": "https://landline.media/?p=104992",
+   "title": "UPS borrows OOIDA’s playbook to fight New York decal fees",
+   "url": "https://landline.media/ups-borrows-ooidas-playbook-to-fight-new-york-decal-fees/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "OOIDA beat New York’s decal fees once. Now UPS is using that win to fight the $1.50 fee and the $1,000 penalties that came after.",
+   "published": "2026-12-02T19:51:21+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=587326",
    "title": "Flexe Spot Warehousing Index Now Live on FreightWaves SONAR",
@@ -1132,21 +1146,6 @@
    ],
    "excerpt": "Spot ocean container rates on Asia–United States and Asia– Europe routes are moving in opposite directions, and the gap in how much shippers pay remains substantial. “There are contrasting fortunes across Far East fronthauls into Europe and the U.S.” said Xeneta Chief Analyst Peter Sand, “but the…",
    "published": "2026-11-30T14:47:47+00:00"
-  },
-  {
-   "id": "https://www.logisticsmgmt.com/article/happy_returns_survey_finds_that_retailers_expect_19_of_2026_holiday_sales_to_come_back_as_returns",
-   "title": "Happy Returns survey finds that retailers expect 19% of 2026 holiday sales to come back as returns",
-   "url": "https://www.logisticsmgmt.com/article/happy_returns_survey_finds_that_retailers_expect_19_of_2026_holiday_sales_to_come_back_as_returns",
-   "source": "Logistics Management",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Rates",
-    "Fraud"
-   ],
-   "excerpt": "Retailers expect 19% of their holiday sales to be returned this year, and 69% anticipate more return fraud during the season, according to Happy Returns’ Returns Happen 2026 report. Shoppers surveyed expect to make 47% of their holiday purchases online, up from 43% in last year’s survey.",
-   "published": "2026-11-30T14:25:00+00:00"
   }
  ]
 }
