@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:44:22+00:00",
+ "updated": "2026-12-03T23:14:26+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/cmv-safety-concern-report-it",
@@ -14,6 +14,20 @@
    ],
    "excerpt": "CMV drivers and professionals are the first to spot issues on the road. The Federal Motor Carrier Safety Administration (FMCSA) Complaint Center provides a streamlined way to report concerns.",
    "published": "2026-12-07T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587664",
+   "title": "ATSG wins contract for air freight charter service to Latin America",
+   "url": "https://www.freightwaves.com/news/atsg-wins-contract-for-air-freight-charter-service-to-latin-america",
+   "source": "FreightWaves",
+   "audience": [
+    "Broker"
+   ],
+   "tags": [
+    "Capacity"
+   ],
+   "excerpt": "Air Transport Services Group has secured a long-term transportation services agreement for one of its cargo airlines to operate dedicated flights for Sunrise Air Cargo from Miami to Central America, the Caribbean and South America. It is the second time in three months that the diversified lessor…",
+   "published": "2026-12-03T22:43:02+00:00"
   },
   {
    "id": "https://www.ttnews.com/articles/crackdown-removes-5200-truckers",
@@ -1127,18 +1141,6 @@
    ],
    "excerpt": "The national average price per gallon of diesel gasoline declined for the fifth consecutive week, according to data issued today by the Department of Energy’s Energy Information Administration (EIA). For the week of November 30, the national average price per gallon, at $5.474, saw a $0.221-cent…",
    "published": "2026-12-01T16:26:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587304",
-   "title": "U.S. manufacturing sees 11th month of expansion; 55.4 PMI beats consensus",
-   "url": "https://www.freightwaves.com/news/manufacturing-activity-logs-11th-month-of-expansion-55-4-beats-consensus",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "U.S. manufacturing activity expanded for an 11th straight month in November, according to a survey of manufacturing supply executives released Tuesday. Despite cost pressures , respondents returned positive readings for all five key subindexes. The Institute for Supply Management’s Manufacturing…",
-   "published": "2026-12-01T16:25:09+00:00"
   }
  ]
 }
