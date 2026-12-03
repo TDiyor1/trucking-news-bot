@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-03T18:56:12+00:00",
+ "updated": "2026-12-03T19:26:22+00:00",
  "items": [
+  {
+   "id": "https://landline.media/?p=105001",
+   "title": "Ohio puts the screws to ‘rogue trucking companies’ to collect unpaid tolls",
+   "url": "https://landline.media/ohio-puts-the-screws-to-rogue-trucking-companies-to-collect-unpaid-tolls/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "The Ohio Turnpike Commission says 387 trucking companies owe them nearly $6.6 million in unpaid tolls. Now, they’re coming to collect.",
+   "published": "2026-12-03T19:23:20+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587515",
+   "title": "Uber Freight forecasts 12.5% jump in truckload contract rates in 2027",
+   "url": "https://www.freightwaves.com/news/uber-freight-forecasts-12-5-jump-in-truckload-contract-rates-in-2027",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Rates",
+    "Diesel",
+    "Capacity"
+   ],
+   "excerpt": "Trucking companies are entering 2027 with renewed pricing power as tightening capacity, elevated diesel prices and regulatory enforcement threaten to drive transportation costs higher across North America. Uber Freight forecasts dry van contract rates will average 12.5% above 2026 levels next year,…",
+   "published": "2026-12-03T19:00:00+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=586991",
    "title": "Kleinschmidt backs Tabi Connect with Series A investment, eyes 2027 rollout of quote-time capacity tool",
@@ -1119,35 +1149,6 @@
    ],
    "excerpt": "The transportation market remained tight in November, according to a monthly survey of supply chain executives. Available capacity continued to contract while rates stepped higher, albeit at a slightly slower pace. The Logistics Managers’ Index, released Tuesday, returned a 35.4 reading for…",
    "published": "2026-12-01T13:55:44+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/gasoline-drops-below-350",
-   "title": "Gasoline drops below $3.50 a gallon",
-   "url": "https://www.ttnews.com/articles/gasoline-drops-below-350",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Diesel"
-   ],
-   "excerpt": "Retail diesel prices remain above $5 a gallon, a seasonal record. Gas prices dipped under $3.50 a gallon for the first time since March as domestic stockpiles expanded",
-   "published": "2026-12-01T13:26:18+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587258",
-   "title": "Watco deploys first Intramotev autonomous railcars in Texas",
-   "url": "https://www.freightwaves.com/news/watco-deploys-first-intramotev-autonomous-railcars-in-texas",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Tech",
-    "Ports/Rail"
-   ],
-   "excerpt": "Intramotev, the St. Louis-based technology company building autonomous freight railcars, announced a new agreement with Watco, one of North America’s largest short line railroad holding companies . Under the pact, Watco will deploy Intramotev’s TugVolt technology at a second site in Seadrift,…",
-   "published": "2026-12-01T12:55:11+00:00"
   }
  ]
 }
