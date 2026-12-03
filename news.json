@@ -1,6 +1,74 @@
 {
- "updated": "2026-12-03T20:42:12+00:00",
+ "updated": "2026-12-03T22:14:33+00:00",
  "items": [
+  {
+   "id": "https://www.ttnews.com/articles/cmv-safety-concern-report-it",
+   "title": "CMV Safety Concern? Report It.",
+   "url": "https://www.ttnews.com/articles/cmv-safety-concern-report-it",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "CMV drivers and professionals are the first to spot issues on the road. The Federal Motor Carrier Safety Administration (FMCSA) Complaint Center provides a streamlined way to report concerns.",
+   "published": "2026-12-07T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/crackdown-removes-5200-truckers",
+   "title": "Federal crackdown has removed 5,200 undocumented truckers",
+   "url": "https://www.ttnews.com/articles/crackdown-removes-5200-truckers",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "A federal transportation and Homeland Security partnership has removed nearly 5,200 undocumented truckers from the road and purged more than 10,000 unqualified CDL schools.",
+   "published": "2026-12-03T21:45:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587597",
+   "title": "Feds link alleged tractor-trailer drug network to record New England meth seizure",
+   "url": "https://www.freightwaves.com/news/feds-link-alleged-tractor-trailer-drug-network-to-record-new-england-meth-seizure",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "U.S. authorities seized nearly 250 pounds of pure methamphetamine in Massachusetts. Investigators believe it represents the largest single seizure of its kind in New England history. Prosecutors accuse Ramandeep “Randy” Singh, 43, of Los Angeles, of operating a multistate drug trafficking…",
+   "published": "2026-12-03T21:26:19+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587641",
+   "title": "ATA brings Truck Parking Club’s 8,000 locations to fleets",
+   "url": "https://www.freightwaves.com/news/ata-truck-parking-club-corporate-partnership",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "The American Trucking Associations added Truck Parking Club to its corporate partner program on Tuesday. The Chattanooga, Tennessee, company said the deal will make its parking marketplace available to every ATA member fleet. The network now lists more than 8,000 reservable locations across the…",
+   "published": "2026-12-03T20:45:47+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=105014",
+   "title": "DHS, DOT crackdown leads to thousands of CDL arrests",
+   "url": "https://landline.media/dhs-dot-crackdown-leads-to-thousands-of-cdl-arrests/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "DHS Secretary Markwayne Mullin announced this week that joint efforts with DOT have led to the arrest of thousands of illegal CDL holders.",
+   "published": "2026-12-03T20:45:23+00:00"
+  },
   {
    "id": "https://landline.media/?p=105010",
    "title": "Broker transparency proposal finally picks up speed",
@@ -144,6 +212,22 @@
    ],
    "excerpt": "Federal officials announced Thursday that a joint enforcement operation between the Department of Homeland Security and the Department of Transportation has removed 5,188 commercial driver's licenses held by people in the U.S. illegally since September.",
    "published": "2026-12-03T16:57:49+00:00"
+  },
+  {
+   "id": "https://www.logisticsmgmt.com/article/services_sector_growth_remains_strong_in_november_reports_ism",
+   "title": "Services sector growth remains strong in November, reports ISM",
+   "url": "https://www.logisticsmgmt.com/article/services_sector_growth_remains_strong_in_november_reports_ism",
+   "source": "Logistics Management",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "Services economy growth remained solid in November, according to the new edition of the ISM Services PMI Report, which was released today by the Institute for Supply Management (ISM). The November Services PMI reading, at 55.8 (a reading above 50 represents expansion and below 50 indicates…",
+   "published": "2026-12-03T16:40:00+00:00"
   },
   {
    "id": "https://www.ttnews.com/articles/trump-expired-tariffs-lawsuit",
@@ -362,6 +446,21 @@
    ],
    "excerpt": "Carriers have been warned that the US Federal Maritime Commission (FMC) is embracing a firmer stance on enforcement, following Covid-era behaviour by carriers that resulted in a wave of claims for unfair charging practices. FMC chair Laura Di Bella told The Loadstar that shipping lines wishing to…",
    "published": "2026-12-03T12:42:17+00:00"
+  },
+  {
+   "id": "https://www.supplychaindive.com/news/jj-snack-foods-tackles-rising-freight-costs-with-leaner-shipping/876202/",
+   "title": "J&J Snack Foods tackles rising freight costs with leaner shipping",
+   "url": "https://www.supplychaindive.com/news/jj-snack-foods-tackles-rising-freight-costs-with-leaner-shipping/876202/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "The snack maker has reconfigured pallet sizes to reduce truck counts, moved a small quantity of product to rail and reduced haul distance.",
+   "published": "2026-12-03T12:34:00+00:00"
   },
   {
    "id": "https://www.freightwaves.com/?p=587349",
@@ -1040,114 +1139,6 @@
    "tags": [],
    "excerpt": "U.S. manufacturing activity expanded for an 11th straight month in November, according to a survey of manufacturing supply executives released Tuesday. Despite cost pressures , respondents returned positive readings for all five key subindexes. The Institute for Supply Management’s Manufacturing…",
    "published": "2026-12-01T16:25:09+00:00"
-  },
-  {
-   "id": "https://www.truckingdive.com/news/wattev-opens-charging-station-at-port-of-oakland/875681/",
-   "title": "WattEV opens charging station at Port of Oakland",
-   "url": "https://www.truckingdive.com/news/wattev-opens-charging-station-at-port-of-oakland/875681/",
-   "source": "Trucking Dive",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tech",
-    "Ports/Rail"
-   ],
-   "excerpt": "The heavy-duty electric truck site is the first of its kind in Northern California, officials said.",
-   "published": "2026-12-01T16:02:00+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/republicans-epa-nox-2027",
-   "title": "Republicans push EPA to speed up rulemaking on NOx emissions",
-   "url": "https://www.ttnews.com/articles/republicans-epa-nox-2027",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "The long-awaited rule, which is set to take effect Jan. 1, would amend a rule finalized in January 2023 during the Biden administration.",
-   "published": "2026-12-01T15:45:08+00:00"
-  },
-  {
-   "id": "https://www.supplychaindive.com/news/williams-sonoma-reports-port-congestion-in-the-us-higher-transport-costs/875629/",
-   "title": "Williams-Sonoma reports port congestion in the US, higher transport costs",
-   "url": "https://www.supplychaindive.com/news/williams-sonoma-reports-port-congestion-in-the-us-higher-transport-costs/875629/",
-   "source": "Supply Chain Dive",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "The retailer has increased its expedited shipping for customers due to delays from rail and port congestion, leading to elevated fuel expenses.",
-   "published": "2026-12-01T15:41:59+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587285",
-   "title": "SONAR Pricing Power Index Falls to 66 as Thanksgiving Slows Freight",
-   "url": "https://www.freightwaves.com/news/sonar-pricing-power-index-falls-to-66-as-thanksgiving-slows-freight",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Ports/Rail"
-   ],
-   "excerpt": "Accepted truckload volume and rail volume fell sharply to their lowest readings of 2026 as shippers curtailed activity for the Thanksgiving holiday; spot rates climbed to $3.72, their highest level since early July, as carrier availability also shrank during the break and pushed up pricing on loads…",
-   "published": "2026-12-01T15:23:57+00:00"
-  },
-  {
-   "id": "https://www.logisticsmgmt.com/article/2026_the_year_uncertainty_became_the_new_operating_reality",
-   "title": "2026: The year uncertainty became the new operating reality.",
-   "url": "https://www.logisticsmgmt.com/article/2026_the_year_uncertainty_became_the_new_operating_reality",
-   "source": "Logistics Management",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Capacity",
-    "Ports/Rail"
-   ],
-   "excerpt": "If there’s one thing we’ve learned over the past few years, it’s that logistics management professionals have become remarkably good at dealing with the unexpected. Step back, take a breath, and think about what we’ve just experienced. We've navigated a global pandemic, historic port congestion,…",
-   "published": "2026-12-01T15:15:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587281",
-   "title": "Diesel’s slide at pump continues, with variances in price estimates",
-   "url": "https://www.freightwaves.com/news/diesels-slide-at-pump-continues-with-variances-in-price-estimates",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Diesel"
-   ],
-   "excerpt": "The downward march in diesel prices is continuing, with the benchmark number used for most fuel surcharges now down almost 88 cents/gallon over just five weeks. The Department of Energy/Energy Information Administration average weekly retail diesel price fell 22.1 cts/g Monday, published Tuesday,…",
-   "published": "2026-12-01T15:14:41+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/iraq-signal-oil-output-boost",
-   "title": "Iraq signals it wants oil output boost amid OPEC spat",
-   "url": "https://www.ttnews.com/articles/iraq-signal-oil-output-boost",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Diesel"
-   ],
-   "excerpt": "While on Nov. 30 the government denied a report that it was considering leaving OPEC, the remarks nevertheless underscore the nation’s determination to boost crude oil production.",
-   "published": "2026-12-01T15:03:32+00:00"
   }
  ]
 }
