@@ -1,6 +1,181 @@
 {
- "updated": "2026-12-03T00:25:15+00:00",
+ "updated": "2026-12-03T15:26:14+00:00",
  "items": [
+  {
+   "id": "https://www.truckingdive.com/news/old-dominion-freight-line-adds-specialized-time-sensitive-freight-service/876037/",
+   "title": "Old Dominion Freight Line adds specialized time-sensitive freight service",
+   "url": "https://www.truckingdive.com/news/old-dominion-freight-line-adds-specialized-time-sensitive-freight-service/876037/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "The new offering, OD Critical, caters to customers’ unique needs as the industry works to aid data center development.",
+   "published": "2026-12-03T15:12:00+00:00"
+  },
+  {
+   "id": "https://joc.com/article/air-freight-rates-spike-as-peak-season-ai-demand-tighten-capacity-6334361",
+   "title": "Air freight rates spike as peak season, AI demand tighten capacity",
+   "url": "https://joc.com/article/air-freight-rates-spike-as-peak-season-ai-demand-tighten-capacity-6334361",
+   "source": "JOC",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Rates",
+    "Capacity",
+    "Tech"
+   ],
+   "excerpt": "The traditional year-end rush is being reinforced by strong US demand for data center equipment, including semiconductors and servers from Taiwan and South Korea",
+   "published": "2026-12-03T15:05:14+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/hyundai-opens-2b-ev-plant",
+   "title": "Hyundai opens $2 billion EV plant in tougher global market",
+   "url": "https://www.ttnews.com/articles/hyundai-opens-2b-ev-plant",
+   "source": "Transport Topics",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "The plant can produce 200,000 EVs annually as Hyundai faces weaker demand, Chinese competition and U.S. tariffs projected to cost $3 billion.",
+   "published": "2026-12-03T14:57:08+00:00"
+  },
+  {
+   "id": "https://www.supplychaindive.com/news/paper-plastic-groups-respond-to-new-tariff-proposal/876135/",
+   "title": "Paper, plastic groups respond to new tariff proposal",
+   "url": "https://www.supplychaindive.com/news/paper-plastic-groups-respond-to-new-tariff-proposal/876135/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "While applauding the administration’s approach, the Plastics Industry Association and American Forest & Paper Association call for cautious trade measures.",
+   "published": "2026-12-03T14:53:38+00:00"
+  },
+  {
+   "id": "https://www.truckingdive.com/news/ata-offers-6-recommendation-roadmap-to-curb-eld-fraud/876186/",
+   "title": "ATA offers 6-recommendation roadmap to curb ELD fraud",
+   "url": "https://www.truckingdive.com/news/ata-offers-6-recommendation-roadmap-to-curb-eld-fraud/876186/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation",
+    "Fraud",
+    "Tech"
+   ],
+   "excerpt": "A working group formed by the associations’ safety policy committee developed the plan, which builds on FMCSA’s recent crackdown on noncompliant devices.",
+   "published": "2026-12-03T14:37:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587535",
+   "title": "US rail freight climbs 6.6% in latest week as intermodal surges 10%",
+   "url": "https://www.freightwaves.com/news/us-rail-freight-climbs-6-6-in-latest-week-as-intermodal-surges-10",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "Freight moving on U.S. railroads rose 6.6% in the week ending November 28 from a year ago, according to the Association of American Railroads, as intermodal shipments drove the increase. Intermodal volume of containers and trailers was better by 10%, while carload commodities improved by 2.6%, AAR…",
+   "published": "2026-12-03T14:27:31+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587411",
+   "title": "UPS worker admitted stealing $46K in Pokémon cards, affidavit says",
+   "url": "https://www.freightwaves.com/news/ups-worker-admitted-stealing-46k-in-pokemon-cards-affidavit-says",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "Deputies arrested UPS employee Matthew Mazur in Stuart, Florida, on Nov. 27. He faces charges in the theft of 52 Pokémon card packs worth $46,065 from a misrouted shipment. Mazur admitted taking them, according to the arrest affidavit. A card shop worker helped uncover the theft after buying three…",
+   "published": "2026-12-03T13:51:54+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/oil-prices-fighting-hormuz",
+   "title": "Oil prices ease as traders assess fighting over Hormuz",
+   "url": "https://www.ttnews.com/articles/oil-prices-fighting-hormuz",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Diesel"
+   ],
+   "excerpt": "Brent crude fell 1.4% to $93.90 a barrel after adding more than 5% over two sessions. Traders remain on edge amid escalating warfare.",
+   "published": "2026-12-03T13:41:23+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587377",
+   "title": "Closing the Gap Between Yard and Transportation",
+   "url": "https://www.freightwaves.com/news/closing-the-gap-between-yard-and-transportation",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [],
+   "excerpt": "Many companies still manage freight between their own facilities with spreadsheets and phone calls, and they pay for it in idle drivers, empty miles and underused equipment. Learn how an asset-based TMS connects shuttle dispatching with yard and dock operations, and see how a major U.S.",
+   "published": "2026-12-03T13:40:45+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587528",
+   "title": "Why safer trucking fleets pay less per truck for insurance",
+   "url": "https://www.freightwaves.com/news/acrisure-trucking-insurance-cost-per-truck",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "A trucking company can pay as little as $5,000 a year to insure each truck or as much as $30,000, according to Zach Trepanier, head of transportation, North America, at insurance broker and fintech Acrisure. He said where a fleet lands depends on whether underwriters believe its safety record will…",
+   "published": "2026-12-03T13:00:00+00:00"
+  },
+  {
+   "id": "https://theloadstar.com/?p=329449",
+   "title": "FMC chair promises clampdown on ‘egregious charges’ by liners",
+   "url": "https://theloadstar.com/fmc-chair-promises-clampdown-on-egregious-charges-by-liners/",
+   "source": "The Loadstar",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "Carriers have been warned that the US Federal Maritime Commission (FMC) is embracing a firmer stance on enforcement, following Covid-era behaviour by carriers that resulted in a wave of claims for unfair charging practices. FMC chair Laura Di Bella told The Loadstar that shipping lines wishing to…",
+   "published": "2026-12-03T12:42:17+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587349",
+   "title": "Optym pairs AI agents with its optimization engine as it pushes into truckload",
+   "url": "https://www.freightwaves.com/news/optym-ai-agents-truckload-optimization",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Rates",
+    "Tech"
+   ],
+   "excerpt": "Optym, a Dallas-based transportation optimization software company, added a dedicated truckload track to its Convergence 2026 conference , held Nov. 1-3 in Frisco, Texas. A year earlier, only three truckload carriers attended the event, which was built around less-than-truckload planning.",
+   "published": "2026-12-03T12:30:00+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=587415",
    "title": "Trade volatility, strategic M&A drive record quarter for Descartes",
@@ -980,169 +1155,6 @@
    ],
    "excerpt": "Flatbed spot linehaul rates paid to carriers averaged $2.62 per mile last week, minus fuel, up 0.9%, or $0.03 per mile, from the week before. Rates climbed 31.9%, or $0.63 per mile, year over year and held 26.2%, or $0.55 per mile, above the nine-year seasonal average of $2.07 per mile, near the…",
    "published": "2026-11-30T20:27:52+00:00"
-  },
-  {
-   "id": "https://www.dat.com/blog/?p=27768",
-   "title": "Dry Van Report: Single-family housing permits point to a softer spring",
-   "url": "https://www.dat.com/blog/dry-van-report-single-family-housing-permits-point-to-a-softer-spring",
-   "source": "DAT iQ",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Diesel"
-   ],
-   "excerpt": "Dry van spot linehaul rates paid to carriers averaged $2.40 per mile last week, minus fuel, up 5.9%, or $0.14 per mile, from the week before. Rates climbed 38.8%, or $0.67 per mile, year over year and held 28.6%, or $0.54 per mile, above the nine-year seasonal average of $1.86 per mile, near the…",
-   "published": "2026-11-30T20:12:54+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=104950",
-   "title": "Ticket cameras are spreading. Drivers could pay the price",
-   "url": "https://landline.media/ticket-cameras-are-spreading-drivers-could-pay-the-price/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "Speed cameras and red-light cameras are spreading. Some states are fighting over the rules. See where drivers face fines and where voters get a say.",
-   "published": "2026-11-30T20:10:31+00:00"
-  },
-  {
-   "id": "https://www.dcvelocity.com/transportation/trucking/last-mile/fareye-says-appliance-fleets-and-retailers-must-balance-black-friday-cyber-monday-deliveries",
-   "title": "FarEye says appliance fleets and retailers must balance Black Friday & Cyber Monday deliveries",
-   "url": "https://www.dcvelocity.com/transportation/trucking/last-mile/fareye-says-appliance-fleets-and-retailers-must-balance-black-friday-cyber-monday-deliveries",
-   "source": "DC Velocity",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Capacity"
-   ],
-   "excerpt": "Fleets and retailers delivering bulky appliances must plan ahead of the winter peak in order to ensure they have enough trucking capacity to balance Black Friday orders with Cyber Monday orders, according to last mile management tech provider FarEye. According to FarEye, that approach is crucial…",
-   "published": "2026-11-30T19:27:07+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=104945",
-   "title": "Delaware to increase tolls at major bridge crossing",
-   "url": "https://landline.media/delaware-to-increase-tolls-at-major-bridge-crossing/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "Tolls are set to increase along a popular bridge crossing in Delaware. Find out how much they’ll go up and where those funds will go.",
-   "published": "2026-11-30T19:07:05+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=104941",
-   "title": "Imagine losing your rig over $15",
-   "url": "https://landline.media/imagine-losing-your-rig-over-15/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "Truckers know about surprise tows. In Chicago, the city towed and sold vehicles for $15 without mailing a warning first.",
-   "published": "2026-11-30T19:00:22+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587134",
-   "title": "CargoNet warns cargo thieves are getting hired by trucking companies to steal freight",
-   "url": "https://www.freightwaves.com/news/cargonet-warns-cargo-thieves-are-getting-hired-by-trucking-companies-to-steal-freight",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "Criminals are getting hired by legitimate trucking companies and using their access to steal freight, according to CargoNet. The scheme begins when suspects apply for driver or dispatcher positions through social media job advertisements. Once hired, these individuals gain access to official…",
-   "published": "2026-11-30T18:35:05+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=104935",
-   "title": "Denied: FMCSA again rejects prison transport company’s exemption",
-   "url": "https://landline.media/denied-fmcsa-again-rejects-prison-transport-companys-exemption/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "Truck safety groups told FMCSA to reject a prison transportation company’s hours-of-service exemption. The agency listened.",
-   "published": "2026-11-30T18:30:39+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587220",
-   "title": "Lithuanian Post wins auction to run Estonia’s postal service",
-   "url": "https://www.freightwaves.com/news/lithuanian-post-wins-auction-to-run-estonias-postal-service",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "Lithuania’s postal service is poised to take over Estonia’s national postal and e-commerce logistics company after submitting the highest bid for Eesti Post, in a remarkable scenario that would see a country privatize its postal service by selling to another government-owned postal service.",
-   "published": "2026-11-30T18:30:01+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587175",
-   "title": "US authorities crack down on $5.8B fake postal label problem",
-   "url": "https://www.freightwaves.com/news/us-authorities-crack-down-on-5-8b-fake-postal-label-problem",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "Two logistics companies and their owner have agreed to pay $300,000 and permanently cease using the U.S. Postal Service to mail parcels to settle charges that they shipped thousands of packages with counterfeit labels, amid warnings that the agency’s enforcement program has holes.",
-   "published": "2026-11-30T16:18:16+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16579297",
-   "title": "Tips for growing internal talent",
-   "url": "https://www.ccjdigital.com/business/workforce-development/article/16579297/fleet-employee-retention-how-talent-development-reduces-turnover",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "Employee development doesn't begin when someone is identified as a future leader, but rather the moment a new hire walks through the door. Today's workforce expects more than a paycheck. Employees want opportunities to grow, learn new skills and build meaningful careers.",
-   "published": "2026-11-30T15:57:24+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/california-fmcsa-new-york-cdl",
-   "title": "California cites New York CDL ruling in $158M FMCSA dispute",
-   "url": "https://www.ttnews.com/articles/california-fmcsa-new-york-cdl",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "California made its request the same day the U.S. Court of Appeals for the Second Circuit sided with New York in its challenge to FMCSA’s withholding of funds.",
-   "published": "2026-11-30T15:44:17+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587153",
-   "title": "Trump administration proposes fresh tariffs of up to 35% on 14 countries",
-   "url": "https://www.freightwaves.com/news/trump-administration-proposes-fresh-tariffs-of-up-to-35-on-14-countries",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "The Trump administration is proposing new tariffs of up to 35% on imports from 14 countries, including major manufacturing hubs such as China, the European Union, Vietnam and India. The Office of the United States Trade Representative (USTR) announced Wednesday that it had determined manufacturing…",
-   "published": "2026-11-30T15:17:47+00:00"
   }
  ]
 }
