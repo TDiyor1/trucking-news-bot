@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-03T17:26:05+00:00",
+ "updated": "2026-12-03T17:56:07+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=587580",
+   "title": "CDL arrests top 5,100 as feds ramp up trucking enforcement",
+   "url": "https://www.freightwaves.com/news/cdl-arrests-top-5100-as-feds-ramp-up-trucking-enforcement",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "Federal authorities have arrested 5,188 individuals in connection with commercial driver’s license (CDL) enforcement operations, as the Trump administration expands its crackdown on improperly licensed truck drivers, motor carriers and driver training schools .",
+   "published": "2026-12-03T17:24:20+00:00"
+  },
   {
    "id": "https://www.ccjdigital.com/16579851",
    "title": "DHS, DOT revoke over 5,100 CDLs held by undocumented drivers",
@@ -1136,18 +1150,6 @@
    ],
    "excerpt": "The new round of US tariffs is unlikely to arrest the decline in transpacific rates, even though another round of front-loading could occur. On 25 November, the Trump administration proposed additional tariffs on the 14 countries that account for the most US imports, expected to be effective in…",
    "published": "2026-12-01T11:57:59+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16541918",
-   "title": "Decker Truck Line's bot saves 12 hours a week",
-   "url": "https://www.ccjdigital.com/ccj-innovators/article/16541918/rosie-the-rpa-bot-decker-truck-lines-night-shift",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "CCJ Innovators profiles carriers and fleets that have found innovative ways to overcome trucking’s challenges. If you know a carrier that has displayed innovation, contact CCJ Chief Editor Jason Cannon at jasoncannon@fusable.com or 800-633-5953 . When Brent Ellis, Decker Truck Lines’ vice president…",
-   "published": "2026-12-01T07:54:00+00:00"
   }
  ]
 }
