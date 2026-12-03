@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-03T15:26:14+00:00",
+ "updated": "2026-12-03T15:48:17+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=587543",
+   "title": "Trucking, rail and intermodal groups back permitting reform bill awaiting Trump signature",
+   "url": "https://www.freightwaves.com/news/trucking-rail-and-intermodal-groups-back-permitting-reform-bill-awaiting-trump-signature",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Regulation",
+    "Ports/Rail"
+   ],
+   "excerpt": "The freight transportation industry welcomed Congress’s passage of a sweeping federal permitting overhaul, saying it could speed infrastructure projects. The House of Representatives passed the Bipartisan American Affordability and Jobs Act (BAAJA) 249-176 on Dec. 1.",
+   "published": "2026-12-03T15:31:47+00:00"
+  },
   {
    "id": "https://www.truckingdive.com/news/old-dominion-freight-line-adds-specialized-time-sensitive-freight-service/876037/",
    "title": "Old Dominion Freight Line adds specialized time-sensitive freight service",
@@ -1139,22 +1154,6 @@
    ],
    "excerpt": "Reefer spot linehaul rates paid to carriers averaged $2.91 per mile last week, minus fuel, up 3.4%, or $0.10 per mile, from the week before. Rates climbed 37.4%, or $0.80 per mile, year over year and held 30.6%, or $0.68 per mile, above the nine-year seasonal average of $2.23 per mile, near the top…",
    "published": "2026-11-30T20:42:04+00:00"
-  },
-  {
-   "id": "https://www.dat.com/blog/?p=27771",
-   "title": "Flatbed Report: Farm equipment sales sit 30% below normal as harvest ends",
-   "url": "https://www.dat.com/blog/flatbed-report-farm-equipment-sales-sit-30-below-normal-as-harvest-ends",
-   "source": "DAT iQ",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Diesel"
-   ],
-   "excerpt": "Flatbed spot linehaul rates paid to carriers averaged $2.62 per mile last week, minus fuel, up 0.9%, or $0.03 per mile, from the week before. Rates climbed 31.9%, or $0.63 per mile, year over year and held 26.2%, or $0.55 per mile, above the nine-year seasonal average of $2.07 per mile, near the…",
-   "published": "2026-11-30T20:27:52+00:00"
   }
  ]
 }
