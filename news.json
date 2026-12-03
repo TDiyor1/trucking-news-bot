@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-02T23:55:02+00:00",
+ "updated": "2026-12-03T00:25:15+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=587415",
+   "title": "Trade volatility, strategic M&A drive record quarter for Descartes",
+   "url": "https://www.freightwaves.com/news/trade-volatility-strategic-ma-drive-record-quarter-for-descartes",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "Descartes Systems Group posted another record quarterly performance on Wednesday after the market closed. A volatile trade and geopolitical landscape continued to push more logistics operators to Descartes’ network. Descartes ( NASDAQ: DSGX ) reported consolidated revenue of $218 million for its…",
+   "published": "2026-12-02T23:33:19+00:00"
+  },
   {
    "id": "https://www.ttnews.com/articles/us-copper-imports-drop",
    "title": "U.S. copper imports fall as China premium rebounds",
@@ -1129,23 +1143,6 @@
    ],
    "excerpt": "The Trump administration is proposing new tariffs of up to 35% on imports from 14 countries, including major manufacturing hubs such as China, the European Union, Vietnam and India. The Office of the United States Trade Representative (USTR) announced Wednesday that it had determined manufacturing…",
    "published": "2026-11-30T15:17:47+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/vinfast-buys-mexico-plant",
-   "title": "VinFast buys Mercedes, Nissan’s Mexico plant for $370M",
-   "url": "https://www.ttnews.com/articles/vinfast-buys-mexico-plant",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs",
-    "Capacity"
-   ],
-   "excerpt": "The deal will give VinFast a factory in Aguascalientes with a capacity to make 200,000 vehicles annually, the company said Nov. 30.",
-   "published": "2026-11-30T15:15:53+00:00"
   }
  ]
 }
