@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-03T18:47:23+00:00",
+ "updated": "2026-12-03T18:56:12+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=586991",
+   "title": "Kleinschmidt backs Tabi Connect with Series A investment, eyes 2027 rollout of quote-time capacity tool",
+   "url": "https://www.freightwaves.com/news/kleinschmidt-backs-tabi-connect-with-series-a-investment-eyes-2027-rollout-of-quote-time-capacity-tool",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Capacity"
+   ],
+   "excerpt": "Kleinschmidt is testing a product integration with Tabi Connect that would bring predictive carrier-capacity data into freight brokers’ quoting workflows, with approximately 17 to 20 carriers participating in the beta and a broader rollout targeted for early 2027, Kleinschmidt CEO Dan Heinen said.…",
+   "published": "2026-12-03T18:48:45+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=587580",
    "title": "CDL arrests top 5,100 as feds ramp up trucking enforcement",
@@ -1133,23 +1148,6 @@
    ],
    "excerpt": "Intramotev, the St. Louis-based technology company building autonomous freight railcars, announced a new agreement with Watco, one of North America’s largest short line railroad holding companies . Under the pact, Watco will deploy Intramotev’s TugVolt technology at a second site in Seadrift,…",
    "published": "2026-12-01T12:55:11+00:00"
-  },
-  {
-   "id": "https://theloadstar.com/?p=329287",
-   "title": "Transpac rates still on the slide, despite prospect of more US tariffs",
-   "url": "https://theloadstar.com/transpac-rates-still-on-the-slide-despite-prospect-of-more-us-tariffs/",
-   "source": "The Loadstar",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Tariffs"
-   ],
-   "excerpt": "The new round of US tariffs is unlikely to arrest the decline in transpacific rates, even though another round of front-loading could occur. On 25 November, the Trump administration proposed additional tariffs on the 14 countries that account for the most US imports, expected to be effective in…",
-   "published": "2026-12-01T11:57:59+00:00"
   }
  ]
 }
