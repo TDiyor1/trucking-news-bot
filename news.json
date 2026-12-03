@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-03T16:56:06+00:00",
+ "updated": "2026-12-03T17:26:05+00:00",
  "items": [
+  {
+   "id": "https://www.ccjdigital.com/16579851",
+   "title": "DHS, DOT revoke over 5,100 CDLs held by undocumented drivers",
+   "url": "https://www.ccjdigital.com/regulations/safety-compliance/article/16579851/dhs-dot-remove-5188-illegal-cdls-in-trucking-safety-crackdown",
+   "source": "CCJ",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "Federal officials announced Thursday that a joint enforcement operation between the Department of Homeland Security and the Department of Transportation has removed 5,188 commercial driver's licenses held by people in the U.S. illegally since September.",
+   "published": "2026-12-03T16:57:49+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/trump-expired-tariffs-lawsuit",
+   "title": "Trump’s expired tariffs face lawsuit for $31B in refunds",
+   "url": "https://www.ttnews.com/articles/trump-expired-tariffs-lawsuit",
+   "source": "Transport Topics",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "A fruit importer and specialty chemicals manufacturer filed a proposed class action lawsuit this week in the U.S. Court of International Trade challenging 10% levies that were in effect from February to July.",
+   "published": "2026-12-03T16:38:23+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=587551",
    "title": "Old Dominion extends positive LTL tonnage streak to 3 months",
@@ -1120,39 +1148,6 @@
    "tags": [],
    "excerpt": "CCJ Innovators profiles carriers and fleets that have found innovative ways to overcome trucking’s challenges. If you know a carrier that has displayed innovation, contact CCJ Chief Editor Jason Cannon at jasoncannon@fusable.com or 800-633-5953 . When Brent Ellis, Decker Truck Lines’ vice president…",
    "published": "2026-12-01T07:54:00+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16542157",
-   "title": "Tight capacity and rising diesel keep truckload rates elevated heading into 2027",
-   "url": "https://www.ccjdigital.com/economic-trends/freight-demand/article/16542157/truckload-rates-climb-in-late-2026-but-fuel-and-costs-squeeze-fleets",
-   "source": "CCJ",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Diesel",
-    "Capacity"
-   ],
-   "excerpt": "Supply-side constraints , federal enforcement on driver licensing and record-high diesel prices are keeping truckload rates elevated heading into the holiday peak season, even as freight demand remains uneven and carrier margins stay under pressure. Data across the third and fourth quarters of 2026…",
-   "published": "2026-12-01T07:52:00+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16579394",
-   "title": "Truck parking study: Minnesota short 1,600 spaces",
-   "url": "https://www.ccjdigital.com/regulations/article/16579394/truck-parking-study-minnesota-short-1600-spaces",
-   "source": "CCJ",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "Trucking news and briefs for Tuesday, Dec. 1, 2026: Minnesota IDs truck parking deficit of 1,600 spaces The Minnesota Department of Transportation has released a new report on truck parking , detailing future transportation improvements that can help increase safety, reduce public and private…",
-   "published": "2026-12-01T06:57:00+00:00"
   }
  ]
 }
