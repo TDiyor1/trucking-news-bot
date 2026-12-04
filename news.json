@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:17:51+00:00",
+ "updated": "2026-12-04T16:48:07+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/cmv-safety-concern-report-it",
@@ -14,6 +14,20 @@
    ],
    "excerpt": "CMV drivers and professionals are the first to spot issues on the road. The Federal Motor Carrier Safety Administration (FMCSA) Complaint Center provides a streamlined way to report concerns.",
    "published": "2026-12-07T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587721",
+   "title": "Class 8 truck orders skyrocket 147% in November, hit four-year high",
+   "url": "https://www.freightwaves.com/news/class-8-truck-orders-skyrocket-147-in-november-hit-four-year-high",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "North American Class 8 truck orders surged to their highest level in more than four years in November. Preliminary Class 8 net orders totaled 50,100 units in November, up 240% from October and 147% year over year, according to data released Friday by FTR Transportation Intelligence .",
+   "published": "2026-12-04T16:04:40+00:00"
   },
   {
    "id": "https://www.ttnews.com/articles/court-cuts-cummins-damages",
@@ -1132,20 +1146,6 @@
    ],
    "excerpt": "Importers that miss the 24-hour deadline on their importer security filing, or ISF, for ocean cargo can face a $5,000 liquidated damages claim from U.S. Customs and Border Protection for each violation. A June executive order tells the Homeland Security secretary to step up enforcement of…",
    "published": "2026-12-02T12:00:00+00:00"
-  },
-  {
-   "id": "https://theloadstar.com/?p=329350",
-   "title": "Tradelanes: The ill wind that blows LatAm perishables shippers no good",
-   "url": "https://theloadstar.com/the-ill-wind-that-blows-latam-perishables-shippers-no-good/",
-   "source": "The Loadstar",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "Spare a thought for exporters from South America: while many perishables shippers face seriously depleted export sales – the impact of El Niño on their crops – others are worried over regulatory hurdles or airport disruptions getting in the way of sales.",
-   "published": "2026-12-02T11:31:12+00:00"
   }
  ]
 }
