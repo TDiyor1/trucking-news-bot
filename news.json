@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:17:47+00:00",
+ "updated": "2026-12-04T15:47:49+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/cmv-safety-concern-report-it",
@@ -14,6 +14,20 @@
    ],
    "excerpt": "CMV drivers and professionals are the first to spot issues on the road. The Federal Motor Carrier Safety Administration (FMCSA) Complaint Center provides a streamlined way to report concerns.",
    "published": "2026-12-07T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.truckingdive.com/news/mid-west-truckers-association-president-to-retire/876297/",
+   "title": "Mid-West Truckers Association president to retire",
+   "url": "https://www.truckingdive.com/news/mid-west-truckers-association-president-to-retire/876297/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "Don Schaefer, who has represented the organization since 1992, will step down Dec. 31.",
+   "published": "2026-12-04T15:36:00+00:00"
   },
   {
    "id": "https://www.truckingdive.com/news/nmfta-evaluates-potential-mixed-freight-rule-update/876185/",
@@ -1131,20 +1145,6 @@
    "tags": [],
    "excerpt": "C.H. Robinson is on the verge of its $3 billion debt offering to finance the acquisition of RXO, with the two key bond ratings agencies holding the company’s ratings where they were prior to the announcement of the deal. However, the actions taken Monday by S&P Global Ratings and Moody’s do…",
    "published": "2026-12-01T21:45:46+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587361",
-   "title": "More than a third of Port of Long Beach import containers wait 9 days or more for rail",
-   "url": "https://www.freightwaves.com/news/more-than-a-third-of-port-of-long-beach-import-containers-wait-9-days-or-more-for-rail",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "Is it time to cancel Christmas? More than a third of rail-bound containers entering the busiest U.S import gateway sit for 9 or more days before getting a lift inland. On Nov. 30, 38.3% of import boxes waiting for on-dock trains at Los Angeles had sat 9+ days, against 35.9% as of Dec.",
-   "published": "2026-12-01T20:38:55+00:00"
   }
  ]
 }
