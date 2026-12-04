@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:14:27+00:00",
+ "updated": "2026-12-04T00:44:32+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/cmv-safety-concern-report-it",
@@ -14,6 +14,20 @@
    ],
    "excerpt": "CMV drivers and professionals are the first to spot issues on the road. The Federal Motor Carrier Safety Administration (FMCSA) Complaint Center provides a streamlined way to report concerns.",
    "published": "2026-12-07T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587668",
+   "title": "Samsara touts large customer wins; beats FQ3 expectations",
+   "url": "https://www.freightwaves.com/news/samsara-touts-large-customer-wins-beats-fq3-expectations",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "Samsara announced a record number of large account additions in conjunction with its fiscal third-quarter report, which was better than expected. The San Francisco-based fleet telematics and safety technology company also raised its earnings outlook for the year.",
+   "published": "2026-12-04T00:13:37+00:00"
   },
   {
    "id": "https://www.freightwaves.com/?p=587664",
@@ -1127,20 +1141,6 @@
    ],
    "excerpt": "With diesel near $6 a gallon, fuel has become the cost fleets can least afford to ignore.&nbsp;The next-generation EDGE TOPKIT+® from TRANSTEX meets it head-on: a proven 4.4% fuel savings, a stronger and simpler design, and a lifetime warranty.",
    "published": "2026-12-01T17:00:00+00:00"
-  },
-  {
-   "id": "https://www.logisticsmgmt.com/article/national_diesel_average_declines_for_fifth_consecutive_week_reports_eia",
-   "title": "National diesel average declines, for fifth consecutive week, reports EIA",
-   "url": "https://www.logisticsmgmt.com/article/national_diesel_average_declines_for_fifth_consecutive_week_reports_eia",
-   "source": "Logistics Management",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Diesel"
-   ],
-   "excerpt": "The national average price per gallon of diesel gasoline declined for the fifth consecutive week, according to data issued today by the Department of Energy’s Energy Information Administration (EIA). For the week of November 30, the national average price per gallon, at $5.474, saw a $0.221-cent…",
-   "published": "2026-12-01T16:26:00+00:00"
   }
  ]
 }
