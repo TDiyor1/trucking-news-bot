@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:34:21+00:00",
+ "updated": "2026-12-04T15:17:47+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/cmv-safety-concern-report-it",
@@ -16,6 +16,36 @@
    "published": "2026-12-07T05:00:00+00:00"
   },
   {
+   "id": "https://www.truckingdive.com/news/nmfta-evaluates-potential-mixed-freight-rule-update/876185/",
+   "title": "NMFTA evaluates potential mixed-freight rule update",
+   "url": "https://www.truckingdive.com/news/nmfta-evaluates-potential-mixed-freight-rule-update/876185/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "The association rejected previous dockets following industry feedback, but another review could prompt a decision this December.",
+   "published": "2026-12-04T15:05:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587676",
+   "title": "Feds want to redefine freight brokers as cargo theft losses hit $725 million",
+   "url": "https://www.freightwaves.com/news/feds-want-to-redefine-freight-brokers-as-cargo-theft-losses-hit-725-million",
+   "source": "FreightWaves",
+   "audience": [
+    "Broker"
+   ],
+   "tags": [
+    "Regulation",
+    "Fraud"
+   ],
+   "excerpt": "Federal officials want Congress to revise the statutory definition of a freight broker to combat cargo theft. Estimated losses across the United States reached $725 million in 2025, a 60% annual increase. Proposed legislative changes target unauthorized brokerage activities, including…",
+   "published": "2026-12-04T15:02:41+00:00"
+  },
+  {
    "id": "https://www.freightcaviar.com/stories/uber-freight-2027-rate-forecast",
    "title": "🎣 Uber Forecasts Double Digits",
    "url": "https://www.freightcaviar.com/stories/uber-freight-2027-rate-forecast",
@@ -28,6 +58,21 @@
    ],
    "excerpt": "Uber Freight forecasts a 12.5% rise in dry van contract rates for 2027, while Dollar Tree and J&J tackle higher shipping costs.",
    "published": "2026-12-04T13:55:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587701",
+   "title": "Low-cost parcel carrier Gofo raises 2027 shipping rates",
+   "url": "https://www.freightwaves.com/news/low-cost-parcel-carrier-gofo-raises-2027-shipping-rates",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Rates",
+    "Ports/Rail"
+   ],
+   "excerpt": "Regional last-mile delivery startup Gofo announced on Tuesday a 5.2% general rate increase for 2027 after not increasing service fees in the current year, a reflection of its aggressive pricing strategy for capturing shipping business from more established carriers.",
+   "published": "2026-12-04T13:53:54+00:00"
   },
   {
    "id": "https://www.ttnews.com/articles/oil-prices-seasonal-dip-glut",
@@ -44,6 +89,20 @@
    "published": "2026-12-04T13:14:50+00:00"
   },
   {
+   "id": "https://www.freightwaves.com/?p=587693",
+   "title": "XPO sees LTL tonnage growth accelerate in November",
+   "url": "https://www.freightwaves.com/news/xpo-sees-ltl-tonnage-growth-accelerate-in-november",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "Less-than-truckload carrier XPO saw tonnage growth accelerate again in November. XPO ( NYSE: XPO ) reported year-over-year tonnage growth of 8.6% in November, which followed a 6.3% increase in October. Growth during the recent month accelerated on both a y/y and a two-year-stacked comparison.…",
+   "published": "2026-12-04T13:06:34+00:00"
+  },
+  {
    "id": "https://www.ttnews.com/articles/energy-transfer-seeks-approval",
    "title": "Energy Transfer seeks swift approval for Oracle pipeline",
    "url": "https://www.ttnews.com/articles/energy-transfer-seeks-approval",
@@ -56,6 +115,20 @@
     "Tariffs"
    ],
    "excerpt": "Energy Transfer has asked federal regulators to quickly approve a natural gas pipeline it is planning to build to power Oracle's $165 billion data center in New Mexico.",
+   "published": "2026-12-04T13:00:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587653",
+   "title": "ASCM’s Eshkenazi says AI built on bad processes and data won’t work",
+   "url": "https://www.freightwaves.com/news/ascm-eshkenazi-ai-supply-chain-maturity",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "Supply chain organizations are deploying artificial intelligence. What they need to do before deploying is first redesign their processes, evaluate their data, or develop the people who will use it. This was one of many takeaways Association for Supply Chain Management (ASCM) CEO Abe Eshkenazi told…",
    "published": "2026-12-04T13:00:00+00:00"
   },
   {
@@ -1072,76 +1145,6 @@
    ],
    "excerpt": "Is it time to cancel Christmas? More than a third of rail-bound containers entering the busiest U.S import gateway sit for 9 or more days before getting a lift inland. On Nov. 30, 38.3% of import boxes waiting for on-dock trains at Los Angeles had sat 9+ days, against 35.9% as of Dec.",
    "published": "2026-12-01T20:38:55+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=104974",
-   "title": "Is trucking oversight failing? Senator wants answers",
-   "url": "https://landline.media/is-trucking-oversight-failing-senator-wants-answers/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Fraud"
-   ],
-   "excerpt": "A string of recent reports has highlighted fraud and its connection to the trucking industry. Now, one Senator is sounding the alarm.",
-   "published": "2026-12-01T20:29:41+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=104968",
-   "title": "Dec. 11 highway bill deadline looms. What does it mean?",
-   "url": "https://landline.media/dec-11-highway-bill-deadline-looms-what-does-it-mean/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "The current highway bill expires on Dec. 11. A temporary extension is the most likely scenario. Then what happens after that?",
-   "published": "2026-12-01T19:41:56+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=104962",
-   "title": "Cheaper truck parking? Newcomer bets on a smaller middleman cut",
-   "url": "https://landline.media/cheaper-truck-parking-newcomer-bets-on-a-smaller-middleman-cut/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "Park Graph, a new truck parking service, says lot owners keep more of every booking. Could that mean cheaper parking for you? Here's how it works.",
-   "published": "2026-12-01T19:40:16+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587341",
-   "title": "FedEx orders 16 Boeing 777 freighter aircraft to replace MD-11s",
-   "url": "https://www.freightwaves.com/news/fedex-orders-16-large-777-freighter-aircraft-from-boeing",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "FedEx Corp. is the first integrated express carrier to commit to a next-generation widebody freighter aircraft, announcing on Tuesday that it has signed an agreement with Boeing to purchase eight current-model 777 cargo jets and eight 777-8s over the next seven years.",
-   "published": "2026-12-01T19:26:49+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=104958",
-   "title": "Financial discipline is critical in current freight landscape",
-   "url": "https://landline.media/financial-discipline-is-critical-in-current-freight-landscape/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "Technically, the freight market remains in an upcycle, but fragility could make it one of the most short-lived.",
-   "published": "2026-12-01T19:17:45+00:00"
   }
  ]
 }
