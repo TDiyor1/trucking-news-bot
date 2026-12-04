@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:47:52+00:00",
+ "updated": "2026-12-04T19:00:24+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/cmv-safety-concern-report-it",
@@ -14,6 +14,32 @@
    ],
    "excerpt": "CMV drivers and professionals are the first to spot issues on the road. The Federal Motor Carrier Safety Administration (FMCSA) Complaint Center provides a streamlined way to report concerns.",
    "published": "2026-12-07T05:00:00+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=105031",
+   "title": "Stranded drivers, truckers get more protection on the road",
+   "url": "https://landline.media/stranded-drivers-truckers-get-more-protection-on-the-road/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "Move-over laws now reach beyond emergency crews. Learn how states are protecting truckers and others on the road.",
+   "published": "2026-12-04T19:00:05+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=105027",
+   "title": "Truck restriction plan moving forward",
+   "url": "https://landline.media/truck-restriction-plan-moving-forward/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "A Texas city has been planning on restricting truck traffic on a busy highway since October. More details have been released.",
+   "published": "2026-12-04T18:57:25+00:00"
   },
   {
    "id": "https://www.logisticsmgmt.com/article/white_house_formally_signs_bipartisan_american_affordability_and_jobs_act_into_law",
@@ -1121,32 +1147,6 @@
    ],
    "excerpt": "A new round of proposed tariffs by the Trump administration could spark more frontloading by importers on the critical trans-Pacific trade lane, an analyst says. The U.S. Trade Representative this week said that the industrial practices of China, the European Union and 12 other countries create…",
    "published": "2026-12-02T14:58:14+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587428",
-   "title": "Oregon, Texas sideline 63 trucks as safety enforcement intensifies",
-   "url": "https://www.freightwaves.com/news/oregon-texas-sideline-63-trucks-as-safety-enforcement-intensifies",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "Commercial vehicle enforcement officers across the U.S. and Canada have removed dozens of unsafe trucks and drivers from highways in recent weeks, uncovering hundreds of violations involving defective equipment, improper licensing, overweight freight and falsified electronic logging records.",
-   "published": "2026-12-02T14:52:46+00:00"
-  },
-  {
-   "id": "https://www.truckingdive.com/news/atri-trucking-congestion-costs-topped-128b-in-2024-despite-fewer-truck-mi/875992/",
-   "title": "ATRI: Trucking congestion costs topped $128B in 2024 despite fewer truck miles",
-   "url": "https://www.truckingdive.com/news/atri-trucking-congestion-costs-topped-128b-in-2024-despite-fewer-truck-mi/875992/",
-   "source": "Trucking Dive",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "The industry lost 1.24 billion hours in productivity that year, equal to more than 451,000 drivers sitting idle for a year.",
-   "published": "2026-12-02T14:48:00+00:00"
   }
  ]
 }
