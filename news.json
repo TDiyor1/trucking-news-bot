@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:18:14+00:00",
+ "updated": "2026-12-04T19:48:04+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/cmv-safety-concern-report-it",
@@ -16,6 +16,34 @@
    "published": "2026-12-07T05:00:00+00:00"
   },
   {
+   "id": "https://joc.com/article/teslas-houston-project-cargo-now-causing-delays-on-domestic-intermodal-6335123",
+   "title": "Tesla’s Houston project cargo now causing delays on domestic intermodal",
+   "url": "https://joc.com/article/teslas-houston-project-cargo-now-causing-delays-on-domestic-intermodal-6335123",
+   "source": "JOC",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "Union Pacific has been handling project cargo for the automaker, which has injected unanticipated ocean container volumes into the railroad's Houston-area terminals.",
+   "published": "2026-12-04T19:32:15+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=105043",
+   "title": "Overpay to get paid? California accuses Pilot of juicing gas prices",
+   "url": "https://landline.media/overpay-to-get-paid-california-accuses-pilot-of-juicing-gas-prices/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "$6 gas in California? The state says Pilot had a hand in it. It’s not the first time Pilot’s numbers drew scrutiny.",
+   "published": "2026-12-04T19:31:19+00:00"
+  },
+  {
    "id": "https://landline.media/?p=105039",
    "title": "Cybersecurity concerns fuel OOIDA’s support for Connected Vehicle bill",
    "url": "https://landline.media/cybersecurity-concerns-fuel-ooidas-support-for-connected-vehicle-bill/",
@@ -29,6 +57,21 @@
    ],
    "excerpt": "Passing the Connected Vehicle Security Act would be a win for truckers and highway safety, OOIDA told leaders in the House and Senate.",
    "published": "2026-12-04T19:04:50+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587751",
+   "title": "ATA warns PRO Act threatens trucking’s independent contractor model",
+   "url": "https://www.freightwaves.com/news/ata-warns-pro-act-threatens-truckings-independent-contractor-model",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "The American Trucking Associations is urging Congress to reject federal labor legislation that it says would undermine trucking’s independent contractor business model, restrict worker flexibility and alter collective bargaining between employers and employees.",
+   "published": "2026-12-04T19:03:39+00:00"
   },
   {
    "id": "https://landline.media/?p=105035",
@@ -1101,53 +1144,6 @@
    ],
    "excerpt": "The carrier’s work with the start up Groundtruth has created a platform for more accurate invoicing, tech firm CEO Alex Rustioni said.",
    "published": "2026-12-02T15:54:00+00:00"
-  },
-  {
-   "id": "https://www.supplychaindive.com/news/dollar-tree-feels-weight-of-tighter-trucking-market-fuel-costs/875878/",
-   "title": "Dollar Tree feels weight of tighter trucking market, fuel costs",
-   "url": "https://www.supplychaindive.com/news/dollar-tree-feels-weight-of-tighter-trucking-market-fuel-costs/875878/",
-   "source": "Supply Chain Dive",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Rates",
-    "Diesel"
-   ],
-   "excerpt": "The retailer has found mitigating higher transport expenses a challenge given a dearth of drivers and shifting contract rates.",
-   "published": "2026-12-02T15:48:04+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587453",
-   "title": "Waabi autonomous trucks haul cement for Crusoe’s AI data center buildout",
-   "url": "https://www.freightwaves.com/news/waabi-crusoe-autonomous-cement-data-center",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Tech"
-   ],
-   "excerpt": "Waabi’s self-driving trucks are delivering bulk cement from Dallas to a West Texas construction site where Crusoe is building an AI data center, the companies announced Wednesday. Detmar Logistics, a Houston-based dry bulk carrier, runs the loads, which Waabi and Crusoe describe as the first…",
-   "published": "2026-12-02T15:21:25+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587445",
-   "title": "BMW pays $24M to settle US claim of tariff fraud",
-   "url": "https://www.freightwaves.com/news/bmw-pays-24m-to-settle-us-claim-of-tariff-fraud",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs",
-    "Fraud"
-   ],
-   "excerpt": "BMW of North America and two affiliates have agreed to pay the U.S. government $23.7 million to resolve allegations of duty evasion on custom-made roof rails imported for the automaker’s X7 SUVs, the Department of Justice said Tuesday. The settlement resolves allegations that BMW, for six years…",
-   "published": "2026-12-02T15:12:58+00:00"
   }
  ]
 }
