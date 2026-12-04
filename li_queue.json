@@ -1,4 +1,33 @@
 {
  "last_digest": "2026-12-04",
- "queue": []
+ "queue": [
+  {
+   "id": "https://www.freightwaves.com/?p=587716",
+   "title": "Saia’s November tonnage result tempered by tough prior-year comp",
+   "url": "https://www.freightwaves.com/news/saias-november-tonnage-result-tempered-by-tough-prior-year-comp",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "Less-than-truckload carrier Saia’s November update showed a deceleration in tonnage trends from October, but—it’s worth noting—the company was facing a more formidable prior-year comparison in the month. Saia ( NASDAQ: SAIA ) announced Friday that tonnage was up 6.8% year over year in November,…",
+   "published": "2026-12-04T15:57:04+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/court-cuts-cummins-damages",
+   "title": "Court slashes Cummins damages in C3 AI case below $1.5M",
+   "url": "https://www.ttnews.com/articles/court-cuts-cummins-damages",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "Superior Court of the State of Delaware President Judge Eric Davis found that the damages awarded by a jury in May constituted “impermissible double recovery.”",
+   "published": "2026-12-04T16:00:07+00:00"
+  }
+ ]
 }

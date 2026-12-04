@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:47:49+00:00",
+ "updated": "2026-12-04T16:17:51+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/cmv-safety-concern-report-it",
@@ -14,6 +14,48 @@
    ],
    "excerpt": "CMV drivers and professionals are the first to spot issues on the road. The Federal Motor Carrier Safety Administration (FMCSA) Complaint Center provides a streamlined way to report concerns.",
    "published": "2026-12-07T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/court-cuts-cummins-damages",
+   "title": "Court slashes Cummins damages in C3 AI case below $1.5M",
+   "url": "https://www.ttnews.com/articles/court-cuts-cummins-damages",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "Superior Court of the State of Delaware President Judge Eric Davis found that the damages awarded by a jury in May constituted “impermissible double recovery.”",
+   "published": "2026-12-04T16:00:07+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587716",
+   "title": "Saia’s November tonnage result tempered by tough prior-year comp",
+   "url": "https://www.freightwaves.com/news/saias-november-tonnage-result-tempered-by-tough-prior-year-comp",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "Less-than-truckload carrier Saia’s November update showed a deceleration in tonnage trends from October, but—it’s worth noting—the company was facing a more formidable prior-year comparison in the month. Saia ( NASDAQ: SAIA ) announced Friday that tonnage was up 6.8% year over year in November,…",
+   "published": "2026-12-04T15:57:04+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587715",
+   "title": "Truck transportation jobs again more than year ago, may stick this time",
+   "url": "https://www.freightwaves.com/news/truck-transportation-jobs-again-more-than-year-ago-may-stick-this-time",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "Starting three years ago, the number of truck transportation jobs in the U.S. dropped every single month year-on-year when that comparison was made. It looked like the comparison two months ago had finally turned positive. But with subsequent revisions, that was fleeting; September truck…",
+   "published": "2026-12-04T15:52:15+00:00"
   },
   {
    "id": "https://www.truckingdive.com/news/mid-west-truckers-association-president-to-retire/876297/",
@@ -1104,47 +1146,6 @@
    ],
    "excerpt": "Spare a thought for exporters from South America: while many perishables shippers face seriously depleted export sales – the impact of El Niño on their crops – others are worried over regulatory hurdles or airport disruptions getting in the way of sales.",
    "published": "2026-12-02T11:31:12+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16579620",
-   "title": "Top 250 HHG fleet names new leader",
-   "url": "https://www.ccjdigital.com/business/article/16579620/top-250-hhg-fleet-names-new-leader",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "Trucking news and briefs for Wednesday, Dec. 2, 2026: HHG van line Wheaton | Bekins names new leader Wheaton World Wide Moving | Bekins Van Lines ( CCJ Top 250 , No. 92) has named A.J. Schneider its new President and Chief Executive Officer, bringing back a veteran moving and storage executive and…",
-   "published": "2026-12-02T06:25:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587401",
-   "title": "How Warren Buffett’s $26 billion bet reshaped BNSF as the largest Class I railroad",
-   "url": "https://www.freightwaves.com/news/how-warren-buffetts-26-billion-bet-reshaped-bnsf-as-the-largest-class-i-railroad",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "Warren Buffett’s best-known bet on America’s economy was the railroad he bought in 2009. The legendary investor died Tuesday at 96 in Omaha, Berkshire Hathaway announced. On Nov. 3, 2009, Berkshire (NYSE: BRK-B ) agreed to buy the 77.4% of Burlington Northern Santa Fe it did not already own.",
-   "published": "2026-12-02T04:56:37+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587383",
-   "title": "Bonds to buy RXO ready to roll at C.H. Robinson; ratings agencies check in",
-   "url": "https://www.freightwaves.com/news/bonds-to-buy-rxo-ready-to-roll-at-c-h-robinson-ratings-agencies-check-in",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "C.H. Robinson is on the verge of its $3 billion debt offering to finance the acquisition of RXO, with the two key bond ratings agencies holding the company’s ratings where they were prior to the announcement of the deal. However, the actions taken Monday by S&P Global Ratings and Moody’s do…",
-   "published": "2026-12-01T21:45:46+00:00"
   }
  ]
 }
