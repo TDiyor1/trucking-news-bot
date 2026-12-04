@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:48:04+00:00",
+ "updated": "2026-12-04T21:27:05+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/cmv-safety-concern-report-it",
@@ -14,6 +14,20 @@
    ],
    "excerpt": "CMV drivers and professionals are the first to spot issues on the road. The Federal Motor Carrier Safety Administration (FMCSA) Complaint Center provides a streamlined way to report concerns.",
    "published": "2026-12-07T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.truckingdive.com/news/old-dominion-freight-line-makes-q4-gains-in-yield/876355/",
+   "title": "Old Dominion Freight Line makes Q4 gains in yield",
+   "url": "https://www.truckingdive.com/news/old-dominion-freight-line-makes-q4-gains-in-yield/876355/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Diesel"
+   ],
+   "excerpt": "LTL revenue per hundredweight, excluding a fuel surcharge, rose 5.6% compared to the same quarter-to-date period a year ago, the carrier reported.",
+   "published": "2026-12-04T20:31:00+00:00"
   },
   {
    "id": "https://joc.com/article/teslas-houston-project-cargo-now-causing-delays-on-domestic-intermodal-6335123",
@@ -1130,20 +1144,6 @@
    ],
    "excerpt": "NC Ports has introduced its Cold Chain Center, a 120,000-square-foot refrigerated warehouse. The facility is designed to speed the movement of perishable cargo through the Port of Wilmington. The center has multiple temperature zones to handle a broad range of perishable commodities.",
    "published": "2026-12-02T17:35:43+00:00"
-  },
-  {
-   "id": "https://www.truckingdive.com/news/jb-hunt-fine-tunes-freight-billing-with-ai-tool/876054/",
-   "title": "JB Hunt fine-tunes freight billing with AI tool",
-   "url": "https://www.truckingdive.com/news/jb-hunt-fine-tunes-freight-billing-with-ai-tool/876054/",
-   "source": "Trucking Dive",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Tech"
-   ],
-   "excerpt": "The carrier’s work with the start up Groundtruth has created a platform for more accurate invoicing, tech firm CEO Alex Rustioni said.",
-   "published": "2026-12-02T15:54:00+00:00"
   }
  ]
 }
