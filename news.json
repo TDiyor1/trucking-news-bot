@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T01:25:55+00:00",
+ "updated": "2026-12-04T09:55:24+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/cmv-safety-concern-report-it",
@@ -14,6 +14,20 @@
    ],
    "excerpt": "CMV drivers and professionals are the first to spot issues on the road. The Federal Motor Carrier Safety Administration (FMCSA) Complaint Center provides a streamlined way to report concerns.",
    "published": "2026-12-07T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.ccjdigital.com/16579955",
+   "title": "Fleet gets FMCSA approval to begin installing pulsating brake light module",
+   "url": "https://www.ccjdigital.com/regulations/article/16579955/fleet-gets-fmcsa-approval-to-begin-installing-pulsating-brake-light-module",
+   "source": "CCJ",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "Trucking news and briefs for Friday, Dec. 4, 2026: Bulk tanker fleet approved to use pulsating brake lights The Federal Motor Carrier Safety Administration recently approved a request from Liberty Bulk Transport to allow the 80-plus-truck fleet to install the Intellistop lighting module that pulses…",
+   "published": "2026-12-04T06:42:00+00:00"
   },
   {
    "id": "https://www.freightwaves.com/?p=587668",
@@ -1127,20 +1141,6 @@
    ],
    "excerpt": "Financial distress continues to ripple through the U.S. trucking and logistics industry, with six transportation-related companies filing for bankruptcy in recent months and logistics providers announcing hundreds of job cuts in Texas amid the holiday season .",
    "published": "2026-12-01T17:10:35+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/edge-topkit-maximizes-fuel-efficiency",
-   "title": "Edge Topkit+® maximizes fuel efficiency",
-   "url": "https://www.ttnews.com/articles/edge-topkit-maximizes-fuel-efficiency",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Diesel"
-   ],
-   "excerpt": "With diesel near $6 a gallon, fuel has become the cost fleets can least afford to ignore.&nbsp;The next-generation EDGE TOPKIT+® from TRANSTEX meets it head-on: a proven 4.4% fuel savings, a stronger and simpler design, and a lifetime warranty.",
-   "published": "2026-12-01T17:00:00+00:00"
   }
  ]
 }
