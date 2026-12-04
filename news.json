@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:48:07+00:00",
+ "updated": "2026-12-04T17:17:59+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/cmv-safety-concern-report-it",
@@ -14,6 +14,35 @@
    ],
    "excerpt": "CMV drivers and professionals are the first to spot issues on the road. The Federal Motor Carrier Safety Administration (FMCSA) Complaint Center provides a streamlined way to report concerns.",
    "published": "2026-12-07T05:00:00+00:00"
+  },
+  {
+   "id": "https://joc.com/article/la-lb-import-surge-exposes-complexities-of-railing-boxes-inland-6335076",
+   "title": "LA-LB import surge exposes complexities of railing boxes inland",
+   "url": "https://joc.com/article/la-lb-import-surge-exposes-complexities-of-railing-boxes-inland-6335076",
+   "source": "JOC",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "As international intermodal volumes have jumped by double-digit percentages in Southern California, the western railroads are struggling to keep pace with the flow of boxes inland.",
+   "published": "2026-12-04T16:47:13+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/talks-end-carbon-shipping",
+   "title": "Talks end without deal on carbon rules for shipping",
+   "url": "https://www.ttnews.com/articles/talks-end-carbon-shipping",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "The lack of progress is a sharp turnaround from 2025, when expectations were high that new regulations designed to clean up the shipping industry — including a global carbon tax on vessels — would be adopted by the IMO.&nbsp;",
+   "published": "2026-12-04T16:26:27+00:00"
   },
   {
    "id": "https://www.freightwaves.com/?p=587721",
@@ -1117,35 +1146,6 @@
    ],
    "excerpt": "The story behind Buffett’s $44 billion BNSF deal and where his railroad still gives trucks a run for their money.",
    "published": "2026-12-02T13:55:00+00:00"
-  },
-  {
-   "id": "https://www.supplychaindive.com/news/cbp-preps-new-rules-for-foreign-businesses-to-import-goods-in-2027/876048/",
-   "title": "CBP preps new rules for foreign businesses to import goods in 2027",
-   "url": "https://www.supplychaindive.com/news/cbp-preps-new-rules-for-foreign-businesses-to-import-goods-in-2027/876048/",
-   "source": "Supply Chain Dive",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "Starting Jan. 5, non-U.S. importers or their brokers must be validated in a customs anti-terrorism program, while domestic firms will need to have proof of their status.",
-   "published": "2026-12-02T13:11:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587375",
-   "title": "Importers risk $5,000 per late ISF as customs enforcement tightens",
-   "url": "https://www.freightwaves.com/news/gnosis-customs-alarms-isf-penalties",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "Importers that miss the 24-hour deadline on their importer security filing, or ISF, for ocean cargo can face a $5,000 liquidated damages claim from U.S. Customs and Border Protection for each violation. A June executive order tells the Homeland Security secretary to step up enforcement of…",
-   "published": "2026-12-02T12:00:00+00:00"
   }
  ]
 }
