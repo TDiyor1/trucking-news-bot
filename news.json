@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:47:48+00:00",
+ "updated": "2026-12-04T18:18:01+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/cmv-safety-concern-report-it",
@@ -14,6 +14,20 @@
    ],
    "excerpt": "CMV drivers and professionals are the first to spot issues on the road. The Federal Motor Carrier Safety Administration (FMCSA) Complaint Center provides a streamlined way to report concerns.",
    "published": "2026-12-07T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.logisticsmgmt.com/article/white_house_formally_signs_bipartisan_american_affordability_and_jobs_act_into_law",
+   "title": "White House formally signs Bipartisan American Affordability and Jobs Act into law",
+   "url": "https://www.logisticsmgmt.com/article/white_house_formally_signs_bipartisan_american_affordability_and_jobs_act_into_law",
+   "source": "Logistics Management",
+   "audience": [
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "Following the House of Representatives passing landmark permitting reform legislation, entitled the Bipartisan American Affordability and Jobs Act (BAAJA) by a 249-176 margin, earlier this week, the bill was formally signed into law yesterday by President Trump.",
+   "published": "2026-12-04T16:50:00+00:00"
   },
   {
    "id": "https://joc.com/article/la-lb-import-surge-exposes-complexities-of-railing-boxes-inland-6335076",
@@ -115,6 +129,20 @@
    "published": "2026-12-04T15:36:00+00:00"
   },
   {
+   "id": "https://www.logisticsmgmt.com/article/u.s_rail_carload_and_intermodal_volumes_post_annual_gains_for_week_ending_november_28_reports_aar",
+   "title": "U.S. rail carload and intermodal volumes post annual gains, for week ending November 28 reports AAR",
+   "url": "https://www.logisticsmgmt.com/article/u.s_rail_carload_and_intermodal_volumes_post_annual_gains_for_week_ending_november_28_reports_aar",
+   "source": "Logistics Management",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "United States rail carload and intermodal volumes posted annual gains, for the week ending November 28, according to data issued this week by the Association of American Railroads (AAR). Rail carloads, at 202,934, posted a 2.6% annual gain (the lower tally for both carloads and intermodal volumes…",
+   "published": "2026-12-04T15:18:00+00:00"
+  },
+  {
    "id": "https://www.truckingdive.com/news/nmfta-evaluates-potential-mixed-freight-rule-update/876185/",
    "title": "NMFTA evaluates potential mixed-freight rule update",
    "url": "https://www.truckingdive.com/news/nmfta-evaluates-potential-mixed-freight-rule-update/876185/",
@@ -143,6 +171,21 @@
    ],
    "excerpt": "Federal officials want Congress to revise the statutory definition of a freight broker to combat cargo theft. Estimated losses across the United States reached $725 million in 2025, a 60% annual increase. Proposed legislative changes target unauthorized brokerage activities, including…",
    "published": "2026-12-04T15:02:41+00:00"
+  },
+  {
+   "id": "https://www.logisticsmgmt.com/article/november_logistics_managers_index_remains_strong_as_high_logistics_costs_and_tight_capacity_persist",
+   "title": "November Logistics Manager’s Index remains strong as high logistics costs and tight capacity persist",
+   "url": "https://www.logisticsmgmt.com/article/november_logistics_managers_index_remains_strong_as_high_logistics_costs_and_tight_capacity_persist",
+   "source": "Logistics Management",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Capacity"
+   ],
+   "excerpt": "Key logistics metrics in the November edition of the Logistics Manager’s Index (LMI), which was issued this week, showed some variation, to differing degrees, while the report’s key benchmark reading approached the all-time high, as the sector continued to grow on various fronts.",
+   "published": "2026-12-04T14:45:00+00:00"
   },
   {
    "id": "https://www.freightcaviar.com/stories/uber-freight-2027-rate-forecast",
@@ -1104,48 +1147,6 @@
    "tags": [],
    "excerpt": "The industry lost 1.24 billion hours in productivity that year, equal to more than 451,000 drivers sitting idle for a year.",
    "published": "2026-12-02T14:48:00+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16579210",
-   "title": "NACFE says fleet fuel economy is up 18% since 2010",
-   "url": "https://www.ccjdigital.com/trucks/article/16579210/nacfe-fleets-hit-record-796-mpg-in-linehaul",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "Fleets are increasingly equipping day cabs tractors with aerodynamic technology, said North American Council for Freight Efficiency Executive Director Mike Roeth at a news conference releasing NACFE’s 2026 Fleet Efficiency Study. “Conventional wisdom was, day cabs, they’re city traitors, they don’t…",
-   "published": "2026-12-02T14:40:01+00:00"
-  },
-  {
-   "id": "https://www.freightcaviar.com/stories/buffett-s-bet-on-freight-be0e",
-   "title": "🎣 Buffett’s Bet on Freight",
-   "url": "https://www.freightcaviar.com/stories/buffett-s-bet-on-freight-be0e",
-   "source": "Freight Caviar",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "The story behind Buffett’s $44 billion BNSF deal and where his railroad still gives trucks a run for their money.",
-   "published": "2026-12-02T14:30:06+00:00"
-  },
-  {
-   "id": "https://www.freightcaviar.com/stories/buffett-s-bet-on-freight",
-   "title": "🎣 Warren Buffett’s Bet on Freight",
-   "url": "https://www.freightcaviar.com/stories/buffett-s-bet-on-freight",
-   "source": "Freight Caviar",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "The story behind Buffett’s $44 billion BNSF deal and where his railroad still gives trucks a run for their money.",
-   "published": "2026-12-02T13:55:00+00:00"
   }
  ]
 }
