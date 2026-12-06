@@ -1,37 +1,4 @@
 {
- "last_digest": "2026-12-05",
- "queue": [
-  {
-   "id": "https://www.freightwaves.com/?p=587759",
-   "title": "Spot and rejection rate separation suggests shipper strategy shift",
-   "url": "https://www.freightwaves.com/news/spot-and-rejection-rate-separation-suggests-shipper-strategy-shift",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Diesel"
-   ],
-   "excerpt": "Chart of the Week: National Truckload Index, SONAR Van Tender Rejection Index – USA SONAR : NTI.USA, STRIV.USA Dry van spot rates and tender rejection rates moved in lockstep for most of the first half of 2026. That relationship has since come apart, and with diesel prices in their sharpest decline…",
-   "published": "2026-12-06T01:30:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587788",
-   "title": "Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways",
-   "url": "https://www.freightwaves.com/news/borderlands-mexico-breaking-the-borders-digital-wall-could-transform-trucking-gateways",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Tariffs",
-    "Ports/Rail"
-   ],
-   "excerpt": "Borderlands Mexico is a weekly rundown of developments in the world of United States-Mexico cross-border trucking and trade. This week in Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways; Kuehne+Nagel expands US-Mexico cross-border logistics network; and…",
-   "published": "2026-12-06T12:00:00+00:00"
-  }
- ]
+ "last_digest": "2026-12-06",
+ "queue": []
 }
