@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:06:45+00:00",
+ "updated": "2026-12-06T12:36:51+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/cmv-safety-concern-report-it",
@@ -14,6 +14,21 @@
    ],
    "excerpt": "CMV drivers and professionals are the first to spot issues on the road. The Federal Motor Carrier Safety Administration (FMCSA) Complaint Center provides a streamlined way to report concerns.",
    "published": "2026-12-07T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587788",
+   "title": "Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways",
+   "url": "https://www.freightwaves.com/news/borderlands-mexico-breaking-the-borders-digital-wall-could-transform-trucking-gateways",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Tariffs",
+    "Ports/Rail"
+   ],
+   "excerpt": "Borderlands Mexico is a weekly rundown of developments in the world of United States-Mexico cross-border trucking and trade. This week in Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways; Kuehne+Nagel expands US-Mexico cross-border logistics network; and…",
+   "published": "2026-12-06T12:00:00+00:00"
   },
   {
    "id": "https://www.freightwaves.com/?p=587759",
@@ -1135,20 +1150,6 @@
    ],
    "excerpt": "SONAR users can now quickly see Flexe’s spot warehousing prices, nationally, right next to their truckload, ocean, and intermodal data Chattanooga, TN December 2, 2026—Flexe, the largest marketplace of flexible, on-demand warehousing in North America, is bringing the Flexe Spot Warehousing Index to…",
    "published": "2026-12-02T19:00:00+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=104988",
-   "title": "J.B. Hunt to cough up $3.2M in tobacco settlement",
-   "url": "https://landline.media/j-b-hunt-to-cough-up-3-2m-in-tobacco-settlement/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "A proposed class of thousands of employees alleged that J.B. Hunt incorrectly charged tobacco users. The company has agreed to settle.",
-   "published": "2026-12-02T18:49:57+00:00"
   }
  ]
 }
