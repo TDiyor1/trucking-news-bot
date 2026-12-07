@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-07T19:39:37+00:00",
+ "updated": "2026-12-07T20:19:18+00:00",
  "items": [
+  {
+   "id": "https://joc.com/article/high-us-diesel-costs-sharpen-divide-between-shippers-truckers-6335990",
+   "title": "High US diesel costs sharpen divide between shippers, truckers",
+   "url": "https://joc.com/article/high-us-diesel-costs-sharpen-divide-between-shippers-truckers-6335990",
+   "source": "JOC",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Diesel"
+   ],
+   "excerpt": "The debate over the basis of fuel surcharges could spill over into 2027 contract negotiations as shippers and carriers face higher costs.",
+   "published": "2026-12-07T19:53:15+00:00"
+  },
   {
    "id": "https://landline.media/?p=105063",
    "title": "Truckers want restroom access. Is a senator standing in their way?",
@@ -1132,22 +1147,6 @@
    "tags": [],
    "excerpt": "The new offering, OD Critical, caters to customers’ unique needs as the industry works to aid data center development.",
    "published": "2026-12-03T15:12:00+00:00"
-  },
-  {
-   "id": "https://joc.com/article/air-freight-rates-spike-as-peak-season-ai-demand-tighten-capacity-6334361",
-   "title": "Air freight rates spike as peak season, AI demand tighten capacity",
-   "url": "https://joc.com/article/air-freight-rates-spike-as-peak-season-ai-demand-tighten-capacity-6334361",
-   "source": "JOC",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Rates",
-    "Capacity",
-    "Tech"
-   ],
-   "excerpt": "The traditional year-end rush is being reinforced by strong US demand for data center equipment, including semiconductors and servers from Taiwan and South Korea",
-   "published": "2026-12-03T15:05:14+00:00"
   }
  ]
 }
