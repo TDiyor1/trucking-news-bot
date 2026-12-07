@@ -1,6 +1,109 @@
 {
- "updated": "2026-12-07T20:19:18+00:00",
+ "updated": "2026-12-07T21:48:19+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=587920",
+   "title": "Penske adds Cummins X15N natural gas trucks to lease fleet",
+   "url": "https://www.freightwaves.com/news/penske-clean-energy-x15n-rng-lease",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [],
+   "excerpt": "Natural gas truck interest continues to grow. Penske Truck Leasing customers will be able to lease Class 8 tractors with the Cummins X15N 15-liter engine. Clean Energy Fuels ( NASDAQ: CLNE ), which announced the agreement Monday, will supply the renewable natural gas.",
+   "published": "2026-12-07T21:16:25+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/epa-exempts-some-TRUs",
+   "title": "EPA exempts some TRUs from costly requirements",
+   "url": "https://www.ttnews.com/articles/epa-exempts-some-TRUs",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "A final EPA rule exempts some transport refrigeration units from HFC leak repair requirements, a change projected to save businesses $490 million.",
+   "published": "2026-12-07T21:08:58+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587912",
+   "title": "Truckers cited for ELD tampering have 56% higher crash rate, study finds",
+   "url": "https://www.freightwaves.com/news/truckers-cited-for-eld-tampering-have-56-higher-crash-rate-study-finds",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Rates",
+    "Tech"
+   ],
+   "excerpt": "Trucking companies cited for tampering with electronic logging devices (ELDs) had an estimated crash rate nearly 56% higher than carriers not identified with ELD manipulation, according to a study by the Commercial Vehicle Safety Alliance (CVSA). The CVSA study also found that motor carriers cited…",
+   "published": "2026-12-07T21:03:28+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/volvo-monterrey-plant-production",
+   "title": "Volvo Group’s Monterrey plant to begin cab production in Q1",
+   "url": "https://www.ttnews.com/articles/volvo-monterrey-plant-production",
+   "source": "Transport Topics",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "Volvo Group’s Monterrey manufacturing plant in Mexico is set to begin cab production and paint shop operations in the first quarter of 2027, the company said.",
+   "published": "2026-12-07T21:00:00+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=105067",
+   "title": "Can feds fix trucking’s cargo theft problem?",
+   "url": "https://landline.media/can-feds-fix-truckings-cargo-theft-problem/",
+   "source": "Land Line",
+   "audience": [
+    "Broker"
+   ],
+   "tags": [
+    "Regulation",
+    "Fraud",
+    "Tech"
+   ],
+   "excerpt": "The rise of AI and digital tools has created a perfect storm for cargo theft. The U.S. DOT thinks they have a plan to combat it.",
+   "published": "2026-12-07T20:46:56+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/congress-aviation-safety-bill",
+   "title": "Congress reaches deal on aviation safety bill",
+   "url": "https://www.ttnews.com/articles/congress-aviation-safety-bill",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "Most aircraft flying in crowded airspace would be required to be equipped with systems that help pilots locate nearby aircraft under a compromise bill.",
+   "published": "2026-12-07T20:40:00+00:00"
+  },
+  {
+   "id": "https://www.truckingdive.com/news/food-distributor-foster-files-for-bankruptcy-says-chipotle-owes-83m/876547/",
+   "title": "Food distributor Foster files for bankruptcy, says Chipotle owes $83M",
+   "url": "https://www.truckingdive.com/news/food-distributor-foster-files-for-bankruptcy-says-chipotle-owes-83m/876547/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Capacity"
+   ],
+   "excerpt": "According to the North Carolina-headquartered supply chain logistics business’ CEO, the company could reorganize or liquidate its assets in the Chapter 11 case.",
+   "published": "2026-12-07T20:27:00+00:00"
+  },
   {
    "id": "https://joc.com/article/high-us-diesel-costs-sharpen-divide-between-shippers-truckers-6335990",
    "title": "High US diesel costs sharpen divide between shippers, truckers",
@@ -45,6 +148,20 @@
    ],
    "excerpt": "Barstow deputies recovered stolen Adidas shoes in California’s High Desert. The San Bernardino County Sheriff’s Department valued the footwear at nearly $168,000. An abandoned box truck held 168 boxes. BNSF Railway police traced the cargo to a recent boxcar burglary. At about 4:25 a.m. Dec.",
    "published": "2026-12-07T19:00:02+00:00"
+  },
+  {
+   "id": "https://www.logisticsmgmt.com/article/old_dominion_freight_line_issues_november_operating_update",
+   "title": "Old Dominion Freight Line issues November operating update",
+   "url": "https://www.logisticsmgmt.com/article/old_dominion_freight_line_issues_november_operating_update",
+   "source": "Logistics Management",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "Thomasville, N.C.-based national less-than-truckload (LTL) carrier Old Dominion Freight Line (ODFL) provider recently issued operating metrics, for the month of November. ODFL reported that revenue per day was up 20.6% annually, due to a 3.2% increase in LTL tons per day and also an increase in LTL…",
+   "published": "2026-12-07T18:23:00+00:00"
   },
   {
    "id": "https://landline.media/?p=105057",
@@ -1031,122 +1148,6 @@
    ],
    "excerpt": "Federal authorities have arrested 5,188 individuals in connection with commercial driver’s license (CDL) enforcement operations, as the Trump administration expands its crackdown on improperly licensed truck drivers, motor carriers and driver training schools .",
    "published": "2026-12-03T17:24:20+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587613",
-   "title": "Union Pacific CEO looking to make deals to help advance rail merger with Norfolk Southern",
-   "url": "https://www.freightwaves.com/news/union-pacific-ceo-looking-to-make-deals-to-help-advance-rail-merger-with-norfolk-southern",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "Union Pacific is sorting through the deluge of comments on its proposed merger with Norfolk Southern to see what it can learn, Chief Executive Jim Vena says. More significantly, it is looking for ways to respond . Comments and requests for merger conditions were filed by more than 250 parties —…",
-   "published": "2026-12-03T17:24:00+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16579851",
-   "title": "DHS, DOT revoke over 5,100 CDLs held by undocumented drivers",
-   "url": "https://www.ccjdigital.com/regulations/safety-compliance/article/16579851/dhs-dot-remove-5188-illegal-cdls-in-trucking-safety-crackdown",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "Federal officials announced Thursday that a joint enforcement operation between the Department of Homeland Security and the Department of Transportation has removed 5,188 commercial driver's licenses held by people in the U.S. illegally since September.",
-   "published": "2026-12-03T16:57:49+00:00"
-  },
-  {
-   "id": "https://www.logisticsmgmt.com/article/services_sector_growth_remains_strong_in_november_reports_ism",
-   "title": "Services sector growth remains strong in November, reports ISM",
-   "url": "https://www.logisticsmgmt.com/article/services_sector_growth_remains_strong_in_november_reports_ism",
-   "source": "Logistics Management",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "Services economy growth remained solid in November, according to the new edition of the ISM Services PMI Report, which was released today by the Institute for Supply Management (ISM). The November Services PMI reading, at 55.8 (a reading above 50 represents expansion and below 50 indicates…",
-   "published": "2026-12-03T16:40:00+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/trump-expired-tariffs-lawsuit",
-   "title": "Trump’s expired tariffs face lawsuit for $31B in refunds",
-   "url": "https://www.ttnews.com/articles/trump-expired-tariffs-lawsuit",
-   "source": "Transport Topics",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "A fruit importer and specialty chemicals manufacturer filed a proposed class action lawsuit this week in the U.S. Court of International Trade challenging 10% levies that were in effect from February to July.",
-   "published": "2026-12-03T16:38:23+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587551",
-   "title": "Old Dominion extends positive LTL tonnage streak to 3 months",
-   "url": "https://www.freightwaves.com/news/old-dominion-extends-positive-ltl-tonnage-streak-to-3-months",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "Old Dominion Freight Line’s tonnage remained in positive territory for a third consecutive month in November. Volumes for the less-than-truckload carrier turned negative in the summer of 2022 and largely remained so through August. Old Dominion ( NASDAQ: ODFL ) said Thursday that revenue per day…",
-   "published": "2026-12-03T16:02:22+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/cvsa-eld-tampering-2026",
-   "title": "CVSA links ELD tampering to higher crash rates",
-   "url": "https://www.ttnews.com/articles/cvsa-eld-tampering-2026",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Rates",
-    "Tech"
-   ],
-   "excerpt": "CVSA said ELD tampering may be a sign of broader safety risks at a carrier, though the study did not establish that tampering caused crashes.",
-   "published": "2026-12-03T15:57:42+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587543",
-   "title": "Trucking, rail and intermodal groups back permitting reform bill awaiting Trump signature",
-   "url": "https://www.freightwaves.com/news/trucking-rail-and-intermodal-groups-back-permitting-reform-bill-awaiting-trump-signature",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Regulation",
-    "Ports/Rail"
-   ],
-   "excerpt": "The freight transportation industry welcomed Congress’s passage of a sweeping federal permitting overhaul, saying it could speed infrastructure projects. The House of Representatives passed the Bipartisan American Affordability and Jobs Act (BAAJA) 249-176 on Dec. 1.",
-   "published": "2026-12-03T15:31:47+00:00"
-  },
-  {
-   "id": "https://www.truckingdive.com/news/old-dominion-freight-line-adds-specialized-time-sensitive-freight-service/876037/",
-   "title": "Old Dominion Freight Line adds specialized time-sensitive freight service",
-   "url": "https://www.truckingdive.com/news/old-dominion-freight-line-adds-specialized-time-sensitive-freight-service/876037/",
-   "source": "Trucking Dive",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "The new offering, OD Critical, caters to customers’ unique needs as the industry works to aid data center development.",
-   "published": "2026-12-03T15:12:00+00:00"
   }
  ]
 }
