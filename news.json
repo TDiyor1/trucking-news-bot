@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-07T22:29:15+00:00",
+ "updated": "2026-12-07T22:59:16+00:00",
  "items": [
+  {
+   "id": "https://www.dat.com/blog/?p=27789",
+   "title": "Reefer Report: Rates flatten after November run-up as truck supply tightens",
+   "url": "https://www.dat.com/blog/reefer-report-rates-flatten-after-november-run-up-as-truck-supply-tightens",
+   "source": "DAT iQ",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Rates",
+    "Diesel"
+   ],
+   "excerpt": "Reefer spot linehaul rates paid to carriers averaged $2.88 per mile last week, minus fuel, up 0.2%, or $0.01 per mile, from the week before. Rates climbed 33.1%, or $0.72 per mile, year over year and held 30.2%, or $0.67 per mile, above the nine-year seasonal average of $2.21 per mile, near the top…",
+   "published": "2026-12-07T22:43:53+00:00"
+  },
   {
    "id": "https://www.dat.com/blog/?p=27786",
    "title": "Flatbed Report: Factory orders climb while plants wait on inputs",
@@ -16,6 +32,21 @@
    ],
    "excerpt": "Flatbed spot linehaul rates paid to carriers averaged $2.71 per mile last week, minus fuel, up 3.9%, or $0.10 per mile, from the week before. Rates climbed 32.9%, or $0.67 per mile, year over year and held 29.5%, or $0.62 per mile, above the nine-year seasonal average of $2.09 per mile, near the…",
    "published": "2026-12-07T22:27:46+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587933",
+   "title": "Bluecore floating nuclear plant for port power nears testing and NRC regulatory review",
+   "url": "https://www.freightwaves.com/news/bluecore-floating-nuclear-plant-for-port-power-nears-testing-and-nrc-regulatory-review",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "Bluecore Energy, a maritime nuclear energy company developing compact, water-cooled nuclear power systems, announced progress with Idaho National Laboratory (INL), as well as with regulatory engagement, maritime classification and engineering development.",
+   "published": "2026-12-07T22:22:20+00:00"
   },
   {
    "id": "https://www.dat.com/blog/?p=27783",
@@ -413,6 +444,20 @@
    ],
    "excerpt": "The U.S. Department of Justice has delayed its substantive comments on the proposed Union Pacific –Norfolk Southern rail merger until next month. The Surface Transportation Board granted the extension just before Thanksgiving. Justice filed with the STB late on Dec. 3.",
    "published": "2026-12-07T12:00:00+00:00"
+  },
+  {
+   "id": "https://www.supplychaindive.com/news/the-childrens-place-closing-alabama-distribution-center-amid-bankruptcy/876447/",
+   "title": "The Children’s Place closing Alabama distribution center amid bankruptcy",
+   "url": "https://www.supplychaindive.com/news/the-childrens-place-closing-alabama-distribution-center-amid-bankruptcy/876447/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Capacity"
+   ],
+   "excerpt": "Nearly 600 workers will be affected by the closure, which is slated to occur in January, as the retailer explores a sale.",
+   "published": "2026-12-07T11:57:00+00:00"
   },
   {
    "id": "https://www.ccjdigital.com/16579557",
@@ -1108,48 +1153,6 @@
    "tags": [],
    "excerpt": "States are tightening left-lane rules for trucks. See where drivers are losing passing options and facing tougher penalties.",
    "published": "2026-12-03T20:30:04+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/waymo-share-sale-140b-value",
-   "title": "Waymo share sale could value it at about $140 billion",
-   "url": "https://www.ttnews.com/articles/waymo-share-sale-140b-value",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Tech"
-   ],
-   "excerpt": "Alphabet's Waymo is discussing raising money for an employee share sale that would value the self-driving car company at about $140 billion, according to sources.",
-   "published": "2026-12-03T20:00:00+00:00"
-  },
-  {
-   "id": "https://www.dcvelocity.com/editorial/featured/3-forces-shape-freight-markets-as-year-ends",
-   "title": "3 Forces shape freight markets as year ends",
-   "url": "https://www.dcvelocity.com/editorial/featured/3-forces-shape-freight-markets-as-year-ends",
-   "source": "DC Velocity",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Rates",
-    "Diesel",
-    "Capacity"
-   ],
-   "excerpt": "Fuel costs, capacity constraints, and volatile trade conditions continue to shape freight markets as 2026 comes to a close, and those conditions are likely to linger into the new year, according to a Q4 market update from Uber Freight. The transportation and logistics provider points to three…",
-   "published": "2026-12-03T19:35:35+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105001",
-   "title": "Ohio puts the screws to ‘rogue trucking companies’ to collect unpaid tolls",
-   "url": "https://landline.media/ohio-puts-the-screws-to-rogue-trucking-companies-to-collect-unpaid-tolls/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "The Ohio Turnpike Commission says 387 trucking companies owe them nearly $6.6 million in unpaid tolls. Now, they’re coming to collect.",
-   "published": "2026-12-03T19:23:20+00:00"
   }
  ]
 }
