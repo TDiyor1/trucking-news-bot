@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-07T17:39:28+00:00",
+ "updated": "2026-12-07T18:09:42+00:00",
  "items": [
+  {
+   "id": "https://landline.media/?p=105057",
+   "title": "Heavier trucks, bigger risks: Lawmakers rewrite weight rules",
+   "url": "https://landline.media/heavier-trucks-bigger-risks-lawmakers-rewrite-weight-rules/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "Truck weight limits are changing. See how new truck weight laws could mean heavier loads, more enforcement and added safety concerns.",
+   "published": "2026-12-07T18:01:42+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=105052",
+   "title": "Landing gear defect could leave trailers on uneven footing",
+   "url": "https://landline.media/landing-gear-defect-could-leave-trailers-on-uneven-footing/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "A loose nut could leave your trailer with one short leg or send a handle onto the highway. Check whether your landing gear is affected.",
+   "published": "2026-12-07T17:58:39+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587858",
+   "title": "ArcBest sees slowdown in LTL growth rates during November",
+   "url": "https://www.freightwaves.com/news/arcbest-sees-slowdown-in-ltl-growth-rates-during-november",
+   "source": "FreightWaves",
+   "audience": [
+    "Broker"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "ArcBest’s less-than-truckload metrics showed a modest deceleration in growth during November, according to a Monday filing with the Securities and Exchange Commission. However, the company reiterated its fourth-quarter margin outlook for both business units.",
+   "published": "2026-12-07T17:23:09+00:00"
+  },
   {
    "id": "https://www.ttnews.com/articles/e15-ethanol-senate-farm-bill",
    "title": "Year-round E15 proposal gets new life in Senate farm bill",
@@ -1108,51 +1148,6 @@
    ],
    "excerpt": "While applauding the administration’s approach, the Plastics Industry Association and American Forest & Paper Association call for cautious trade measures.",
    "published": "2026-12-03T14:53:38+00:00"
-  },
-  {
-   "id": "https://www.truckingdive.com/news/ata-offers-6-recommendation-roadmap-to-curb-eld-fraud/876186/",
-   "title": "ATA offers 6-recommendation roadmap to curb ELD fraud",
-   "url": "https://www.truckingdive.com/news/ata-offers-6-recommendation-roadmap-to-curb-eld-fraud/876186/",
-   "source": "Trucking Dive",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation",
-    "Fraud",
-    "Tech"
-   ],
-   "excerpt": "A working group formed by the associations’ safety policy committee developed the plan, which builds on FMCSA’s recent crackdown on noncompliant devices.",
-   "published": "2026-12-03T14:37:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587535",
-   "title": "US rail freight climbs 6.6% in latest week as intermodal surges 10%",
-   "url": "https://www.freightwaves.com/news/us-rail-freight-climbs-6-6-in-latest-week-as-intermodal-surges-10",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "Freight moving on U.S. railroads rose 6.6% in the week ending November 28 from a year ago, according to the Association of American Railroads, as intermodal shipments drove the increase. Intermodal volume of containers and trailers was better by 10%, while carload commodities improved by 2.6%, AAR…",
-   "published": "2026-12-03T14:27:31+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587411",
-   "title": "UPS worker admitted stealing $46K in Pokémon cards, affidavit says",
-   "url": "https://www.freightwaves.com/news/ups-worker-admitted-stealing-46k-in-pokemon-cards-affidavit-says",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "Deputies arrested UPS employee Matthew Mazur in Stuart, Florida, on Nov. 27. He faces charges in the theft of 52 Pokémon card packs worth $46,065 from a misrouted shipment. Mazur admitted taking them, according to the arrest affidavit. A card shop worker helped uncover the theft after buying three…",
-   "published": "2026-12-03T13:51:54+00:00"
   }
  ]
 }
