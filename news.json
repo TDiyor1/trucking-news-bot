@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-07T19:09:40+00:00",
+ "updated": "2026-12-07T19:39:37+00:00",
  "items": [
+  {
+   "id": "https://landline.media/?p=105063",
+   "title": "Truckers want restroom access. Is a senator standing in their way?",
+   "url": "https://landline.media/truckers-want-restroom-access-is-a-senator-standing-in-their-way/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "Truckers are this close to guaranteed restroom access. OOIDA says one senator is blocking the bill, and it wants truckers to call him.",
+   "published": "2026-12-07T19:31:51+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587793",
+   "title": "Driver abandons box truck carrying nearly $168K in stolen Adidas shoes",
+   "url": "https://www.freightwaves.com/news/driver-abandons-box-truck-carrying-nearly-168k-in-stolen-adidas-shoes",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Fraud",
+    "Ports/Rail"
+   ],
+   "excerpt": "Barstow deputies recovered stolen Adidas shoes in California’s High Desert. The San Bernardino County Sheriff’s Department valued the footwear at nearly $168,000. An abandoned box truck held 168 boxes. BNSF Railway police traced the cargo to a recent boxcar burglary. At about 4:25 a.m. Dec.",
+   "published": "2026-12-07T19:00:02+00:00"
+  },
   {
    "id": "https://landline.media/?p=105057",
    "title": "Heavier trucks, bigger risks: Lawmakers rewrite weight rules",
@@ -1118,36 +1148,6 @@
    ],
    "excerpt": "The traditional year-end rush is being reinforced by strong US demand for data center equipment, including semiconductors and servers from Taiwan and South Korea",
    "published": "2026-12-03T15:05:14+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/hyundai-opens-2b-ev-plant",
-   "title": "Hyundai opens $2 billion EV plant in tougher global market",
-   "url": "https://www.ttnews.com/articles/hyundai-opens-2b-ev-plant",
-   "source": "Transport Topics",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "The plant can produce 200,000 EVs annually as Hyundai faces weaker demand, Chinese competition and U.S. tariffs projected to cost $3 billion.",
-   "published": "2026-12-03T14:57:08+00:00"
-  },
-  {
-   "id": "https://www.supplychaindive.com/news/paper-plastic-groups-respond-to-new-tariff-proposal/876135/",
-   "title": "Paper, plastic groups respond to new tariff proposal",
-   "url": "https://www.supplychaindive.com/news/paper-plastic-groups-respond-to-new-tariff-proposal/876135/",
-   "source": "Supply Chain Dive",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "While applauding the administration’s approach, the Plastics Industry Association and American Forest & Paper Association call for cautious trade measures.",
-   "published": "2026-12-03T14:53:38+00:00"
   }
  ]
 }
