@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-07T17:09:36+00:00",
+ "updated": "2026-12-07T17:39:28+00:00",
  "items": [
+  {
+   "id": "https://www.ttnews.com/articles/e15-ethanol-senate-farm-bill",
+   "title": "Year-round E15 proposal gets new life in Senate farm bill",
+   "url": "https://www.ttnews.com/articles/e15-ethanol-senate-farm-bill",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "A proposal to authorize nationwide, year-round sales of E15 gasoline has gained another opportunity to advance after its inclusion in the latest Senate farm bill.",
+   "published": "2026-12-07T17:19:18+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587847",
+   "title": "Volvo opens $700M Class 8 truck plant in Mexico",
+   "url": "https://www.freightwaves.com/news/volvo-opens-700m-class-8-truck-plant-in-mexico",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "Volvo Group has inaugurated a $700 million heavy-duty truck manufacturing plant near Monterrey, Mexico, expanding its North American production footprint and strengthening the region’s commercial vehicle supply chain. The Swedish truck maker officially opened the 1.7 million-square-foot facility…",
+   "published": "2026-12-07T16:56:07+00:00"
+  },
   {
    "id": "https://www.ccjdigital.com/16580385",
    "title": "DOT warns organized crime, AI scams are fueling cargo theft surge",
@@ -1123,33 +1153,6 @@
    "tags": [],
    "excerpt": "Deputies arrested UPS employee Matthew Mazur in Stuart, Florida, on Nov. 27. He faces charges in the theft of 52 Pokémon card packs worth $46,065 from a misrouted shipment. Mazur admitted taking them, according to the arrest affidavit. A card shop worker helped uncover the theft after buying three…",
    "published": "2026-12-03T13:51:54+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/oil-prices-fighting-hormuz",
-   "title": "Oil prices ease as traders assess fighting over Hormuz",
-   "url": "https://www.ttnews.com/articles/oil-prices-fighting-hormuz",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Diesel"
-   ],
-   "excerpt": "Brent crude fell 1.4% to $93.90 a barrel after adding more than 5% over two sessions. Traders remain on edge amid escalating warfare.",
-   "published": "2026-12-03T13:41:23+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587377",
-   "title": "Closing the Gap Between Yard and Transportation",
-   "url": "https://www.freightwaves.com/news/closing-the-gap-between-yard-and-transportation",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [],
-   "excerpt": "Many companies still manage freight between their own facilities with spreadsheets and phone calls, and they pay for it in idle drivers, empty miles and underused equipment. Learn how an asset-based TMS connects shuttle dispatching with yard and dock operations, and see how a major U.S.",
-   "published": "2026-12-03T13:40:45+00:00"
   }
  ]
 }
