@@ -1,6 +1,55 @@
 {
- "updated": "2026-12-07T21:48:19+00:00",
+ "updated": "2026-12-07T22:29:15+00:00",
  "items": [
+  {
+   "id": "https://www.dat.com/blog/?p=27786",
+   "title": "Flatbed Report: Factory orders climb while plants wait on inputs",
+   "url": "https://www.dat.com/blog/flatbed-report-factory-orders-climb-while-plants-wait-on-inputs",
+   "source": "DAT iQ",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Rates",
+    "Diesel"
+   ],
+   "excerpt": "Flatbed spot linehaul rates paid to carriers averaged $2.71 per mile last week, minus fuel, up 3.9%, or $0.10 per mile, from the week before. Rates climbed 32.9%, or $0.67 per mile, year over year and held 29.5%, or $0.62 per mile, above the nine-year seasonal average of $2.09 per mile, near the…",
+   "published": "2026-12-07T22:27:46+00:00"
+  },
+  {
+   "id": "https://www.dat.com/blog/?p=27783",
+   "title": "Dry Van Report: Truckload capacity is still the story in the LMI",
+   "url": "https://www.dat.com/blog/dry-van-report-truckload-capacity-is-still-the-story-in-the-lmi",
+   "source": "DAT iQ",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Rates",
+    "Diesel",
+    "Capacity"
+   ],
+   "excerpt": "Dry van spot linehaul rates paid to carriers averaged $2.49 per mile last week, minus fuel, up 5.7%, or $0.13 per mile, from the week before. Rates climbed 38.3%, or $0.69 per mile, year over year and held 31.4%, or $0.59 per mile, above the nine-year seasonal average of $1.90 per mile, near the…",
+   "published": "2026-12-07T22:16:41+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587898",
+   "title": "Judge tosses $714K lawsuit against Uber Freight over Lululemon and Urban Outfitters thefts",
+   "url": "https://www.freightwaves.com/news/judge-tosses-714k-lawsuit-against-uber-freight-over-lululemon-and-urban-outfitters-thefts",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "On Feb. 17, 2025, someone posing as a legitimate trucker collected a container of Lululemon apparel in Los Angeles. That’s how EFL Global, the freight forwarder responsible for arranging the shipment, described the pickup in court. EFL hired Uber Freight as its freight broker to find a trucking…",
+   "published": "2026-12-07T22:06:23+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=587920",
    "title": "Penske adds Cummins X15N natural gas trucks to lease fleet",
@@ -1101,53 +1150,6 @@
    "tags": [],
    "excerpt": "The Ohio Turnpike Commission says 387 trucking companies owe them nearly $6.6 million in unpaid tolls. Now, they’re coming to collect.",
    "published": "2026-12-03T19:23:20+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587515",
-   "title": "Uber Freight forecasts 12.5% jump in truckload contract rates in 2027",
-   "url": "https://www.freightwaves.com/news/uber-freight-forecasts-12-5-jump-in-truckload-contract-rates-in-2027",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Diesel",
-    "Capacity"
-   ],
-   "excerpt": "Trucking companies are entering 2027 with renewed pricing power as tightening capacity, elevated diesel prices and regulatory enforcement threaten to drive transportation costs higher across North America. Uber Freight forecasts dry van contract rates will average 12.5% above 2026 levels next year,…",
-   "published": "2026-12-03T19:00:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=586991",
-   "title": "Kleinschmidt backs Tabi Connect with Series A investment, eyes 2027 rollout of quote-time capacity tool",
-   "url": "https://www.freightwaves.com/news/kleinschmidt-backs-tabi-connect-with-series-a-investment-eyes-2027-rollout-of-quote-time-capacity-tool",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Capacity"
-   ],
-   "excerpt": "Kleinschmidt is testing a product integration with Tabi Connect that would bring predictive carrier-capacity data into freight brokers’ quoting workflows, with approximately 17 to 20 carriers participating in the beta and a broader rollout targeted for early 2027, Kleinschmidt CEO Dan Heinen said.…",
-   "published": "2026-12-03T18:48:45+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587580",
-   "title": "CDL arrests top 5,100 as feds ramp up trucking enforcement",
-   "url": "https://www.freightwaves.com/news/cdl-arrests-top-5100-as-feds-ramp-up-trucking-enforcement",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "Federal authorities have arrested 5,188 individuals in connection with commercial driver’s license (CDL) enforcement operations, as the Trump administration expands its crackdown on improperly licensed truck drivers, motor carriers and driver training schools .",
-   "published": "2026-12-03T17:24:20+00:00"
   }
  ]
 }
