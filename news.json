@@ -1,6 +1,92 @@
 {
- "updated": "2026-12-07T08:01:29+00:00",
+ "updated": "2026-12-07T15:39:24+00:00",
  "items": [
+  {
+   "id": "https://www.truckingdive.com/news/dollar-tree-feels-weight-of-tighter-trucking-market-fuel-costs/876498/",
+   "title": "Dollar Tree feels weight of tighter trucking market, fuel costs",
+   "url": "https://www.truckingdive.com/news/dollar-tree-feels-weight-of-tighter-trucking-market-fuel-costs/876498/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Rates",
+    "Diesel"
+   ],
+   "excerpt": "The retailer has found mitigating higher transport expenses a challenge given a dearth of drivers and shifting contract rates.",
+   "published": "2026-12-07T15:15:00+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/diesel-prices-below-5-50",
+   "title": "US diesel prices fall below $5.50 a gallon",
+   "url": "https://www.ttnews.com/articles/diesel-prices-below-5-50",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Diesel"
+   ],
+   "excerpt": "a { text-decoration: none; color: #464feb; } tr th, tr td { border: 1px solid #e6e6e6; } tr th { background-color: #f5f5f5; } U.S. retail diesel prices fell below $5.50 a gallon for the first time since August, reaching $5.49 over the weekend of Dec. 4, according to AAA.",
+   "published": "2026-12-07T15:09:11+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587834",
+   "title": "US maritime regulator probes MSC–Zim capacity deal and blank-sailing reports",
+   "url": "https://www.freightwaves.com/news/us-maritime-regulator-probes-msc-zim-capacity-deal-and-blank-sailing-reports",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Capacity"
+   ],
+   "excerpt": "The Federal Maritime Commission has ordered Mediterranean Shipping Co. and Zim Integrated Shipping Services (NYSE: ZIM ) to explain why they shouldn’t face civil penalties over operating agreement irregularities. The two carriers originally filed a cooperative agreement in late 2024; the FMC says…",
+   "published": "2026-12-07T14:59:07+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587836",
+   "title": "Carrier vetting importance surges; one broker discloses its guidelines",
+   "url": "https://www.freightwaves.com/news/carrier-vetting-importance-surges-one-broker-discloses-its-guidelines",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "The brokerage industry in the wake of the Supreme Court’s Montgomery decision, and even more so after the gigantic Lipe vs. Lupus Superior nuclear verdict, has complained it is flying blind on what a court might consider a 3PL’s acceptable practices in vetting and hiring carriers.",
+   "published": "2026-12-07T14:58:31+00:00"
+  },
+  {
+   "id": "https://www.supplychaindive.com/news/earlier-lunar-new-year-could-squeeze-supply-chains-in-q1/876095/",
+   "title": "Earlier Lunar New Year could squeeze supply chains in Q1",
+   "url": "https://www.supplychaindive.com/news/earlier-lunar-new-year-could-squeeze-supply-chains-in-q1/876095/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Capacity"
+   ],
+   "excerpt": "A compressed production and shipping timeline may drive shippers to compete for capacity before the Year of the Fire Goat, experts told Supply Chain Dive.",
+   "published": "2026-12-07T14:29:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587813",
+   "title": "DOJ delays comment on high-stakes Union Pacific-Norfolk Southern railroad merger until January 15",
+   "url": "https://www.freightwaves.com/news/doj-delays-comment-on-high-stakes-union-pacific-norfolk-southern-railroad-merger-until-january-15",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "The U.S. Department of Justice has delayed its substantive comments on the proposed Union Pacific –Norfolk Southern rail merger until next month. The Surface Transportation Board granted the extension just before Thanksgiving. Justice filed with the STB late on Dec. 3.",
+   "published": "2026-12-07T12:00:00+00:00"
+  },
   {
    "id": "https://www.ccjdigital.com/16579557",
    "title": "Seven carriers break into the CCJ Top 250, led by FedEx Freight’s surge to no. 6",
@@ -1061,92 +1147,6 @@
    ],
    "excerpt": "The snack maker has reconfigured pallet sizes to reduce truck counts, moved a small quantity of product to rail and reduced haul distance.",
    "published": "2026-12-03T12:34:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587349",
-   "title": "Optym pairs AI agents with its optimization engine as it pushes into truckload",
-   "url": "https://www.freightwaves.com/news/optym-ai-agents-truckload-optimization",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Rates",
-    "Tech"
-   ],
-   "excerpt": "Optym, a Dallas-based transportation optimization software company, added a dedicated truckload track to its Convergence 2026 conference , held Nov. 1-3 in Frisco, Texas. A year earlier, only three truckload carriers attended the event, which was built around less-than-truckload planning.",
-   "published": "2026-12-03T12:30:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587415",
-   "title": "Trade volatility, strategic M&A drive record quarter for Descartes",
-   "url": "https://www.freightwaves.com/news/trade-volatility-strategic-ma-drive-record-quarter-for-descartes",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "Descartes Systems Group posted another record quarterly performance on Wednesday after the market closed. A volatile trade and geopolitical landscape continued to push more logistics operators to Descartes’ network. Descartes ( NASDAQ: DSGX ) reported consolidated revenue of $218 million for its…",
-   "published": "2026-12-02T23:33:19+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/us-copper-imports-drop",
-   "title": "U.S. copper imports fall as China premium rebounds",
-   "url": "https://www.ttnews.com/articles/us-copper-imports-drop",
-   "source": "Transport Topics",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "U.S. copper imports plunged by almost half in November as the tariff-driven trade that drew in huge volumes lost momentum.",
-   "published": "2026-12-02T21:30:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587496",
-   "title": "Werner flags $9.5M insurance hit to Q4",
-   "url": "https://www.freightwaves.com/news/werner-flags-9-5m-insurance-hit-to-q4",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "Werner Enterprises said Wednesday that it has agreed to a claim settlement tied to a 2024 accident, which will result in a $9.5-million insurance reserve charge in the fourth quarter. The item will likely weigh on the company’s fourth-quarter outlook , calling for sequential earnings improvement.…",
-   "published": "2026-12-02T20:28:43+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/house-permitting-overhaul",
-   "title": "House passes major bill to overhaul permitting process",
-   "url": "https://www.ttnews.com/articles/house-permitting-overhaul",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "The legislation, named the Bipartisan American Affordability and Jobs Act, or BAAJA, now heads to President Donald Trump’s desk for his signature.",
-   "published": "2026-12-02T20:21:40+00:00"
-  },
-  {
-   "id": "https://joc.com/article/norfolk-southern-redesigning-atlanta-network-to-handle-growing-volumes-6333686",
-   "title": "Norfolk Southern redesigning Atlanta network to handle growing volumes",
-   "url": "https://joc.com/article/norfolk-southern-redesigning-atlanta-network-to-handle-growing-volumes-6333686",
-   "source": "JOC",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "A major infrastructure push by the railroad is centered around accommodating larger cargo flows through its Austell hub west of downtown Atlanta in the coming years.",
-   "published": "2026-12-02T20:12:15+00:00"
   }
  ]
 }
