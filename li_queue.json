@@ -1,4 +1,20 @@
 {
  "last_digest": "2026-12-07",
- "queue": []
+ "queue": [
+  {
+   "id": "https://www.ttnews.com/articles/audi-factory-georgia",
+   "title": "Audi wins board support for first U.S. factory",
+   "url": "https://www.ttnews.com/articles/audi-factory-georgia",
+   "source": "Transport Topics",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "Audi’s supervisory board unanimously backed plans for a $4 billion factory in Georgia, clearing a hurdle in the brand’s push to reduce its exposure to tariffs.",
+   "published": "2026-12-07T15:33:44+00:00"
+  }
+ ]
 }

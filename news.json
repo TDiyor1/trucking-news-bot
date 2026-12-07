@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-07T15:39:24+00:00",
+ "updated": "2026-12-07T16:09:20+00:00",
  "items": [
+  {
+   "id": "https://www.ttnews.com/articles/audi-factory-georgia",
+   "title": "Audi wins board support for first U.S. factory",
+   "url": "https://www.ttnews.com/articles/audi-factory-georgia",
+   "source": "Transport Topics",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "Audi’s supervisory board unanimously backed plans for a $4 billion factory in Georgia, clearing a hurdle in the brand’s push to reduce its exposure to tariffs.",
+   "published": "2026-12-07T15:33:44+00:00"
+  },
   {
    "id": "https://www.truckingdive.com/news/dollar-tree-feels-weight-of-tighter-trucking-market-fuel-costs/876498/",
    "title": "Dollar Tree feels weight of tighter trucking market, fuel costs",
@@ -1132,21 +1147,6 @@
    ],
    "excerpt": "Carriers have been warned that the US Federal Maritime Commission (FMC) is embracing a firmer stance on enforcement, following Covid-era behaviour by carriers that resulted in a wave of claims for unfair charging practices. FMC chair Laura Di Bella told The Loadstar that shipping lines wishing to…",
    "published": "2026-12-03T12:42:17+00:00"
-  },
-  {
-   "id": "https://www.supplychaindive.com/news/jj-snack-foods-tackles-rising-freight-costs-with-leaner-shipping/876202/",
-   "title": "J&J Snack Foods tackles rising freight costs with leaner shipping",
-   "url": "https://www.supplychaindive.com/news/jj-snack-foods-tackles-rising-freight-costs-with-leaner-shipping/876202/",
-   "source": "Supply Chain Dive",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "The snack maker has reconfigured pallet sizes to reduce truck counts, moved a small quantity of product to rail and reduced haul distance.",
-   "published": "2026-12-03T12:34:00+00:00"
   }
  ]
 }
