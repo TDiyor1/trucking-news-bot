@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-08T16:12:19+00:00",
+ "updated": "2026-12-08T16:42:21+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=587937",
+   "title": "Trucker faces up to 10 years after Border Patrol finds 31 migrants aboard",
+   "url": "https://www.freightwaves.com/news/trucker-faces-up-to-10-years-after-border-patrol-finds-31-migrants-aboard",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "Around 1 a.m. Nov. 29, Cesar Estrada drove a commercial truck into an Interstate 25 checkpoint near Las Cruces, New Mexico. The 52-year-old told Border Patrol Agent Leslie Tena he was traveling alone. At Tena’s request, Estrada partially opened his sleeper curtain.",
+   "published": "2026-12-08T16:14:05+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=587983",
    "title": "Diesel prices continue to fall, Chevron’s Wirth doubts ‘new normal’",
@@ -1146,20 +1160,6 @@
    ],
    "excerpt": "Brent for February fell 2.4% to $90.72 a barrel after falling 2.5% in the previous session. Traders are retreating to the sidelines ahead of year-end as liquidity thins, amplifying price swings.",
    "published": "2026-12-04T13:14:50+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587693",
-   "title": "XPO sees LTL tonnage growth accelerate in November",
-   "url": "https://www.freightwaves.com/news/xpo-sees-ltl-tonnage-growth-accelerate-in-november",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "Less-than-truckload carrier XPO saw tonnage growth accelerate again in November. XPO ( NYSE: XPO ) reported year-over-year tonnage growth of 8.6% in November, which followed a 6.3% increase in October. Growth during the recent month accelerated on both a y/y and a two-year-stacked comparison.…",
-   "published": "2026-12-04T13:06:34+00:00"
   }
  ]
 }
