@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-08T22:33:05+00:00",
+ "updated": "2026-12-08T23:03:06+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=588072",
+   "title": "FMCA rejects HOS request, decision awaits on PAMT ask",
+   "url": "https://www.freightwaves.com/news/fmca-rejects-hos-request-decision-awaits-on-pamt-ask",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "One carrier has been denied a request for an exemption from the Federal Motor Carrier Safety Administration (FMCSA) on an Hours of Service-related petition, while another on issues of training drivers for their CDL recently had its comment period closed.",
+   "published": "2026-12-08T22:32:15+00:00"
+  },
   {
    "id": "https://www.dcvelocity.com/transportation/ocean/port-of-savannah-posts-record-november",
    "title": "Port of Savannah posts record November",
@@ -1148,20 +1162,6 @@
    ],
    "excerpt": "LTL revenue per hundredweight, excluding a fuel surcharge, rose 5.6% compared to the same quarter-to-date period a year ago, the carrier reported.",
    "published": "2026-12-04T20:31:00+00:00"
-  },
-  {
-   "id": "https://joc.com/article/teslas-houston-project-cargo-now-causing-delays-on-domestic-intermodal-6335123",
-   "title": "Tesla’s Houston project cargo now causing delays on domestic intermodal",
-   "url": "https://joc.com/article/teslas-houston-project-cargo-now-causing-delays-on-domestic-intermodal-6335123",
-   "source": "JOC",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "Union Pacific has been handling project cargo for the automaker, which has injected unanticipated ocean container volumes into the railroad's Houston-area terminals.",
-   "published": "2026-12-04T19:32:15+00:00"
   }
  ]
 }
