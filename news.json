@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-08T20:12:41+00:00",
+ "updated": "2026-12-08T20:42:40+00:00",
  "items": [
+  {
+   "id": "https://joc.com/article/heavier-truckload-freight-pushing-up-tonnage-at-us-ltl-carriers-6336583",
+   "title": "Heavier truckload freight pushing up tonnage at US LTL carriers",
+   "url": "https://joc.com/article/heavier-truckload-freight-pushing-up-tonnage-at-us-ltl-carriers-6336583",
+   "source": "JOC",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "A modal shift within trucking continued in November as truckload pricing rose and LTL carriers accepted heavier shipments.",
+   "published": "2026-12-08T20:27:14+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=588028",
    "title": "SONAR Pricing Power Index Rises to 79 as Rail Volume Surges",
@@ -1149,20 +1163,6 @@
    "tags": [],
    "excerpt": "Move-over laws now reach beyond emergency crews. Learn how states are protecting truckers and others on the road.",
    "published": "2026-12-04T19:00:05+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105027",
-   "title": "Truck restriction plan moving forward",
-   "url": "https://landline.media/truck-restriction-plan-moving-forward/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "A Texas city has been planning on restricting truck traffic on a busy highway since October. More details have been released.",
-   "published": "2026-12-04T18:57:25+00:00"
   }
  ]
 }
