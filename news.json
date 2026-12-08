@@ -1,6 +1,167 @@
 {
- "updated": "2026-12-08T07:38:37+00:00",
+ "updated": "2026-12-08T15:42:29+00:00",
  "items": [
+  {
+   "id": "https://www.truckingdive.com/news/fixing-motus-glitches-a-focus-for-new-mid-west-truckers-association-ceo/876509/",
+   "title": "Fixing Motus glitches a focus for new Mid-West Truckers Association CEO",
+   "url": "https://www.truckingdive.com/news/fixing-motus-glitches-a-focus-for-new-mid-west-truckers-association-ceo/876509/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "Matt Wells aims to pursue “meaningful solutions” to resolve issues with the new registration system as head of the organization.",
+   "published": "2026-12-08T15:29:00+00:00"
+  },
+  {
+   "id": "https://www.supplychaindive.com/news/nmfta-evaluates-potential-mixed-freight-rule-update/876542/",
+   "title": "NMFTA evaluates potential mixed-freight rule update",
+   "url": "https://www.supplychaindive.com/news/nmfta-evaluates-potential-mixed-freight-rule-update/876542/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "The association rejected previous dockets following industry feedback, but another review could prompt a decision this December.",
+   "published": "2026-12-08T15:14:00+00:00"
+  },
+  {
+   "id": "https://www.ccjdigital.com/16580607",
+   "title": "Tightening capacity and rising claims: What commercial fleets face for insurance in 2027",
+   "url": "https://www.ccjdigital.com/business/insurance/article/16580607/2027-commercial-trucking-insurance-outlook-rates-risks-trends",
+   "source": "CCJ",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Capacity",
+    "Fraud"
+   ],
+   "excerpt": "Ten years ago, the insurance market was a different place for commercial trucking businesses. Obtaining good coverage was not so difficult a feat. Times have changed. Today, nuclear verdicts , rising litigation and cargo theft have changed how carriers view trucking risk, and the proof is in the…",
+   "published": "2026-12-08T14:55:25+00:00"
+  },
+  {
+   "id": "https://www.supplychaindive.com/news/amazon-shipping-to-raise-rates-surcharges-in-2027/876583/",
+   "title": "Amazon Shipping to raise rates, surcharges in 2027",
+   "url": "https://www.supplychaindive.com/news/amazon-shipping-to-raise-rates-surcharges-in-2027/876583/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Rates",
+    "Ports/Rail"
+   ],
+   "excerpt": "The parcel carrier's upcoming cost increases will land Jan. 5 and feature some similarities to planned hikes from FedEx and UPS, according to pricing experts.",
+   "published": "2026-12-08T14:28:20+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/trade-deficit-widens-october",
+   "title": "Trade deficit widens as technology import surge continues",
+   "url": "https://www.ttnews.com/articles/trade-deficit-widens-october",
+   "source": "Transport Topics",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "U.S. companies have been spending heavily on components manufactured abroad to build out artificial intelligence capabilities, pushing imports to record levels and fueling a wider deficit.",
+   "published": "2026-12-08T14:14:25+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587554",
+   "title": "Seasonal Freight Capacity: Produce, Imports, and Peak Shipping Months",
+   "url": "https://www.freightwaves.com/news/seasonal-freight-capacity-produce-imports-and-peak-shipping-months",
+   "source": "FreightWaves SONAR",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Rates",
+    "Tariffs",
+    "Capacity"
+   ],
+   "excerpt": "What ships when, where it ships from, and what it does to truck capacity A month-by-month guide for shippers built on three years of SONAR tender data (2023–2025), read against the tighter capacity of late 2026 EXECUTIVE SUMMARY Every freight year runs on the same calendar: Florida and Arizona…",
+   "published": "2026-12-08T14:01:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587958",
+   "title": "Postal services rely more on parcel business even as growth slows",
+   "url": "https://www.freightwaves.com/news/postal-services-rely-more-on-parcel-business-even-as-growth-slows",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "Package volume and revenue growth for global postal operators slowed in 2025, but parcel and express revenue continue to be a more important part of the business mix as letter mail spirals downward, according to an annual report from the International Post Corporation.",
+   "published": "2026-12-08T13:56:57+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/tesla-battery-chief-exits",
+   "title": "Tesla’s battery production chief exits amid output push",
+   "url": "https://www.ttnews.com/articles/tesla-battery-chief-exits",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Capacity"
+   ],
+   "excerpt": "Tesla is pushing to boost battery manufacturing capacity to address shortfalls that executives have blamed for limiting vehicle production, which brings in critical cash to fund the company’s newer business lines.",
+   "published": "2026-12-08T13:47:34+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/oil-prices-concerns-supply",
+   "title": "Oil prices tick up on new concerns about supply disruptions",
+   "url": "https://www.ttnews.com/articles/oil-prices-concerns-supply",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Diesel"
+   ],
+   "excerpt": "Brent crude rose 0.6% to $90.45 a barrel following three sessions of declines. A wave of attacks on vessels around the Persian Gulf renewed concerns over supply disruptions.",
+   "published": "2026-12-08T13:05:20+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587924",
+   "title": "AI agents move warehouse inventory without human sign-off",
+   "url": "https://www.freightwaves.com/news/mit-mecalux-ai-agents-warehouse-inventory",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "Warehouse AI agents are getting more authority. According to a survey by the MIT Intelligent Logistics Systems Lab and Mecalux, they can reorder or reposition stock with no human approval in 51% of the agentic AI applications. There is a catch. Authority over customers and money is less common.…",
+   "published": "2026-12-08T12:30:00+00:00"
+  },
+  {
+   "id": "https://www.supplychaindive.com/news/fedex-to-scale-freighter-capacity-amid-md-11-phase-out/876462/",
+   "title": "FedEx to scale freighter capacity amid MD-11 phase out",
+   "url": "https://www.supplychaindive.com/news/fedex-to-scale-freighter-capacity-amid-md-11-phase-out/876462/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Capacity"
+   ],
+   "excerpt": "The carrier will acquire 16 Boeing 777F aircraft to support expedited delivery operations, with some aircraft scheduled to be delivered through 2029.",
+   "published": "2026-12-08T12:06:00+00:00"
+  },
   {
    "id": "https://www.dat.com/blog/?p=27789",
    "title": "Reefer Report: Rates flatten after November run-up as truck supply tightens",
@@ -1000,159 +1161,6 @@
    ],
    "excerpt": "AI hardware has overtaken ecommerce as air cargo’s main source of growth. With Nvidia reportedly halting server shipments to four South-east Asian markets and lenders putting data centre financing on hold, the US export controls threaten both today’s shipments and the projects that would fill…",
    "published": "2026-12-04T12:03:43+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587629",
-   "title": "Seaborne trade to flatline in 2026 on geopolitics, port congestion, UNCTAD warns",
-   "url": "https://www.freightwaves.com/news/seaborne-trade-to-flatline-in-2026-on-geopolitics-port-congestion-unctad-warns",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "Global maritime trade is on course to stagnate in 2026 on disruptions to major shipping routes and chokepoints , along with broader trade uncertainty, according to the Review of Maritime Transport 2026 from UN Trade and Development. Seaborne trade reached 12.3 billion tons in 2025, up 1.9%, slower…",
-   "published": "2026-12-04T12:00:00+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16579940",
-   "title": "New AI platform aims to prevent cargo theft with a seven-step process that includes a selfie",
-   "url": "https://www.ccjdigital.com/technology/artificial-intelligence/article/16579940/kayaan-shield-prevent-freight-theft-with-ai",
-   "source": "CCJ",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Fraud",
-    "Tech"
-   ],
-   "excerpt": "A truck rolls up to the dock in the booked carrier's colors, but an unverified driver takes off with what is now a stolen load. One in four cargo thefts last quarter was a fictitious pickup according to Verisk CargoNet’s third quarter theft trends report.",
-   "published": "2026-12-04T11:51:39+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16579955",
-   "title": "Fleet gets FMCSA approval to begin installing pulsating brake light module",
-   "url": "https://www.ccjdigital.com/regulations/article/16579955/fleet-gets-fmcsa-approval-to-begin-installing-pulsating-brake-light-module",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "Trucking news and briefs for Friday, Dec. 4, 2026: Bulk tanker fleet approved to use pulsating brake lights The Federal Motor Carrier Safety Administration recently approved a request from Liberty Bulk Transport to allow the 80-plus-truck fleet to install the Intellistop lighting module that pulses…",
-   "published": "2026-12-04T06:42:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587668",
-   "title": "Samsara touts large customer wins; beats FQ3 expectations",
-   "url": "https://www.freightwaves.com/news/samsara-touts-large-customer-wins-beats-fq3-expectations",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Tech"
-   ],
-   "excerpt": "Samsara announced a record number of large account additions in conjunction with its fiscal third-quarter report, which was better than expected. The San Francisco-based fleet telematics and safety technology company also raised its earnings outlook for the year.",
-   "published": "2026-12-04T00:13:37+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587664",
-   "title": "ATSG wins contract for air freight charter service to Latin America",
-   "url": "https://www.freightwaves.com/news/atsg-wins-contract-for-air-freight-charter-service-to-latin-america",
-   "source": "FreightWaves",
-   "audience": [
-    "Broker"
-   ],
-   "tags": [
-    "Capacity"
-   ],
-   "excerpt": "Air Transport Services Group has secured a long-term transportation services agreement for one of its cargo airlines to operate dedicated flights for Sunrise Air Cargo from Miami to Central America, the Caribbean and South America. It is the second time in three months that the diversified lessor…",
-   "published": "2026-12-03T22:43:02+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/crackdown-removes-5200-truckers",
-   "title": "Federal crackdown has removed 5,200 undocumented truckers",
-   "url": "https://www.ttnews.com/articles/crackdown-removes-5200-truckers",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "A federal transportation and Homeland Security partnership has removed nearly 5,200 undocumented truckers from the road and purged more than 10,000 unqualified CDL schools.",
-   "published": "2026-12-03T21:45:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587597",
-   "title": "Feds link alleged tractor-trailer drug network to record New England meth seizure",
-   "url": "https://www.freightwaves.com/news/feds-link-alleged-tractor-trailer-drug-network-to-record-new-england-meth-seizure",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "U.S. authorities seized nearly 250 pounds of pure methamphetamine in Massachusetts. Investigators believe it represents the largest single seizure of its kind in New England history. Prosecutors accuse Ramandeep “Randy” Singh, 43, of Los Angeles, of operating a multistate drug trafficking…",
-   "published": "2026-12-03T21:26:19+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587641",
-   "title": "ATA brings Truck Parking Club’s 8,000 locations to fleets",
-   "url": "https://www.freightwaves.com/news/ata-truck-parking-club-corporate-partnership",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "The American Trucking Associations added Truck Parking Club to its corporate partner program on Tuesday. The Chattanooga, Tennessee, company said the deal will make its parking marketplace available to every ATA member fleet. The network now lists more than 8,000 reservable locations across the…",
-   "published": "2026-12-03T20:45:47+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105014",
-   "title": "DHS, DOT crackdown leads to thousands of CDL arrests",
-   "url": "https://landline.media/dhs-dot-crackdown-leads-to-thousands-of-cdl-arrests/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "DHS Secretary Markwayne Mullin announced this week that joint efforts with DOT have led to the arrest of thousands of illegal CDL holders.",
-   "published": "2026-12-03T20:45:23+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105010",
-   "title": "Broker transparency proposal finally picks up speed",
-   "url": "https://landline.media/broker-transparency-proposal-finally-picks-up-speed/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "For years, truckers and brokers have been at odds over Regulation 371.3. Soon, FMCSA will publish a proposal to address broker transparency.",
-   "published": "2026-12-03T20:41:22+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105005",
-   "title": "Left-lane rules are tightening. Truckers have fewer options",
-   "url": "https://landline.media/left-lane-rules-are-tightening-truckers-have-fewer-options/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "States are tightening left-lane rules for trucks. See where drivers are losing passing options and facing tougher penalties.",
-   "published": "2026-12-03T20:30:04+00:00"
   }
  ]
 }
