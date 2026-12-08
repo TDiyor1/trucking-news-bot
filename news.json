@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-08T17:12:24+00:00",
+ "updated": "2026-12-08T17:42:24+00:00",
  "items": [
+  {
+   "id": "https://landline.media/?p=105075",
+   "title": "Staged crashes involving trucks have law enforcement’s attention",
+   "url": "https://landline.media/staged-crashes-involving-trucks-have-law-enforcements-attention/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "What may seem like a typical crash may be anything but. One state is on alert for staged crashes on its roadways.",
+   "published": "2026-12-08T17:18:30+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587996",
+   "title": "Trucking leaders save 11.8 hours weekly with AI, Motive survey finds",
+   "url": "https://www.freightwaves.com/news/motive-2027-fleet-outlook-ai-survey",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "Transportation and logistics operators get more time back from AI than any other industry. That’s according to Motive’s 2027 Fleet and Physical Operations Outlook , released Tuesday. Their leaders said they save 11.8 hours a week, compared with 9.6 hours across all respondents who use AI.",
+   "published": "2026-12-08T17:10:08+00:00"
+  },
   {
    "id": "https://www.ccjdigital.com/16580402",
    "title": "Minimum vetting falls short for explosives and defense cargo, Roadmaster warns Congress",
@@ -1133,35 +1161,6 @@
    ],
    "excerpt": "Federal officials want Congress to revise the statutory definition of a freight broker to combat cargo theft. Estimated losses across the United States reached $725 million in 2025, a 60% annual increase. Proposed legislative changes target unauthorized brokerage activities, including…",
    "published": "2026-12-04T15:02:41+00:00"
-  },
-  {
-   "id": "https://www.logisticsmgmt.com/article/november_logistics_managers_index_remains_strong_as_high_logistics_costs_and_tight_capacity_persist",
-   "title": "November Logistics Manager’s Index remains strong as high logistics costs and tight capacity persist",
-   "url": "https://www.logisticsmgmt.com/article/november_logistics_managers_index_remains_strong_as_high_logistics_costs_and_tight_capacity_persist",
-   "source": "Logistics Management",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Capacity"
-   ],
-   "excerpt": "Key logistics metrics in the November edition of the Logistics Manager’s Index (LMI), which was issued this week, showed some variation, to differing degrees, while the report’s key benchmark reading approached the all-time high, as the sector continued to grow on various fronts.",
-   "published": "2026-12-04T14:45:00+00:00"
-  },
-  {
-   "id": "https://www.freightcaviar.com/stories/uber-freight-2027-rate-forecast",
-   "title": "🎣 Uber Forecasts Double Digits",
-   "url": "https://www.freightcaviar.com/stories/uber-freight-2027-rate-forecast",
-   "source": "Freight Caviar",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "Uber Freight forecasts a 12.5% rise in dry van contract rates for 2027, while Dollar Tree and J&J tackle higher shipping costs.",
-   "published": "2026-12-04T13:55:00+00:00"
   }
  ]
 }
