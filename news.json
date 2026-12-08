@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-08T19:46:58+00:00",
+ "updated": "2026-12-08T20:12:41+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=588028",
+   "title": "SONAR Pricing Power Index Rises to 79 as Rail Volume Surges",
+   "url": "https://www.freightwaves.com/news/sonar-pricing-power-index-rises-to-79-as-rail-volume-surges",
+   "source": "FreightWaves SONAR",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Rates",
+    "Ports/Rail"
+   ],
+   "excerpt": "Rail volume climbed to 37,058 loaded containers, its second-highest reading in its history and within 0.2% of the all-time daily high of 37,117 set on November 25. The spot-to-contract spread narrowed to near breakeven, and spot rates climbed to their highest level since early July.",
+   "published": "2026-12-08T19:51:27+00:00"
+  },
+  {
+   "id": "https://joc.com/article/strong-demand-helps-ecsa-us-freight-rates-climb-to-nearly-two-year-high-6336565",
+   "title": "Strong demand helps ECSA-US freight rates climb to nearly two-year high",
+   "url": "https://joc.com/article/strong-demand-helps-ecsa-us-freight-rates-climb-to-nearly-two-year-high-6336565",
+   "source": "JOC",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Rates",
+    "Regulation"
+   ],
+   "excerpt": "Business group Amcham Brasil said the value of Brazil’s exports to the US surged to $4.3 billion in October, the highest total for that month in 10 years and an 87% jump over the prior year.",
+   "published": "2026-12-08T19:45:13+00:00"
+  },
   {
    "id": "https://landline.media/?p=105087",
    "title": "Delaware eyes higher fuel taxes and fees. Who gets hit?",
@@ -321,6 +352,20 @@
    ],
    "excerpt": "What ships when, where it ships from, and what it does to truck capacity A month-by-month guide for shippers built on three years of SONAR tender data (2023–2025), read against the tighter capacity of late 2026 EXECUTIVE SUMMARY Every freight year runs on the same calendar: Florida and Arizona…",
    "published": "2026-12-08T14:01:00+00:00"
+  },
+  {
+   "id": "https://www.dcvelocity.com/editorial/featured/report-ai-leads-the-forces-reshaping-work",
+   "title": "Report: AI leads the forces reshaping work",
+   "url": "https://www.dcvelocity.com/editorial/featured/report-ai-leads-the-forces-reshaping-work",
+   "source": "DC Velocity",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "Employers expect a net gain of 89 million jobs over the next five years, but many workers will lack the skills or pathways to fill them, according to the World Economic Forum’s recently released Future of Jobs Report 2027 . The net gain reflects the anticipated creation of 217 million jobs and…",
+   "published": "2026-12-08T13:58:56+00:00"
   },
   {
    "id": "https://www.freightwaves.com/?p=587958",
@@ -1118,49 +1163,6 @@
    "tags": [],
    "excerpt": "A Texas city has been planning on restricting truck traffic on a busy highway since October. More details have been released.",
    "published": "2026-12-04T18:57:25+00:00"
-  },
-  {
-   "id": "https://www.logisticsmgmt.com/article/white_house_formally_signs_bipartisan_american_affordability_and_jobs_act_into_law",
-   "title": "White House formally signs Bipartisan American Affordability and Jobs Act into law",
-   "url": "https://www.logisticsmgmt.com/article/white_house_formally_signs_bipartisan_american_affordability_and_jobs_act_into_law",
-   "source": "Logistics Management",
-   "audience": [
-    "Broker"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "Following the House of Representatives passing landmark permitting reform legislation, entitled the Bipartisan American Affordability and Jobs Act (BAAJA) by a 249-176 margin, earlier this week, the bill was formally signed into law yesterday by President Trump.",
-   "published": "2026-12-04T16:50:00+00:00"
-  },
-  {
-   "id": "https://joc.com/article/la-lb-import-surge-exposes-complexities-of-railing-boxes-inland-6335076",
-   "title": "LA-LB import surge exposes complexities of railing boxes inland",
-   "url": "https://joc.com/article/la-lb-import-surge-exposes-complexities-of-railing-boxes-inland-6335076",
-   "source": "JOC",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "As international intermodal volumes have jumped by double-digit percentages in Southern California, the western railroads are struggling to keep pace with the flow of boxes inland.",
-   "published": "2026-12-04T16:47:13+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/talks-end-carbon-shipping",
-   "title": "Talks end without deal on carbon rules for shipping",
-   "url": "https://www.ttnews.com/articles/talks-end-carbon-shipping",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "The lack of progress is a sharp turnaround from 2025, when expectations were high that new regulations designed to clean up the shipping industry — including a global carbon tax on vessels — would be adopted by the IMO.&nbsp;",
-   "published": "2026-12-04T16:26:27+00:00"
   }
  ]
 }
