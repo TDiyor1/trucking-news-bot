@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-08T18:12:25+00:00",
+ "updated": "2026-12-08T18:42:30+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=588003",
+   "title": "Port Watchmen, Driverless Trucks, and the Economics of Labor Supply",
+   "url": "https://www.freightwaves.com/news/port-watchmen-driverless-trucks-and-the-economics-of-labor-supply",
+   "source": "FreightWaves SONAR",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "In late October 2026, roughly 250 security guards — “watchmen,” in the union’s own term — at six marine terminals across the Ports of Los Angeles and Long Beach authorized a strike. FreightWaves reported that the watchmen, members of Local 26 of the International Longshore and Warehouse Union…",
+   "published": "2026-12-08T18:39:28+00:00"
+  },
+  {
+   "id": "https://www.ccjdigital.com/16580631",
+   "title": "DHS, DOT target trucking companies in crackdown on illegally issued CDLs",
+   "url": "https://www.ccjdigital.com/regulations/safety-compliance/article/16580631/federal-agencies-investigate-trucking-carriers-over-illegal-cdls",
+   "source": "CCJ",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "Federal officials are investigating motor carriers over the employment of drivers found holding commercial driver’s licenses issued illegally, according to the Department of Homeland Security (DHS). Homeland Security Secretary Markwayne Mullin said authorities are examining whether businesses…",
+   "published": "2026-12-08T18:15:46+00:00"
+  },
   {
    "id": "https://landline.media/?p=105075",
    "title": "Staged crashes involving trucks have law enforcement’s attention",
@@ -59,6 +87,20 @@
    ],
    "excerpt": "As the U.S. trucking industry grapples with tightening capacity, rising spot rates and increased federal enforcement, a fundamental question is becoming increasingly difficult to answer: How many trucks are actually operating on the nation’s highways? Inconsistencies in Federal Motor Carrier Safety…",
    "published": "2026-12-08T16:49:58+00:00"
+  },
+  {
+   "id": "https://www.logisticsmgmt.com/article/national_diesel_average_trends_down_for_sixth_straight_week_reports_eia",
+   "title": "National diesel average trends down for sixth straight week, reports EIA",
+   "url": "https://www.logisticsmgmt.com/article/national_diesel_average_trends_down_for_sixth_straight_week_reports_eia",
+   "source": "Logistics Management",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Diesel"
+   ],
+   "excerpt": "The national average price per gallon of diesel gasoline declined for the sixth consecutive week, according to data issued today by the Department of Energy’s Energy Information Administration (EIA). For the week of December 7, the national average price per gallon, at $5.286, fell $0.188…",
+   "published": "2026-12-08T16:25:00+00:00"
   },
   {
    "id": "https://www.freightwaves.com/?p=587937",
@@ -1117,50 +1159,6 @@
    "tags": [],
    "excerpt": "Don Schaefer, who has represented the organization since 1992, will step down Dec. 31.",
    "published": "2026-12-04T15:36:00+00:00"
-  },
-  {
-   "id": "https://www.logisticsmgmt.com/article/u.s_rail_carload_and_intermodal_volumes_post_annual_gains_for_week_ending_november_28_reports_aar",
-   "title": "U.S. rail carload and intermodal volumes post annual gains, for week ending November 28 reports AAR",
-   "url": "https://www.logisticsmgmt.com/article/u.s_rail_carload_and_intermodal_volumes_post_annual_gains_for_week_ending_november_28_reports_aar",
-   "source": "Logistics Management",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "United States rail carload and intermodal volumes posted annual gains, for the week ending November 28, according to data issued this week by the Association of American Railroads (AAR). Rail carloads, at 202,934, posted a 2.6% annual gain (the lower tally for both carloads and intermodal volumes…",
-   "published": "2026-12-04T15:18:00+00:00"
-  },
-  {
-   "id": "https://www.truckingdive.com/news/nmfta-evaluates-potential-mixed-freight-rule-update/876185/",
-   "title": "NMFTA evaluates potential mixed-freight rule update",
-   "url": "https://www.truckingdive.com/news/nmfta-evaluates-potential-mixed-freight-rule-update/876185/",
-   "source": "Trucking Dive",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "The association rejected previous dockets following industry feedback, but another review could prompt a decision this December.",
-   "published": "2026-12-04T15:05:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587676",
-   "title": "Feds want to redefine freight brokers as cargo theft losses hit $725 million",
-   "url": "https://www.freightwaves.com/news/feds-want-to-redefine-freight-brokers-as-cargo-theft-losses-hit-725-million",
-   "source": "FreightWaves",
-   "audience": [
-    "Broker"
-   ],
-   "tags": [
-    "Regulation",
-    "Fraud"
-   ],
-   "excerpt": "Federal officials want Congress to revise the statutory definition of a freight broker to combat cargo theft. Estimated losses across the United States reached $725 million in 2025, a 60% annual increase. Proposed legislative changes target unauthorized brokerage activities, including…",
-   "published": "2026-12-04T15:02:41+00:00"
   }
  ]
 }
