@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-08T18:42:30+00:00",
+ "updated": "2026-12-08T19:12:46+00:00",
  "items": [
+  {
+   "id": "https://landline.media/?p=105079",
+   "title": "Amid ELD crackdown, provider seeks exemption",
+   "url": "https://landline.media/amid-eld-crackdown-provider-seeks-exemption/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation",
+    "Tech"
+   ],
+   "excerpt": "During a time when FMCSA has been removing non-compliant ELDs from the registry, one provider seeks regulatory wiggle room for ag haulers.",
+   "published": "2026-12-08T19:11:52+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=588003",
    "title": "Port Watchmen, Driverless Trucks, and the Economics of Labor Supply",
@@ -1145,20 +1160,6 @@
    "tags": [],
    "excerpt": "Starting three years ago, the number of truck transportation jobs in the U.S. dropped every single month year-on-year when that comparison was made. It looked like the comparison two months ago had finally turned positive. But with subsequent revisions, that was fleeting; September truck…",
    "published": "2026-12-04T15:52:15+00:00"
-  },
-  {
-   "id": "https://www.truckingdive.com/news/mid-west-truckers-association-president-to-retire/876297/",
-   "title": "Mid-West Truckers Association president to retire",
-   "url": "https://www.truckingdive.com/news/mid-west-truckers-association-president-to-retire/876297/",
-   "source": "Trucking Dive",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "Don Schaefer, who has represented the organization since 1992, will step down Dec. 31.",
-   "published": "2026-12-04T15:36:00+00:00"
   }
  ]
 }
