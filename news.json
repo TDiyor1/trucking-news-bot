@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-08T15:42:29+00:00",
+ "updated": "2026-12-08T16:12:19+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=587983",
+   "title": "Diesel prices continue to fall, Chevron’s Wirth doubts ‘new normal’",
+   "url": "https://www.freightwaves.com/news/diesel-prices-continue-to-fall-chevrons-wirth-doubts-new-normal",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Diesel"
+   ],
+   "excerpt": "The price of ultra low sulfur diesel in commodity markets has fallen 12 of the last 16 trading days, the price of global crude benchmark Brent dropped almost $5.50/barrel in the three days through Monday, but it remains challenging to find an outside voice who sees the decline as having legs.",
+   "published": "2026-12-08T15:56:56+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/samsara-autonomous-trucks",
+   "title": "Samsara enters autonomous truck space",
+   "url": "https://www.ttnews.com/articles/samsara-autonomous-trucks",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "Samsara will offer its extended orchestration layer for excavators, forklifts, cranes, drones, humanoid robots and trucks.",
+   "published": "2026-12-08T15:43:13+00:00"
+  },
   {
    "id": "https://www.truckingdive.com/news/fixing-motus-glitches-a-focus-for-new-mid-west-truckers-association-ceo/876509/",
    "title": "Fixing Motus glitches a focus for new Mid-West Truckers Association CEO",
@@ -14,6 +42,20 @@
    "tags": [],
    "excerpt": "Matt Wells aims to pursue “meaningful solutions” to resolve issues with the new registration system as head of the organization.",
    "published": "2026-12-08T15:29:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587969",
+   "title": "The Road to Autonomy presses truck developers on driverless runs",
+   "url": "https://www.freightwaves.com/news/the-road-to-autonomy-driverless-truck-disclosure",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "There’s one figure Grayson Brulte wants autonomous trucking companies to publish in 2027: the real share of their runs with no one in the cab. Brulte, who founded The Road to Autonomy and co-founded AUTNMY AI , made the case in an interview with FreightWaves earlier in December.",
+   "published": "2026-12-08T15:26:02+00:00"
   },
   {
    "id": "https://www.supplychaindive.com/news/nmfta-evaluates-potential-mixed-freight-rule-update/876542/",
@@ -1118,49 +1160,6 @@
    ],
    "excerpt": "Less-than-truckload carrier XPO saw tonnage growth accelerate again in November. XPO ( NYSE: XPO ) reported year-over-year tonnage growth of 8.6% in November, which followed a 6.3% increase in October. Growth during the recent month accelerated on both a y/y and a two-year-stacked comparison.…",
    "published": "2026-12-04T13:06:34+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/energy-transfer-seeks-approval",
-   "title": "Energy Transfer seeks swift approval for Oracle pipeline",
-   "url": "https://www.ttnews.com/articles/energy-transfer-seeks-approval",
-   "source": "Transport Topics",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "Energy Transfer has asked federal regulators to quickly approve a natural gas pipeline it is planning to build to power Oracle's $165 billion data center in New Mexico.",
-   "published": "2026-12-04T13:00:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587653",
-   "title": "ASCM’s Eshkenazi says AI built on bad processes and data won’t work",
-   "url": "https://www.freightwaves.com/news/ascm-eshkenazi-ai-supply-chain-maturity",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Tech"
-   ],
-   "excerpt": "Supply chain organizations are deploying artificial intelligence. What they need to do before deploying is first redesign their processes, evaluate their data, or develop the people who will use it. This was one of many takeaways Association for Supply Chain Management (ASCM) CEO Abe Eshkenazi told…",
-   "published": "2026-12-04T13:00:00+00:00"
-  },
-  {
-   "id": "https://theloadstar.com/?p=329527",
-   "title": "Air freight’s new growth engine has a Washington problem",
-   "url": "https://theloadstar.com/air-freights-new-engine-has-a-washington-problem/",
-   "source": "The Loadstar",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Tech"
-   ],
-   "excerpt": "AI hardware has overtaken ecommerce as air cargo’s main source of growth. With Nvidia reportedly halting server shipments to four South-east Asian markets and lenders putting data centre financing on hold, the US export controls threaten both today’s shipments and the projects that would fill…",
-   "published": "2026-12-04T12:03:43+00:00"
   }
  ]
 }

@@ -1,4 +1,47 @@
 {
  "last_digest": "2026-12-08",
- "queue": []
+ "queue": [
+  {
+   "id": "https://www.freightwaves.com/?p=587969",
+   "title": "The Road to Autonomy presses truck developers on driverless runs",
+   "url": "https://www.freightwaves.com/news/the-road-to-autonomy-driverless-truck-disclosure",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "There’s one figure Grayson Brulte wants autonomous trucking companies to publish in 2027: the real share of their runs with no one in the cab. Brulte, who founded The Road to Autonomy and co-founded AUTNMY AI , made the case in an interview with FreightWaves earlier in December.",
+   "published": "2026-12-08T15:26:02+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/samsara-autonomous-trucks",
+   "title": "Samsara enters autonomous truck space",
+   "url": "https://www.ttnews.com/articles/samsara-autonomous-trucks",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "Samsara will offer its extended orchestration layer for excavators, forklifts, cranes, drones, humanoid robots and trucks.",
+   "published": "2026-12-08T15:43:13+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587983",
+   "title": "Diesel prices continue to fall, Chevron’s Wirth doubts ‘new normal’",
+   "url": "https://www.freightwaves.com/news/diesel-prices-continue-to-fall-chevrons-wirth-doubts-new-normal",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Diesel"
+   ],
+   "excerpt": "The price of ultra low sulfur diesel in commodity markets has fallen 12 of the last 16 trading days, the price of global crude benchmark Brent dropped almost $5.50/barrel in the three days through Monday, but it remains challenging to find an outside voice who sees the decline as having legs.",
+   "published": "2026-12-08T15:56:56+00:00"
+  }
+ ]
 }
