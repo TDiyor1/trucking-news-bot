@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T23:03:06+00:00",
+ "updated": "2026-12-08T23:33:10+00:00",
  "items": [
   {
    "id": "https://www.freightwaves.com/?p=588072",
@@ -156,6 +156,20 @@
    ],
    "excerpt": "During a time when FMCSA has been removing non-compliant ELDs from the registry, one provider seeks regulatory wiggle room for ag haulers.",
    "published": "2026-12-08T19:11:52+00:00"
+  },
+  {
+   "id": "https://www.logisticsmgmt.com/article/ianas_intermodal_volume_index_forecasts_slight_december_volume_with_2026_growth_remaining_strong",
+   "title": "IANA’s Intermodal Volume Index forecasts slight December volume, with 2026 growth remaining strong",
+   "url": "https://www.logisticsmgmt.com/article/ianas_intermodal_volume_index_forecasts_slight_december_volume_with_2026_growth_remaining_strong",
+   "source": "Logistics Management",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "The new edition of the Intermodal Volume Index (IVI), which was recently issued by the Intermodal Association of North America (IANA), expects December intermodal volume to trend down somewhat, while still posting annual growth, to cap a year that largely saw very strong growth.",
+   "published": "2026-12-08T19:09:00+00:00"
   },
   {
    "id": "https://www.freightwaves.com/?p=588013",
@@ -1148,20 +1162,6 @@
    ],
    "excerpt": "Whatever is in the final rule on broker transparency has cleared its last hurdle before being revealed to the industry that is awaiting a new and potentially enormously consequential legal standard. The process that has led to this point kicked off a little more than two years ago, with the Federal…",
    "published": "2026-12-05T00:30:00+00:00"
-  },
-  {
-   "id": "https://www.truckingdive.com/news/old-dominion-freight-line-makes-q4-gains-in-yield/876355/",
-   "title": "Old Dominion Freight Line makes Q4 gains in yield",
-   "url": "https://www.truckingdive.com/news/old-dominion-freight-line-makes-q4-gains-in-yield/876355/",
-   "source": "Trucking Dive",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Diesel"
-   ],
-   "excerpt": "LTL revenue per hundredweight, excluding a fuel surcharge, rose 5.6% compared to the same quarter-to-date period a year ago, the carrier reported.",
-   "published": "2026-12-04T20:31:00+00:00"
   }
  ]
 }
