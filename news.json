@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-08T19:12:46+00:00",
+ "updated": "2026-12-08T19:42:37+00:00",
  "items": [
+  {
+   "id": "https://landline.media/?p=105087",
+   "title": "Delaware eyes higher fuel taxes and fees. Who gets hit?",
+   "url": "https://landline.media/delaware-eyes-higher-fuel-taxes-and-fees-who-gets-hit/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "Delaware faces a $200 million road funding gap. See which tax and fee hikes could hit drivers and truckers in the wallet.",
+   "published": "2026-12-08T19:22:03+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=105083",
+   "title": "Flexible HOS rules let truckers adapt to real world, OOIDA says",
+   "url": "https://landline.media/flexible-hos-rules-let-truckers-adapt-to-real-world-ooida-says/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "Truck drivers shouldn’t have to fight the clock when traffic, bad weather or fatigue gets in the way of a safe trip, OOIDA recently told FMCSA.",
+   "published": "2026-12-08T19:17:31+00:00"
+  },
   {
    "id": "https://landline.media/?p=105079",
    "title": "Amid ELD crackdown, provider seeks exemption",
@@ -15,6 +41,37 @@
    ],
    "excerpt": "During a time when FMCSA has been removing non-compliant ELDs from the registry, one provider seeks regulatory wiggle room for ag haulers.",
    "published": "2026-12-08T19:11:52+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588013",
+   "title": "Asia-West Coast container rates higher on capacity squeeze ahead of Lunar New Year rush",
+   "url": "https://www.freightwaves.com/news/asia-west-coast-container-rates-higher-on-capacity-squeeze-ahead-of-lunar-new-year-rush",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Rates",
+    "Capacity",
+    "Ports/Rail"
+   ],
+   "excerpt": "Container rates on Asia–Europe routes rose sharply this week, while trans-Pacific rates continued to ease from their peak. Lunar New Year is 10 weeks away, and carriers expect pre-holiday demand to arrive early again, according to analyst and SONAR data contributor Freightos (NASDAQ: CRGO ).…",
+   "published": "2026-12-08T18:54:27+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588010",
+   "title": "DoorDash and Wing to bring drone delivery to 7 additional cities",
+   "url": "https://www.freightwaves.com/news/doordash-and-wing-to-bring-drone-delivery-to-7-additional-cities",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "DoorDash will expand the reach of its embryonic drone delivery service to seven major cities in 2027 with existing partner Wing as part of its strategy to connect more storefronts and customers by increasing convenience for onine orders of meals and everyday staples.",
+   "published": "2026-12-08T18:46:08+00:00"
   },
   {
    "id": "https://www.freightwaves.com/?p=588003",
@@ -1104,62 +1161,6 @@
    ],
    "excerpt": "The lack of progress is a sharp turnaround from 2025, when expectations were high that new regulations designed to clean up the shipping industry — including a global carbon tax on vessels — would be adopted by the IMO.&nbsp;",
    "published": "2026-12-04T16:26:27+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587721",
-   "title": "Class 8 truck orders skyrocket 147% in November, hit four-year high",
-   "url": "https://www.freightwaves.com/news/class-8-truck-orders-skyrocket-147-in-november-hit-four-year-high",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "North American Class 8 truck orders surged to their highest level in more than four years in November. Preliminary Class 8 net orders totaled 50,100 units in November, up 240% from October and 147% year over year, according to data released Friday by FTR Transportation Intelligence .",
-   "published": "2026-12-04T16:04:40+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/court-cuts-cummins-damages",
-   "title": "Court slashes Cummins damages in C3 AI case below $1.5M",
-   "url": "https://www.ttnews.com/articles/court-cuts-cummins-damages",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Tech"
-   ],
-   "excerpt": "Superior Court of the State of Delaware President Judge Eric Davis found that the damages awarded by a jury in May constituted “impermissible double recovery.”",
-   "published": "2026-12-04T16:00:07+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587716",
-   "title": "Saia’s November tonnage result tempered by tough prior-year comp",
-   "url": "https://www.freightwaves.com/news/saias-november-tonnage-result-tempered-by-tough-prior-year-comp",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "Less-than-truckload carrier Saia’s November update showed a deceleration in tonnage trends from October, but—it’s worth noting—the company was facing a more formidable prior-year comparison in the month. Saia ( NASDAQ: SAIA ) announced Friday that tonnage was up 6.8% year over year in November,…",
-   "published": "2026-12-04T15:57:04+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587715",
-   "title": "Truck transportation jobs again more than year ago, may stick this time",
-   "url": "https://www.freightwaves.com/news/truck-transportation-jobs-again-more-than-year-ago-may-stick-this-time",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "Starting three years ago, the number of truck transportation jobs in the U.S. dropped every single month year-on-year when that comparison was made. It looked like the comparison two months ago had finally turned positive. But with subsequent revisions, that was fleeting; September truck…",
-   "published": "2026-12-04T15:52:15+00:00"
   }
  ]
 }
