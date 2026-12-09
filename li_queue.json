@@ -1,4 +1,36 @@
 {
  "last_digest": "2026-12-09",
- "queue": []
+ "queue": [
+  {
+   "id": "https://www.ttnews.com/articles/container-ship-vessel-glut",
+   "title": "Container shipping windfall year to give way to vessel glut",
+   "url": "https://www.ttnews.com/articles/container-ship-vessel-glut",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "The global container fleet is expected to expand 9.6% in 2027, more than double this year’s pace. That would outpace container demand.",
+   "published": "2026-12-09T14:52:09+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588041",
+   "title": "Judge lets shipper pursue Trinity Logistics over $178K copper theft",
+   "url": "https://www.freightwaves.com/news/judge-lets-shipper-pursue-trinity-logistics-over-178k-copper-theft",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Fraud"
+   ],
+   "excerpt": "A Minnesota federal judge allowed a recycler to pursue two claims against Trinity Logistics over nearly $178,000 in stolen copper. The ruling leaves open whether the freight broker accepted legal responsibility as a carrier. JAZME, LLC, which does business as Alliance Recycling Group, hired Trinity…",
+   "published": "2026-12-09T15:05:30+00:00"
+  }
+ ]
 }
