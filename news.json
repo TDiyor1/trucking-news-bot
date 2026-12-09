@@ -1,6 +1,80 @@
 {
- "updated": "2026-12-09T13:24:06+00:00",
+ "updated": "2026-12-09T15:04:07+00:00",
  "items": [
+  {
+   "id": "https://www.ttnews.com/articles/paccar-quebec-plant-overhaul",
+   "title": "Paccar to add sleeper options via Quebec plant overhaul",
+   "url": "https://www.ttnews.com/articles/paccar-quebec-plant-overhaul",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "The Washington-based original equipment manufacturer currently employs the equivalent of 940 full-time jobs in Canada, with 624 of them based in Sainte-Thérèse.",
+   "published": "2026-12-09T14:53:47+00:00"
+  },
+  {
+   "id": "https://joc.com/article/interest-in-heavy-lift-transport-contributes-to-surge-in-us-flag-ma-activity-6337573",
+   "title": "Interest in heavy-lift transport contributes to surge in US-flag M&A activity",
+   "url": "https://joc.com/article/interest-in-heavy-lift-transport-contributes-to-surge-in-us-flag-ma-activity-6337573",
+   "source": "JOC",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Capacity",
+    "Ports/Rail"
+   ],
+   "excerpt": "Government policy shifts, favorable business conditions, infrastructure availability, and shipyard capacity are promoting a boom in inland fleets and logistics platforms deals, an M&A advisor told the Marine Money conference.",
+   "published": "2026-12-09T14:41:14+00:00"
+  },
+  {
+   "id": "https://www.supplychaindive.com/news/cbps-looming-import-rule-change-sparks-concern-among-supply-chain-stakehol/876706/",
+   "title": "CBP’s looming import rule change sparks concern among supply chain stakeholders",
+   "url": "https://www.supplychaindive.com/news/cbps-looming-import-rule-change-sparks-concern-among-supply-chain-stakehol/876706/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "Industry groups are urging the agency to delay the Jan. 5 implementation date for new restrictions on foreign importers.",
+   "published": "2026-12-09T14:38:51+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587577",
+   "title": "THE CAPACITY PURGE",
+   "url": "https://www.freightwaves.com/news/the-capacity-purge",
+   "source": "FreightWaves SONAR",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Rates",
+    "Regulation",
+    "Capacity"
+   ],
+   "excerpt": "Which lanes lose trucks next? How federal enforcement is removing truckload capacity, how much has already left, and which regions face the tightest 2027 EXECUTIVE SUMMARY Federal enforcement is now the biggest force on truckload supply. The non-domiciled CDL rule, roadside English proficiency…",
+   "published": "2026-12-09T14:00:00+00:00"
+  },
+  {
+   "id": "https://www.freightcaviar.com/stories/diesel-prices-drop-dollar-2027-forecast",
+   "title": "🎣 Some Relief",
+   "url": "https://www.freightcaviar.com/stories/diesel-prices-drop-dollar-2027-forecast",
+   "source": "Freight Caviar",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Diesel"
+   ],
+   "excerpt": "Diesel falls $1 in five weeks, and EIA cuts its 2027 forecast by 37 cents.",
+   "published": "2026-12-09T13:55:00+00:00"
+  },
   {
    "id": "https://theloadstar.com/?p=329777",
    "title": "Europe-LatAm trades remain stable, with a note of caution on costs",
@@ -43,6 +117,21 @@
    ],
    "excerpt": "Pundits are debating what the new Congress will mean for public policy, but few have asked how it might address trucking matters like the Trump administration’s aggressive enforcement agenda. The administration’s handling of non-domiciled commercial driver’s licenses and English-language…",
    "published": "2026-12-09T12:06:40+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588093",
+   "title": "STB slates January environmental review meetings for Union Pacific-Norfolk Southern rail merger",
+   "url": "https://www.freightwaves.com/news/stb-slates-january-environmental-review-meetings-for-union-pacific-norfolk-southern-rail-merger",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "The Surface Transportation Board has started the environmental review of the proposed merger of Union Pacific and Norfolk Southern, including more than a dozen public meetings scheduled for January. The regulator’s Office of Environmental Analysis (OEA) issued a Notice of Intent on Dec.",
+   "published": "2026-12-09T11:25:00+00:00"
   },
   {
    "id": "https://www.ccjdigital.com/16580722",
@@ -1074,93 +1163,6 @@
    ],
    "excerpt": "Nearly 600 workers will be affected by the closure, which is slated to occur in January, as the retailer explores a sale.",
    "published": "2026-12-07T11:57:00+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16579557",
-   "title": "Seven carriers break into the CCJ Top 250, led by FedEx Freight’s surge to no. 6",
-   "url": "https://www.ccjdigital.com/ccj-top-250/article/16579557/closures-ma-and-freight-recession-reshape-the-ccj-top-250",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "Editor's note: Welcome to the annual CCJ Top 250 ranking of for-hire carriers, the industry’s most comprehensive look at the largest fleets moving freight across North America. Unlike other lists, our ranking isolates revenue specifically generated from freight transportation.",
-   "published": "2026-12-07T07:50:00+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16580136",
-   "title": "More trucks needed for Wreaths Across America deliveries",
-   "url": "https://www.ccjdigital.com/business/article/16580136/more-trucks-needed-for-wreaths-across-america-deliveries",
-   "source": "CCJ",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "Trucking news and briefs for Monday, Dec. 7, 2026: Wreaths Across America issues urgent call for trucks ahead of national event National Wreaths Across America Day is quickly approaching on Dec. 19, and the non-profit organization behind the nationwide effort is calling on the trucking industry to…",
-   "published": "2026-12-07T06:28:00+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/cmv-safety-concern-report-it",
-   "title": "CMV Safety Concern? Report It.",
-   "url": "https://www.ttnews.com/articles/cmv-safety-concern-report-it",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "CMV drivers and professionals are the first to spot issues on the road. The Federal Motor Carrier Safety Administration (FMCSA) Complaint Center provides a streamlined way to report concerns.",
-   "published": "2026-12-07T05:00:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587788",
-   "title": "Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways",
-   "url": "https://www.freightwaves.com/news/borderlands-mexico-breaking-the-borders-digital-wall-could-transform-trucking-gateways",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Tariffs",
-    "Ports/Rail"
-   ],
-   "excerpt": "Borderlands Mexico is a weekly rundown of developments in the world of United States-Mexico cross-border trucking and trade. This week in Borderlands Mexico: Breaking the border’s ‘digital wall’ could transform trucking gateways; Kuehne+Nagel expands US-Mexico cross-border logistics network; and…",
-   "published": "2026-12-06T12:00:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587759",
-   "title": "Spot and rejection rate separation suggests shipper strategy shift",
-   "url": "https://www.freightwaves.com/news/spot-and-rejection-rate-separation-suggests-shipper-strategy-shift",
-   "source": "FreightWaves SONAR",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Diesel"
-   ],
-   "excerpt": "Chart of the Week: National Truckload Index, SONAR Van Tender Rejection Index – USA SONAR : NTI.USA, STRIV.USA Dry van spot rates and tender rejection rates moved in lockstep for most of the first half of 2026. That relationship has since come apart, and with diesel prices in their sharpest decline…",
-   "published": "2026-12-06T01:30:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587781",
-   "title": "Samsara adds autonomous trucks to its safety and ELD tools",
-   "url": "https://www.freightwaves.com/news/samsara-autonomous-trucks-eld",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Rates",
-    "Tech"
-   ],
-   "excerpt": "Samsara ( NYSE: IOT ) on Thursday opened its safety and compliance software to trucks driven by Aurora, Kodiak AI, and PlusAI systems. It includes a tool that can separate driverless miles from human ones for a driver’s logbook. Atlas Energy Solutions and an unnamed North American truckload carrier…",
-   "published": "2026-12-05T13:00:00+00:00"
   }
  ]
 }
