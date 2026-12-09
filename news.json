@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-09T18:03:53+00:00",
+ "updated": "2026-12-09T18:33:58+00:00",
  "items": [
+  {
+   "id": "https://landline.media/?p=105093",
+   "title": "We have a broker transparency proposal. What’s in it? What’s not?",
+   "url": "https://landline.media/we-have-a-broker-transparency-proposal-whats-in-it-whats-not/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "After years of waiting, FMCSA has issued a plan to strengthen broker transparency regulations in trucking. Find out what’s in it and what’s not.",
+   "published": "2026-12-09T18:26:08+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588119",
+   "title": "Port of Los Angeles container dwell hits 29.7% at 9+ days as rail backlog builds",
+   "url": "https://www.freightwaves.com/news/port-of-los-angeles-container-dwell-hits-29-7-at-9-days-as-rail-backlog-builds",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "Dwell for nearly 30% of import containers at Port of Los Angeles terminals was nine or more days as of Dec. 4, 2026, a sharp rise as traffic surges at the top U.S. import gateway. The port’s data showed 13,294 of 44,686 import boxes at 9+ days, or 29.7%, according to public data aggregated by…",
+   "published": "2026-12-09T18:07:33+00:00"
+  },
   {
    "id": "https://www.ttnews.com/articles/rick-larsen-house-committee",
    "title": "Rick Larsen will chair the House T&I Committee in 2027",
@@ -1136,37 +1165,6 @@
    ],
    "excerpt": "Volvo Group has inaugurated a $700 million heavy-duty truck manufacturing plant near Monterrey, Mexico, expanding its North American production footprint and strengthening the region’s commercial vehicle supply chain. The Swedish truck maker officially opened the 1.7 million-square-foot facility…",
    "published": "2026-12-07T16:56:07+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16580385",
-   "title": "DOT warns organized crime, AI scams are fueling cargo theft surge",
-   "url": "https://www.ccjdigital.com/technology/artificial-intelligence/article/16580385/us-cargo-theft-losses-hit-725m-amid-ai-scams-dot-report-warns",
-   "source": "CCJ",
-   "audience": [
-    "Broker"
-   ],
-   "tags": [
-    "Regulation",
-    "Fraud",
-    "Tech"
-   ],
-   "excerpt": "Organized crime syndicates using artificial intelligence , spoofed emails and fake trucking credentials are driving a sharp escalation in U.S. cargo theft, pushing estimated annual losses up 60% in 2025 to $725 million, according to a U.S. Department of Transportation report to Congress.",
-   "published": "2026-12-07T16:39:45+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/audi-factory-georgia",
-   "title": "Audi wins board support for first U.S. factory",
-   "url": "https://www.ttnews.com/articles/audi-factory-georgia",
-   "source": "Transport Topics",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "Audi’s supervisory board unanimously backed plans for a $4 billion factory in Georgia, clearing a hurdle in the brand’s push to reduce its exposure to tariffs.",
-   "published": "2026-12-07T15:33:44+00:00"
   }
  ]
 }
