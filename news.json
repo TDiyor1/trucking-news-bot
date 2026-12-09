@@ -1,6 +1,91 @@
 {
- "updated": "2026-12-09T19:03:59+00:00",
+ "updated": "2026-12-09T19:34:12+00:00",
  "items": [
+  {
+   "id": "https://landline.media/?p=105114",
+   "title": "Trucking jobs bounce back, but the comeback is complicated",
+   "url": "https://landline.media/trucking-jobs-bounce-back-but-the-comeback-is-complicated/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "Trucking jobs are back above last year, and truck orders hit a record. So why aren't owner-operators celebrating? Here's the footnote.",
+   "published": "2026-12-09T19:20:08+00:00"
+  },
+  {
+   "id": "https://joc.com/article/us-retailers-upgrade-import-forecast-amid-peak-season-that-wont-stop-6337699",
+   "title": "US retailers upgrade import forecast amid peak season that 'won't stop'",
+   "url": "https://joc.com/article/us-retailers-upgrade-import-forecast-amid-peak-season-that-wont-stop-6337699",
+   "source": "JOC",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Tariffs",
+    "Ports/Rail"
+   ],
+   "excerpt": "October set a one-month record for containerized imports and December is poised to hit an all-time high for that month as consumer spending and frontloading drive a cargo surge, the National Retail Federation says.",
+   "published": "2026-12-09T19:18:14+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=105110",
+   "title": "Trucker busted for hauling 194,000 pounds without permit",
+   "url": "https://landline.media/trucker-busted-for-hauling-194000-pounds-without-permit/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "Troopers in one state are watching trucks closely between Thanksgiving and Christmas. Two recent stops show what they are looking for.",
+   "published": "2026-12-09T19:18:09+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=105105",
+   "title": "On thin ice: Colorado ramps up chain law enforcement",
+   "url": "https://landline.media/on-thin-ice-colorado-ramps-up-chain-law-enforcement/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "The first snowstorm of 2026 dishes out a reminder that some truckers may not know the chain laws. Here’s how to avoid a costly ticket this winter.",
+   "published": "2026-12-09T19:08:18+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=105101",
+   "title": "Pennsylvania towing law targets bad tow bills and hidden fees",
+   "url": "https://landline.media/pennsylvania-towing-law-targets-bad-tow-bills-and-hidden-fees/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "Pennsylvania’s new towing law targets unfair fees and vehicle holds. See what truckers can demand and what towing companies could face.",
+   "published": "2026-12-09T19:06:16+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/federal-reserve-lifts-rate",
+   "title": "Federal Reserve lifts key interest rate by a quarter point",
+   "url": "https://www.ttnews.com/articles/federal-reserve-lifts-rate",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "The Fed &nbsp;voted unanimously to raise its rate a quarter-point to about 4.1%, a step the central bank takes to slow borrowing and spending, cool the economy, and bring down inflation.&nbsp;",
+   "published": "2026-12-09T19:02:08+00:00"
+  },
   {
    "id": "https://landline.media/?p=105093",
    "title": "We have a broker transparency proposal. What’s in it? What’s not?",
@@ -1082,90 +1167,6 @@
    ],
    "excerpt": "The debate over the basis of fuel surcharges could spill over into 2027 contract negotiations as shippers and carriers face higher costs.",
    "published": "2026-12-07T19:53:15+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105063",
-   "title": "Truckers want restroom access. Is a senator standing in their way?",
-   "url": "https://landline.media/truckers-want-restroom-access-is-a-senator-standing-in-their-way/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "Truckers are this close to guaranteed restroom access. OOIDA says one senator is blocking the bill, and it wants truckers to call him.",
-   "published": "2026-12-07T19:31:51+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587793",
-   "title": "Driver abandons box truck carrying nearly $168K in stolen Adidas shoes",
-   "url": "https://www.freightwaves.com/news/driver-abandons-box-truck-carrying-nearly-168k-in-stolen-adidas-shoes",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Fraud",
-    "Ports/Rail"
-   ],
-   "excerpt": "Barstow deputies recovered stolen Adidas shoes in California’s High Desert. The San Bernardino County Sheriff’s Department valued the footwear at nearly $168,000. An abandoned box truck held 168 boxes. BNSF Railway police traced the cargo to a recent boxcar burglary. At about 4:25 a.m. Dec.",
-   "published": "2026-12-07T19:00:02+00:00"
-  },
-  {
-   "id": "https://www.logisticsmgmt.com/article/old_dominion_freight_line_issues_november_operating_update",
-   "title": "Old Dominion Freight Line issues November operating update",
-   "url": "https://www.logisticsmgmt.com/article/old_dominion_freight_line_issues_november_operating_update",
-   "source": "Logistics Management",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "Thomasville, N.C.-based national less-than-truckload (LTL) carrier Old Dominion Freight Line (ODFL) provider recently issued operating metrics, for the month of November. ODFL reported that revenue per day was up 20.6% annually, due to a 3.2% increase in LTL tons per day and also an increase in LTL…",
-   "published": "2026-12-07T18:23:00+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105057",
-   "title": "Heavier trucks, bigger risks: Lawmakers rewrite weight rules",
-   "url": "https://landline.media/heavier-trucks-bigger-risks-lawmakers-rewrite-weight-rules/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "Truck weight limits are changing. See how new truck weight laws could mean heavier loads, more enforcement and added safety concerns.",
-   "published": "2026-12-07T18:01:42+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105052",
-   "title": "Landing gear defect could leave trailers on uneven footing",
-   "url": "https://landline.media/landing-gear-defect-could-leave-trailers-on-uneven-footing/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "A loose nut could leave your trailer with one short leg or send a handle onto the highway. Check whether your landing gear is affected.",
-   "published": "2026-12-07T17:58:39+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587858",
-   "title": "ArcBest sees slowdown in LTL growth rates during November",
-   "url": "https://www.freightwaves.com/news/arcbest-sees-slowdown-in-ltl-growth-rates-during-november",
-   "source": "FreightWaves",
-   "audience": [
-    "Broker"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "ArcBest’s less-than-truckload metrics showed a modest deceleration in growth during November, according to a Monday filing with the Securities and Exchange Commission. However, the company reiterated its fourth-quarter margin outlook for both business units.",
-   "published": "2026-12-07T17:23:09+00:00"
   }
  ]
 }
