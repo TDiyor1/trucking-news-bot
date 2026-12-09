@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-09T19:34:12+00:00",
+ "updated": "2026-12-09T20:04:10+00:00",
  "items": [
+  {
+   "id": "https://joc.com/article/texas-cedar-port-terminal-gets-federal-approval-for-channel-dredging-6337722",
+   "title": "Texas’ Cedar Port terminal gets federal approval for channel dredging",
+   "url": "https://joc.com/article/texas-cedar-port-terminal-gets-federal-approval-for-channel-dredging-6337722",
+   "source": "JOC",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "Industrial developer TGS is looking to build a rival to the Port of Houston’s container terminals that would serve tenants of its logistics park.",
+   "published": "2026-12-09T19:57:14+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588138",
+   "title": "Logistics warehouse demand to surge in 2027 on power, automation needs",
+   "url": "https://www.freightwaves.com/news/logistics-warehouse-demand-to-surge-in-2027-on-power-automation-needs",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "Prologis Research said global logistics warehouse demand will hit its third-highest growth rate on record in 2027, with rents growing the fastest in heavily populated urban areas in the U.S. and Europe. The world’s largest industrial REIT also said that tenants are seeking custom spaces to…",
+   "published": "2026-12-09T19:51:22+00:00"
+  },
   {
    "id": "https://landline.media/?p=105114",
    "title": "Trucking jobs bounce back, but the comeback is complicated",
@@ -145,6 +173,20 @@
    ],
    "excerpt": "Larsen played a big role in the BUILD America 250 Act as one of the bill’s two Democratic co-sponsors, joining Del. Eleanor Holmes Norton (D-D.C.).",
    "published": "2026-12-09T17:57:05+00:00"
+  },
+  {
+   "id": "https://www.supplychaindive.com/news/transpacific-ocean-rates-could-rebound-as-lunar-new-year-nears/876708/",
+   "title": "Transpacific ocean rates could rebound as Lunar New Year nears",
+   "url": "https://www.supplychaindive.com/news/transpacific-ocean-rates-could-rebound-as-lunar-new-year-nears/876708/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "Due to the holiday’s early start in 2027, shippers will have less time to build critical buffer stock, potentially leading to demand and rate increases.",
+   "published": "2026-12-09T17:19:56+00:00"
   },
   {
    "id": "https://www.logisticsmgmt.com/article/qa_janelle_griffith_managing_director_global_logistics_practice_leader_at_marsh_risk",
@@ -367,6 +409,21 @@
    ],
    "excerpt": "US importers have been urged to build exit clauses into procurement contracts, amid warnings that a fresh wave of tariffs could hit shipments as early as 1 February – even as another multi-billion-dollar tariff refund battle looms. Proposed Section 301 tariffs, targeting excess manufacturing…",
    "published": "2026-12-09T12:18:08+00:00"
+  },
+  {
+   "id": "https://www.supplychaindive.com/news/american-outdoor-brands-prices-tariffs-into-new-products/876635/",
+   "title": "American Outdoor Brands prices tariffs into new products",
+   "url": "https://www.supplychaindive.com/news/american-outdoor-brands-prices-tariffs-into-new-products/876635/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "The strategy reduces cost pressure on suppliers and gives the outdoor products maker more sourcing flexibility, CEO Brian Murphy said.",
+   "published": "2026-12-09T12:08:00+00:00"
   },
   {
    "id": "https://www.ccjdigital.com/16580770",
@@ -1107,66 +1164,6 @@
    ],
    "excerpt": "Volvo Group’s Monterrey manufacturing plant in Mexico is set to begin cab production and paint shop operations in the first quarter of 2027, the company said.",
    "published": "2026-12-07T21:00:00+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105067",
-   "title": "Can feds fix trucking’s cargo theft problem?",
-   "url": "https://landline.media/can-feds-fix-truckings-cargo-theft-problem/",
-   "source": "Land Line",
-   "audience": [
-    "Broker"
-   ],
-   "tags": [
-    "Regulation",
-    "Fraud",
-    "Tech"
-   ],
-   "excerpt": "The rise of AI and digital tools has created a perfect storm for cargo theft. The U.S. DOT thinks they have a plan to combat it.",
-   "published": "2026-12-07T20:46:56+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/congress-aviation-safety-bill",
-   "title": "Congress reaches deal on aviation safety bill",
-   "url": "https://www.ttnews.com/articles/congress-aviation-safety-bill",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "Most aircraft flying in crowded airspace would be required to be equipped with systems that help pilots locate nearby aircraft under a compromise bill.",
-   "published": "2026-12-07T20:40:00+00:00"
-  },
-  {
-   "id": "https://www.truckingdive.com/news/food-distributor-foster-files-for-bankruptcy-says-chipotle-owes-83m/876547/",
-   "title": "Food distributor Foster files for bankruptcy, says Chipotle owes $83M",
-   "url": "https://www.truckingdive.com/news/food-distributor-foster-files-for-bankruptcy-says-chipotle-owes-83m/876547/",
-   "source": "Trucking Dive",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Capacity"
-   ],
-   "excerpt": "According to the North Carolina-headquartered supply chain logistics business’ CEO, the company could reorganize or liquidate its assets in the Chapter 11 case.",
-   "published": "2026-12-07T20:27:00+00:00"
-  },
-  {
-   "id": "https://joc.com/article/high-us-diesel-costs-sharpen-divide-between-shippers-truckers-6335990",
-   "title": "High US diesel costs sharpen divide between shippers, truckers",
-   "url": "https://joc.com/article/high-us-diesel-costs-sharpen-divide-between-shippers-truckers-6335990",
-   "source": "JOC",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Diesel"
-   ],
-   "excerpt": "The debate over the basis of fuel surcharges could spill over into 2027 contract negotiations as shippers and carriers face higher costs.",
-   "published": "2026-12-07T19:53:15+00:00"
   }
  ]
 }
