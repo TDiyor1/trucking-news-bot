@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-09T16:33:43+00:00",
+ "updated": "2026-12-09T17:03:56+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=588116",
+   "title": "Flatbed operator settles with EEOC over female hiring practices",
+   "url": "https://www.freightwaves.com/news/flatbed-operator-settles-with-eeoc-over-female-hiring-practices",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "A case against a trucking company with operations in Kentucky that goes back more than four years regarding the hiring of female applicants as flatbed truck drivers has come to an end with an out-of-court settlement. The Equal Employment Opportunity Commission and flatbed carrier Gypsum Express…",
+   "published": "2026-12-09T16:47:52+00:00"
+  },
+  {
+   "id": "https://www.truckingdive.com/news/proposed-freight-broker-transparency-rule-calls-for-5-business-day-disclosure/876804/",
+   "title": "Proposed broker transparency rule calls for 5-business-day disclosure",
+   "url": "https://www.truckingdive.com/news/proposed-freight-broker-transparency-rule-calls-for-5-business-day-disclosure/876804/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "The FMCSA is moving toward a regulatory revamp on transaction records that must be released to motor carriers.",
+   "published": "2026-12-09T16:45:00+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/senate-group-opposes-e15",
+   "title": "Senate group opposes E15 measure in threat to farm bill",
+   "url": "https://www.ttnews.com/articles/senate-group-opposes-e15",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "The lawmakers say that legislation that Congress has considered this year has not addressed their concerns that a separate biofuel mandate program is hiking costs for oil refineries.",
+   "published": "2026-12-09T16:32:47+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=588109",
    "title": "Carriers move planners’ tribal knowledge into AI software",
@@ -1126,47 +1168,6 @@
    ],
    "excerpt": "The retailer has found mitigating higher transport expenses a challenge given a dearth of drivers and shifting contract rates.",
    "published": "2026-12-07T15:15:00+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/diesel-prices-below-5-50",
-   "title": "US diesel prices fall below $5.50 a gallon",
-   "url": "https://www.ttnews.com/articles/diesel-prices-below-5-50",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Diesel"
-   ],
-   "excerpt": "a { text-decoration: none; color: #464feb; } tr th, tr td { border: 1px solid #e6e6e6; } tr th { background-color: #f5f5f5; } U.S. retail diesel prices fell below $5.50 a gallon for the first time since August, reaching $5.49 over the weekend of Dec. 4, according to AAA.",
-   "published": "2026-12-07T15:09:11+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587834",
-   "title": "US maritime regulator probes MSC–Zim capacity deal and blank-sailing reports",
-   "url": "https://www.freightwaves.com/news/us-maritime-regulator-probes-msc-zim-capacity-deal-and-blank-sailing-reports",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Capacity"
-   ],
-   "excerpt": "The Federal Maritime Commission has ordered Mediterranean Shipping Co. and Zim Integrated Shipping Services (NYSE: ZIM ) to explain why they shouldn’t face civil penalties over operating agreement irregularities. The two carriers originally filed a cooperative agreement in late 2024; the FMC says…",
-   "published": "2026-12-07T14:59:07+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587836",
-   "title": "Carrier vetting importance surges; one broker discloses its guidelines",
-   "url": "https://www.freightwaves.com/news/carrier-vetting-importance-surges-one-broker-discloses-its-guidelines",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "The brokerage industry in the wake of the Supreme Court’s Montgomery decision, and even more so after the gigantic Lipe vs. Lupus Superior nuclear verdict, has complained it is flying blind on what a court might consider a 3PL’s acceptable practices in vetting and hiring carriers.",
-   "published": "2026-12-07T14:58:31+00:00"
   }
  ]
 }
