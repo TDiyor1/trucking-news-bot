@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-09T17:33:47+00:00",
+ "updated": "2026-12-09T18:03:53+00:00",
  "items": [
+  {
+   "id": "https://www.ttnews.com/articles/rick-larsen-house-committee",
+   "title": "Rick Larsen will chair the House T&I Committee in 2027",
+   "url": "https://www.ttnews.com/articles/rick-larsen-house-committee",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "Larsen played a big role in the BUILD America 250 Act as one of the bill’s two Democratic co-sponsors, joining Del. Eleanor Holmes Norton (D-D.C.).",
+   "published": "2026-12-09T17:57:05+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=588116",
    "title": "Flatbed operator settles with EEOC over female hiring practices",
@@ -1152,22 +1167,6 @@
    ],
    "excerpt": "Audi’s supervisory board unanimously backed plans for a $4 billion factory in Georgia, clearing a hurdle in the brand’s push to reduce its exposure to tariffs.",
    "published": "2026-12-07T15:33:44+00:00"
-  },
-  {
-   "id": "https://www.truckingdive.com/news/dollar-tree-feels-weight-of-tighter-trucking-market-fuel-costs/876498/",
-   "title": "Dollar Tree feels weight of tighter trucking market, fuel costs",
-   "url": "https://www.truckingdive.com/news/dollar-tree-feels-weight-of-tighter-trucking-market-fuel-costs/876498/",
-   "source": "Trucking Dive",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Rates",
-    "Diesel"
-   ],
-   "excerpt": "The retailer has found mitigating higher transport expenses a challenge given a dearth of drivers and shifting contract rates.",
-   "published": "2026-12-07T15:15:00+00:00"
   }
  ]
 }
