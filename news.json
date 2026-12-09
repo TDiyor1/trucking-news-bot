@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-09T15:33:40+00:00",
+ "updated": "2026-12-09T16:03:53+00:00",
  "items": [
+  {
+   "id": "https://www.ccjdigital.com/16580797",
+   "title": "FMCSA pivots broker transparency push to cargo theft fight",
+   "url": "https://www.ccjdigital.com/regulations/safety-compliance/article/16580797/fmcsa-broker-transparency-rule-2026-cargo-theft-redefining-brokers",
+   "source": "CCJ",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation",
+    "Fraud"
+   ],
+   "excerpt": "The Federal Motor Carrier Safety Administration (FMCSA) has rewritten its broker transparency proposal, shifting focus toward combating surging cargo theft and freight fraud alongside disputes over carrier pay. A supplemental notice of proposed rulemaking, scheduled for publication in the Federal…",
+   "published": "2026-12-09T15:51:17+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=588041",
    "title": "Judge lets shipper pursue Trinity Logistics over $178K copper theft",
@@ -1151,20 +1167,6 @@
    ],
    "excerpt": "While the year is quickly coming to an end, which, in itself, is somewhat hard to believe, not by any stretch does that mean so, too, does the business of logistics, as we head into 2027, not by a long shot. Oftentimes, when one year is ending and another is soon to begin, it can be prescriptive to…",
    "published": "2026-12-07T14:35:00+00:00"
-  },
-  {
-   "id": "https://www.supplychaindive.com/news/earlier-lunar-new-year-could-squeeze-supply-chains-in-q1/876095/",
-   "title": "Earlier Lunar New Year could squeeze supply chains in Q1",
-   "url": "https://www.supplychaindive.com/news/earlier-lunar-new-year-could-squeeze-supply-chains-in-q1/876095/",
-   "source": "Supply Chain Dive",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Capacity"
-   ],
-   "excerpt": "A compressed production and shipping timeline may drive shippers to compete for capacity before the Year of the Fire Goat, experts told Supply Chain Dive.",
-   "published": "2026-12-07T14:29:00+00:00"
   }
  ]
 }
