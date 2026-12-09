@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-09T20:04:10+00:00",
+ "updated": "2026-12-09T21:42:08+00:00",
  "items": [
+  {
+   "id": "https://www.dcvelocity.com/transportation/regulation-government/fmcsa-proposes-new-rule-to-strengthen-broker-recordkeeping-requirements",
+   "title": "FMCSA proposes new rule to strengthen broker recordkeeping requirements",
+   "url": "https://www.dcvelocity.com/transportation/regulation-government/fmcsa-proposes-new-rule-to-strengthen-broker-recordkeeping-requirements",
+   "source": "DC Velocity",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation",
+    "Fraud"
+   ],
+   "excerpt": "The U.S. Department of Transportation’s Federal Motor Carrier Safety Administration (FMCSA) today announced a proposed new rule that would require freight brokers to keep clearer records of charges carriers can incur during shipments. It also proposes new chain-of-custody recording requirements to…",
+   "published": "2026-12-09T21:18:58+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588155",
+   "title": "LA-Long Beach port security workers vote Thursday on union contract that averted strike",
+   "url": "https://www.freightwaves.com/news/la-long-beach-port-security-workers-vote-thursday-on-union-contract-that-averted-strike",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "About 250 port security workers at the Ports of Los Angeles and Long Beach vote Thursday on whether to ratify a tentative contract. The agreement ended a standoff between employers of the Pacific Maritime Association and members of International Longshore and Warehouse Union (ILWU) Local 26 that…",
+   "published": "2026-12-09T21:15:59+00:00"
+  },
+  {
+   "id": "https://www.ccjdigital.com/16580896",
+   "title": "All in the family: Kevin Williams to succeed John Culp as Maverick Transportation CEO",
+   "url": "https://www.ccjdigital.com/ccj-top-250/article/16580896/kevin-williams-to-succeed-john-culp-as-maverick-transportation-ceo",
+   "source": "CCJ",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "Maverick Transportation ( CCJ Top 250 , No. 67) is ushering in a second generation of Williams family leadership, appointing Executive Vice President Kevin Williams to succeed John Culp as president and CEO on Jan. 1, 2027, the open-deck carrier announced Wednesday.",
+   "published": "2026-12-09T20:51:26+00:00"
+  },
   {
    "id": "https://joc.com/article/texas-cedar-port-terminal-gets-federal-approval-for-channel-dredging-6337722",
    "title": "Texas’ Cedar Port terminal gets federal approval for channel dredging",
@@ -1119,51 +1161,6 @@
    "tags": [],
    "excerpt": "Natural gas truck interest continues to grow. Penske Truck Leasing customers will be able to lease Class 8 tractors with the Cummins X15N 15-liter engine. Clean Energy Fuels ( NASDAQ: CLNE ), which announced the agreement Monday, will supply the renewable natural gas.",
    "published": "2026-12-07T21:16:25+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/epa-exempts-some-TRUs",
-   "title": "EPA exempts some TRUs from costly requirements",
-   "url": "https://www.ttnews.com/articles/epa-exempts-some-TRUs",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "A final EPA rule exempts some transport refrigeration units from HFC leak repair requirements, a change projected to save businesses $490 million.",
-   "published": "2026-12-07T21:08:58+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587912",
-   "title": "Truckers cited for ELD tampering have 56% higher crash rate, study finds",
-   "url": "https://www.freightwaves.com/news/truckers-cited-for-eld-tampering-have-56-higher-crash-rate-study-finds",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Rates",
-    "Tech"
-   ],
-   "excerpt": "Trucking companies cited for tampering with electronic logging devices (ELDs) had an estimated crash rate nearly 56% higher than carriers not identified with ELD manipulation, according to a study by the Commercial Vehicle Safety Alliance (CVSA). The CVSA study also found that motor carriers cited…",
-   "published": "2026-12-07T21:03:28+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/volvo-monterrey-plant-production",
-   "title": "Volvo Group’s Monterrey plant to begin cab production in Q1",
-   "url": "https://www.ttnews.com/articles/volvo-monterrey-plant-production",
-   "source": "Transport Topics",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "Volvo Group’s Monterrey manufacturing plant in Mexico is set to begin cab production and paint shop operations in the first quarter of 2027, the company said.",
-   "published": "2026-12-07T21:00:00+00:00"
   }
  ]
 }
