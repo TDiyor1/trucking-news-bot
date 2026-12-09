@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-09T21:42:08+00:00",
+ "updated": "2026-12-09T22:12:12+00:00",
  "items": [
+  {
+   "id": "https://www.truckingdive.com/news/fed-raises-main-rate-by-quarter-point-seeking-to-curb-rising-inflation/876894/",
+   "title": "Fed raises main rate by quarter point, seeking to curb rising inflation",
+   "url": "https://www.truckingdive.com/news/fed-raises-main-rate-by-quarter-point-seeking-to-curb-rising-inflation/876894/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "Robust economic growth and labor market stability supported the shift to a range from 4% to 4.25%.",
+   "published": "2026-12-09T22:01:00+00:00"
+  },
+  {
+   "id": "https://www.logisticsmgmt.com/article/fed_raises_interest_rates_by_0.25_as_inflation_concerns_persist",
+   "title": "Fed raises interest rates by 0.25% as inflation concerns persist",
+   "url": "https://www.logisticsmgmt.com/article/fed_raises_interest_rates_by_0.25_as_inflation_concerns_persist",
+   "source": "Logistics Management",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "As was widely expected, the Federal Reserve announced today that the target rate, for the federal funds rate, which comes from its Federal Open Market Committee (FOMC), was increased by 0.25%, to 4%-to-4.25%. The FOMC approved the increase by a 12-0 vote.",
+   "published": "2026-12-09T21:37:00+00:00"
+  },
   {
    "id": "https://www.dcvelocity.com/transportation/regulation-government/fmcsa-proposes-new-rule-to-strengthen-broker-recordkeeping-requirements",
    "title": "FMCSA proposes new rule to strengthen broker recordkeeping requirements",
@@ -155,6 +187,22 @@
    ],
    "excerpt": "The Fed &nbsp;voted unanimously to raise its rate a quarter-point to about 4.1%, a step the central bank takes to slow borrowing and spending, cool the economy, and bring down inflation.&nbsp;",
    "published": "2026-12-09T19:02:08+00:00"
+  },
+  {
+   "id": "https://www.logisticsmgmt.com/article/tariff_concerns_and_record_holiday_shopping_extend_peak_season_activity_states_port_tracker",
+   "title": "Tariff concerns and record holiday shopping extend peak season activity, states Port Tracker",
+   "url": "https://www.logisticsmgmt.com/article/tariff_concerns_and_record_holiday_shopping_extend_peak_season_activity_states_port_tracker",
+   "source": "Logistics Management",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs",
+    "Ports/Rail"
+   ],
+   "excerpt": "While its previous editions indicated that a lengthy peak season may be nearing its, end, the new edition of the Global Port Tracker Report, which was issued today by the National Retail Federation and maritime consultancy Hackett Associates, stated that may not be the case That is due to a few…",
+   "published": "2026-12-09T18:49:00+00:00"
   },
   {
    "id": "https://landline.media/?p=105093",
@@ -1115,52 +1163,6 @@
    ],
    "excerpt": "Bluecore Energy, a maritime nuclear energy company developing compact, water-cooled nuclear power systems, announced progress with Idaho National Laboratory (INL), as well as with regulatory engagement, maritime classification and engineering development.",
    "published": "2026-12-07T22:22:20+00:00"
-  },
-  {
-   "id": "https://www.dat.com/blog/?p=27783",
-   "title": "Dry Van Report: Truckload capacity is still the story in the LMI",
-   "url": "https://www.dat.com/blog/dry-van-report-truckload-capacity-is-still-the-story-in-the-lmi",
-   "source": "DAT iQ",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Diesel",
-    "Capacity"
-   ],
-   "excerpt": "Dry van spot linehaul rates paid to carriers averaged $2.49 per mile last week, minus fuel, up 5.7%, or $0.13 per mile, from the week before. Rates climbed 38.3%, or $0.69 per mile, year over year and held 31.4%, or $0.59 per mile, above the nine-year seasonal average of $1.90 per mile, near the…",
-   "published": "2026-12-07T22:16:41+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587898",
-   "title": "Judge tosses $714K lawsuit against Uber Freight over Lululemon and Urban Outfitters thefts",
-   "url": "https://www.freightwaves.com/news/judge-tosses-714k-lawsuit-against-uber-freight-over-lululemon-and-urban-outfitters-thefts",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "On Feb. 17, 2025, someone posing as a legitimate trucker collected a container of Lululemon apparel in Los Angeles. That’s how EFL Global, the freight forwarder responsible for arranging the shipment, described the pickup in court. EFL hired Uber Freight as its freight broker to find a trucking…",
-   "published": "2026-12-07T22:06:23+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587920",
-   "title": "Penske adds Cummins X15N natural gas trucks to lease fleet",
-   "url": "https://www.freightwaves.com/news/penske-clean-energy-x15n-rng-lease",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [],
-   "excerpt": "Natural gas truck interest continues to grow. Penske Truck Leasing customers will be able to lease Class 8 tractors with the Cummins X15N 15-liter engine. Clean Energy Fuels ( NASDAQ: CLNE ), which announced the agreement Monday, will supply the renewable natural gas.",
-   "published": "2026-12-07T21:16:25+00:00"
   }
  ]
 }
