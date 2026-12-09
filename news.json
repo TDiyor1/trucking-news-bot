@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-09T22:42:07+00:00",
+ "updated": "2026-12-09T23:12:10+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=588158",
+   "title": "Surprise surcharges hit 77% of small international shippers, Ship4wd finds",
+   "url": "https://www.freightwaves.com/news/ship4wd-survey-surprise-shipping-surcharges",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "Nearly 1 in 5 small and midsize U.S. businesses that ship internationally are frequently billed shipping fees they didn’t expect, according to a survey freight forwarder Ship4wd released Tuesday . Another 51.6% said it happens occasionally. In all, 77.4% of the 500 businesses surveyed had been hit…",
+   "published": "2026-12-09T22:37:27+00:00"
+  },
   {
    "id": "https://www.truckingdive.com/news/fed-raises-main-rate-by-quarter-point-seeking-to-curb-rising-inflation/876894/",
    "title": "Fed raises main rate by quarter point, seeking to curb rising inflation",
@@ -1148,21 +1163,6 @@
    ],
    "excerpt": "Flatbed spot linehaul rates paid to carriers averaged $2.71 per mile last week, minus fuel, up 3.9%, or $0.10 per mile, from the week before. Rates climbed 32.9%, or $0.67 per mile, year over year and held 29.5%, or $0.62 per mile, above the nine-year seasonal average of $2.09 per mile, near the…",
    "published": "2026-12-07T22:27:46+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587933",
-   "title": "Bluecore floating nuclear plant for port power nears testing and NRC regulatory review",
-   "url": "https://www.freightwaves.com/news/bluecore-floating-nuclear-plant-for-port-power-nears-testing-and-nrc-regulatory-review",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "Bluecore Energy, a maritime nuclear energy company developing compact, water-cooled nuclear power systems, announced progress with Idaho National Laboratory (INL), as well as with regulatory engagement, maritime classification and engineering development.",
-   "published": "2026-12-07T22:22:20+00:00"
   }
  ]
 }
