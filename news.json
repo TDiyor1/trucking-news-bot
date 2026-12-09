@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-09T16:03:53+00:00",
+ "updated": "2026-12-09T16:33:43+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=588109",
+   "title": "Carriers move planners’ tribal knowledge into AI software",
+   "url": "https://www.freightwaves.com/news/market-express-fraley-schilling-ai-load-planning",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tech",
+    "Ports/Rail"
+   ],
+   "excerpt": "One of Market Express’ load planners asked a co-worker in the operations bullpen to plan his trucks while he went to lunch. In the past, this was a tall order, with each planner having to remember not only their drivers’ current loads and availability, but also their preferences.",
+   "published": "2026-12-09T16:09:56+00:00"
+  },
   {
    "id": "https://www.ccjdigital.com/16580797",
    "title": "FMCSA pivots broker transparency push to cargo theft fight",
@@ -1152,21 +1167,6 @@
    "tags": [],
    "excerpt": "The brokerage industry in the wake of the Supreme Court’s Montgomery decision, and even more so after the gigantic Lipe vs. Lupus Superior nuclear verdict, has complained it is flying blind on what a court might consider a 3PL’s acceptable practices in vetting and hiring carriers.",
    "published": "2026-12-07T14:58:31+00:00"
-  },
-  {
-   "id": "https://www.logisticsmgmt.com/article/trade_tariffs_and_policy_shifts_set_the_stage_for_another_active_year_for_logistics_in_2027",
-   "title": "Trade, tariffs and policy shifts set the stage for another active year for logistics in 2027",
-   "url": "https://www.logisticsmgmt.com/article/trade_tariffs_and_policy_shifts_set_the_stage_for_another_active_year_for_logistics_in_2027",
-   "source": "Logistics Management",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "While the year is quickly coming to an end, which, in itself, is somewhat hard to believe, not by any stretch does that mean so, too, does the business of logistics, as we head into 2027, not by a long shot. Oftentimes, when one year is ending and another is soon to begin, it can be prescriptive to…",
-   "published": "2026-12-07T14:35:00+00:00"
   }
  ]
 }
