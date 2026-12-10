@@ -1,6 +1,65 @@
 {
- "updated": "2026-12-10T19:04:54+00:00",
+ "updated": "2026-12-10T19:34:55+00:00",
  "items": [
+  {
+   "id": "https://theloadstar.com/?p=329841",
+   "title": "Bloomberg: It’s never mattered more that gold can’t be hacked",
+   "url": "https://theloadstar.com/bloomberg-its-never-mattered-more-that-gold-cant-be-hacked/",
+   "source": "The Loadstar",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "Bloomberg‘s Simon White writes: Demand for physical gold is rising as encryption-breaking technology advances at an accelerating rate. That places precious metals and other real assets in a unique position to outperform cyber-vulnerable assets such as stocks, bonds and crypto currencies.",
+   "published": "2026-12-10T19:16:35+00:00"
+  },
+  {
+   "id": "https://www.dat.com/blog/?p=27794",
+   "title": "Reefer Produce Report: Volume rebounds 21% after Thanksgiving week as rates hold 21% to 57% above last year",
+   "url": "https://www.dat.com/blog/reefer-produce-report-volume-rebounds-21-after-thanksgiving-week-as-rates-hold-21-to-57-above-last-year",
+   "source": "DAT iQ",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "Carriers hauling produce had a busier week and a better-paid one than a year ago, but the gains weren’t evenly spread. Volume bounced back 21% week over week after a Thanksgiving week that saw almost no loads move on the holiday itself. It’s still 4% below last year, which means rates are doing the…",
+   "published": "2026-12-10T19:14:50+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=105133",
+   "title": "Trucking owner’s fraud scheme doesn’t pass the check",
+   "url": "https://landline.media/trucking-owners-fraud-scheme-doesnt-pass-the-check/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Fraud"
+   ],
+   "excerpt": "A trucking owner faces up to 20 years in prison after pleading guilty to fraud charges. His con cost victims hundreds of thousands of dollars.",
+   "published": "2026-12-10T19:12:38+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588215",
+   "title": "Factory reshoring push draws $64M to metals supplier Nox",
+   "url": "https://www.freightwaves.com/news/nox-metals-64m-series-a-khosla-reindustrialization",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [],
+   "excerpt": "Nox Metals, based in Ferndale, Michigan, announced a $64 million Series A on Monday. The round was led by Khosla Ventures, with Khosla partner Jon Chu joining its board. Nox is a supplier that cuts aluminum plate for U.S. aerospace, defense, and robotics manufacturers.",
+   "published": "2026-12-10T19:08:32+00:00"
+  },
   {
    "id": "https://www.ccjdigital.com/16581057",
    "title": "Eaton Cummins expanding AMT portfolio, engine pairings in 2027",
@@ -44,6 +103,35 @@
    ],
    "excerpt": "The facility, located along the Interstate 95 corridor between Baltimore and Philadelphia, is intended to strengthen connections with the Northeast and Ohio.",
    "published": "2026-12-10T18:48:59+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588231",
+   "title": "Amazon testing last-mile delivery robots in Texas",
+   "url": "https://www.freightwaves.com/news/amazon-testing-last-mile-delivery-robots-in-texas",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "Amazon is conducting small-scale trials of wheeled-legged delivery robots that can support persons making doorstep parcel dropoffs of e-commerce orders. The retail and logistics giant said in a blog post on Monday that it is conducting pilot tests of the technology in Austin, Texas, in partnership…",
+   "published": "2026-12-10T18:44:48+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588214",
+   "title": "East Coast Warehouse & Distribution grows to 14 locations, adds 5M SF after acquiring trucker P. Judge, port warehouser",
+   "url": "https://www.freightwaves.com/news/east-coast-warehouse-distribution-grows-to-14-locations-adds-5m-sf-after-acquiring-trucker-p-judge-port-warehouser",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "East Coast Warehouse & Distribution, a temperature-controlled third-party logistics (3PL) provider , has acquired assets of P. Judge & Sons Trucking and Port Elizabeth Terminal & Warehouse. Financial terms were not disclosed. Judge was founded in 1924 as a trucking operation in Brooklyn, N.Y., and…",
+   "published": "2026-12-10T18:42:22+00:00"
   },
   {
    "id": "https://landline.media/?p=105128",
@@ -1073,93 +1161,6 @@
    ],
    "excerpt": "In late October 2026, roughly 250 security guards — “watchmen,” in the union’s own term — at six marine terminals across the Ports of Los Angeles and Long Beach authorized a strike. FreightWaves reported that the watchmen, members of Local 26 of the International Longshore and Warehouse Union…",
    "published": "2026-12-08T18:39:28+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16580631",
-   "title": "DHS, DOT target trucking companies in crackdown on illegally issued CDLs",
-   "url": "https://www.ccjdigital.com/regulations/safety-compliance/article/16580631/federal-agencies-investigate-trucking-carriers-over-illegal-cdls",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "Federal officials are investigating motor carriers over the employment of drivers found holding commercial driver’s licenses issued illegally, according to the Department of Homeland Security (DHS). Homeland Security Secretary Markwayne Mullin said authorities are examining whether businesses…",
-   "published": "2026-12-08T18:15:46+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588034",
-   "title": "Record November as Port of Savannah container throughput jumps 13.6%",
-   "url": "https://www.freightwaves.com/news/record-november-as-port-of-savannah-container-throughput-jumps-13-6",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "The Port of Savannah handled a record 503,499 twenty-foot equivalent container units (TEUs) in November, up 13.6% on-year, the Georgia Ports Authority (GPA) said. Fiscal year-to-date volume rose 8.9% year over year to 2,606,141 TEUs. Calendar-year-to-date volume rose 3.6% to 5,443,475 TEUs.",
-   "published": "2026-12-08T18:00:00+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105075",
-   "title": "Staged crashes involving trucks have law enforcement’s attention",
-   "url": "https://landline.media/staged-crashes-involving-trucks-have-law-enforcements-attention/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "What may seem like a typical crash may be anything but. One state is on alert for staged crashes on its roadways.",
-   "published": "2026-12-08T17:18:30+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587996",
-   "title": "Trucking leaders save 11.8 hours weekly with AI, Motive survey finds",
-   "url": "https://www.freightwaves.com/news/motive-2027-fleet-outlook-ai-survey",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Tech"
-   ],
-   "excerpt": "Transportation and logistics operators get more time back from AI than any other industry. That’s according to Motive’s 2027 Fleet and Physical Operations Outlook , released Tuesday. Their leaders said they save 11.8 hours a week, compared with 9.6 hours across all respondents who use AI.",
-   "published": "2026-12-08T17:10:08+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16580402",
-   "title": "Minimum vetting falls short for explosives and defense cargo, Roadmaster warns Congress",
-   "url": "https://www.ccjdigital.com/regulations/safety-compliance/article/16580402/roadmaster-group-urges-higher-carriervetting-bar-for-hazmat-freight",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "As a new Congress prepares to take up the next federal highway bill, TFI-owned Roadmaster Group ( CCJ Top 250 , No. 5) is urging lawmakers to establish a uniform national standard for vetting trucking companies—one that sets a higher bar for hazardous materials, explosives and defense freight.…",
-   "published": "2026-12-08T17:04:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587987",
-   "title": "FMCSA data woes cloud picture of US trucking capacity",
-   "url": "https://www.freightwaves.com/news/fmcsa-data-woes-cloud-picture-of-us-trucking-capacity",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Regulation",
-    "Capacity"
-   ],
-   "excerpt": "As the U.S. trucking industry grapples with tightening capacity, rising spot rates and increased federal enforcement, a fundamental question is becoming increasingly difficult to answer: How many trucks are actually operating on the nation’s highways? Inconsistencies in Federal Motor Carrier Safety…",
-   "published": "2026-12-08T16:49:58+00:00"
   }
  ]
 }
