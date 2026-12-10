@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-10T20:04:50+00:00",
+ "updated": "2026-12-10T21:40:16+00:00",
  "items": [
+  {
+   "id": "https://joc.com/article/freight-industry-unmoved-by-fmcsa-broker-transparency-proposal-6338370",
+   "title": "Freight industry unmoved by FMCSA broker transparency proposal",
+   "url": "https://joc.com/article/freight-industry-unmoved-by-fmcsa-broker-transparency-proposal-6338370",
+   "source": "JOC",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "Shippers, brokers, and carriers appear to be holding firm on long-held positions as the Federal Motor Carrier Safety Administration seeks compromise on regulations governing pricing transparency",
+   "published": "2026-12-10T20:59:14+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/port-long-beach-november",
+   "title": "Port of Long Beach reports busiest November on record",
+   "url": "https://www.ttnews.com/articles/port-long-beach-november",
+   "source": "Transport Topics",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "The port is on track to move more than 10 million TEUs in 2026, exceeding the 9.9 million record set in 2025, according to a statement released Dec. 10.",
+   "published": "2026-12-10T20:15:19+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=588250",
    "title": "Minimal joins growing field of startups building road-going delivery bots",
@@ -1130,37 +1161,6 @@
    ],
    "excerpt": "The new edition of the Intermodal Volume Index (IVI), which was recently issued by the Intermodal Association of North America (IANA), expects December intermodal volume to trend down somewhat, while still posting annual growth, to cap a year that largely saw very strong growth.",
    "published": "2026-12-08T19:09:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588013",
-   "title": "Asia-West Coast container rates higher on capacity squeeze ahead of Lunar New Year rush",
-   "url": "https://www.freightwaves.com/news/asia-west-coast-container-rates-higher-on-capacity-squeeze-ahead-of-lunar-new-year-rush",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Rates",
-    "Capacity",
-    "Ports/Rail"
-   ],
-   "excerpt": "Container rates on Asia–Europe routes rose sharply this week, while trans-Pacific rates continued to ease from their peak. Lunar New Year is 10 weeks away, and carriers expect pre-holiday demand to arrive early again, according to analyst and SONAR data contributor Freightos (NASDAQ: CRGO ).…",
-   "published": "2026-12-08T18:54:27+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588010",
-   "title": "DoorDash and Wing to bring drone delivery to 7 additional cities",
-   "url": "https://www.freightwaves.com/news/doordash-and-wing-to-bring-drone-delivery-to-7-additional-cities",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "DoorDash will expand the reach of its embryonic drone delivery service to seven major cities in 2027 with existing partner Wing as part of its strategy to connect more storefronts and customers by increasing convenience for onine orders of meals and everyday staples.",
-   "published": "2026-12-08T18:46:08+00:00"
   }
  ]
 }
