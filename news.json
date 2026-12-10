@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-10T22:10:17+00:00",
+ "updated": "2026-12-10T22:40:21+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=588302",
+   "title": "Nuclear verdict for TQL; says it was hit by double-brokering",
+   "url": "https://www.freightwaves.com/news/nuclear-verdict-for-tql-says-it-was-hit-by-double-brokering",
+   "source": "FreightWaves",
+   "audience": [
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs",
+    "Fraud"
+   ],
+   "excerpt": "Brokerage giant TQL is the target of what is being seen as the second-biggest nuclear verdict against a broker since the Supreme Court’s Montgomery decision. In New Mexico Wednesday, a jury in Santa Fe County’s First Judicial District Court handed down a total $396 million verdict against several…",
+   "published": "2026-12-10T22:32:06+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=588271",
    "title": "Texas-based carrier with 71 trucks, 66 drivers shuts down",
@@ -14,6 +29,21 @@
    ],
    "excerpt": "Texas-based chemical and liquid bulk trucking company TransChem USA has ceased operations as part of an effort by J&M Trucking Group to streamline its business, company officials confirmed Thursday. TransChem USA, which lists Baytown as its headquarters on its corporate website, had 71 power units…",
    "published": "2026-12-10T21:22:02+00:00"
+  },
+  {
+   "id": "https://www.logisticsmgmt.com/article/industry_groups_call_on_cbp_to_extend_foreign_importer_of_record_compliance_deadline_to_july_2027",
+   "title": "Industry groups call on CBP to extend foreign Importer of Record compliance deadline to July 2027",
+   "url": "https://www.logisticsmgmt.com/article/industry_groups_call_on_cbp_to_extend_foreign_importer_of_record_compliance_deadline_to_july_2027",
+   "source": "Logistics Management",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Regulation",
+    "Tariffs"
+   ],
+   "excerpt": "As the January 5, 2027 deadline for the implementation of the United States Customs and Border Protection’s (CBP) compliance deadline for CBP’s interim final rule (IFR)—\"Heightened Requirements for Foreign Importers of Record” approaches—a letter penned this week to CBP Commissioner Rodney Scott by…",
+   "published": "2026-12-10T21:05:00+00:00"
   },
   {
    "id": "https://joc.com/article/freight-industry-unmoved-by-fmcsa-broker-transparency-proposal-6338370",
@@ -1135,32 +1165,6 @@
    ],
    "excerpt": "Business group Amcham Brasil said the value of Brazil’s exports to the US surged to $4.3 billion in October, the highest total for that month in 10 years and an 87% jump over the prior year.",
    "published": "2026-12-08T19:45:13+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105087",
-   "title": "Delaware eyes higher fuel taxes and fees. Who gets hit?",
-   "url": "https://landline.media/delaware-eyes-higher-fuel-taxes-and-fees-who-gets-hit/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "Delaware faces a $200 million road funding gap. See which tax and fee hikes could hit drivers and truckers in the wallet.",
-   "published": "2026-12-08T19:22:03+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105083",
-   "title": "Flexible HOS rules let truckers adapt to real world, OOIDA says",
-   "url": "https://landline.media/flexible-hos-rules-let-truckers-adapt-to-real-world-ooida-says/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "Truck drivers shouldn’t have to fight the clock when traffic, bad weather or fatigue gets in the way of a safe trip, OOIDA recently told FMCSA.",
-   "published": "2026-12-08T19:17:31+00:00"
   }
  ]
 }
