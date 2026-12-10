@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-10T21:40:16+00:00",
+ "updated": "2026-12-10T22:10:17+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=588271",
+   "title": "Texas-based carrier with 71 trucks, 66 drivers shuts down",
+   "url": "https://www.freightwaves.com/news/texas-based-carrier-with-71-trucks-66-drivers-shuts-down",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Capacity"
+   ],
+   "excerpt": "Texas-based chemical and liquid bulk trucking company TransChem USA has ceased operations as part of an effort by J&M Trucking Group to streamline its business, company officials confirmed Thursday. TransChem USA, which lists Baytown as its headquarters on its corporate website, had 71 power units…",
+   "published": "2026-12-10T21:22:02+00:00"
+  },
   {
    "id": "https://joc.com/article/freight-industry-unmoved-by-fmcsa-broker-transparency-proposal-6338370",
    "title": "Freight industry unmoved by FMCSA broker transparency proposal",
@@ -45,6 +59,21 @@
    ],
    "excerpt": "Minimal, the London company whose Pedal 4 cargo bikes run delivery routes for Royal Mail and Evri, has launched an electric vehicle built to drive itself on city streets. The company announced Bot, its autonomous delivery vehicle in a Dec. 2 release. Minimal plans remote-supervised road trials in…",
    "published": "2026-12-10T19:40:59+00:00"
+  },
+  {
+   "id": "https://www.dcvelocity.com/transportation/maritime-ocean/ports/import-volumes-continue-to-climb",
+   "title": "Import volumes continue to climb",
+   "url": "https://www.dcvelocity.com/transportation/maritime-ocean/ports/import-volumes-continue-to-climb",
+   "source": "DC Velocity",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Tariffs",
+    "Ports/Rail"
+   ],
+   "excerpt": "Import cargo volumes are expected to remain high, as retailers see stronger-than-expected holiday sales and companies frontload inventory ahead of proposed new tariffs, according to the most recent Global Port Tracker report released this week by the National Retail Federation and the consulting…",
+   "published": "2026-12-10T19:35:44+00:00"
   },
   {
    "id": "https://theloadstar.com/?p=329841",
@@ -1132,35 +1161,6 @@
    ],
    "excerpt": "Truck drivers shouldn’t have to fight the clock when traffic, bad weather or fatigue gets in the way of a safe trip, OOIDA recently told FMCSA.",
    "published": "2026-12-08T19:17:31+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105079",
-   "title": "Amid ELD crackdown, provider seeks exemption",
-   "url": "https://landline.media/amid-eld-crackdown-provider-seeks-exemption/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation",
-    "Tech"
-   ],
-   "excerpt": "During a time when FMCSA has been removing non-compliant ELDs from the registry, one provider seeks regulatory wiggle room for ag haulers.",
-   "published": "2026-12-08T19:11:52+00:00"
-  },
-  {
-   "id": "https://www.logisticsmgmt.com/article/ianas_intermodal_volume_index_forecasts_slight_december_volume_with_2026_growth_remaining_strong",
-   "title": "IANA’s Intermodal Volume Index forecasts slight December volume, with 2026 growth remaining strong",
-   "url": "https://www.logisticsmgmt.com/article/ianas_intermodal_volume_index_forecasts_slight_december_volume_with_2026_growth_remaining_strong",
-   "source": "Logistics Management",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "The new edition of the Intermodal Volume Index (IVI), which was recently issued by the Intermodal Association of North America (IANA), expects December intermodal volume to trend down somewhat, while still posting annual growth, to cap a year that largely saw very strong growth.",
-   "published": "2026-12-08T19:09:00+00:00"
   }
  ]
 }
