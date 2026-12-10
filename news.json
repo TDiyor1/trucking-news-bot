@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-10T15:34:47+00:00",
+ "updated": "2026-12-10T16:04:39+00:00",
  "items": [
+  {
+   "id": "https://www.ttnews.com/articles/fmcsa-freight-broker-rules",
+   "title": "FMCSA proposes stricter freight broker rules",
+   "url": "https://www.ttnews.com/articles/fmcsa-freight-broker-rules",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "“Whether you’re a large trucking company or an independent owner-operator, you deserve a fair opportunity to compete,” said Derek Barrs, FMCSA administrator.",
+   "published": "2026-12-10T15:45:31+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588078",
+   "title": "Indiana trooper finds $1.5M in suspected cocaine during truck inspection",
+   "url": "https://www.freightwaves.com/news/indiana-trooper-finds-1-5m-in-suspected-cocaine-during-truck-inspection",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "An Indiana State Police (ISP) trooper discovered approximately 110 pounds of suspected cocaine during a commercial vehicle inspection. Authorities estimated its street value at $1.5 million. The Dec. 6 encounter occurred along Interstate 70 in Putnam County.",
+   "published": "2026-12-10T15:39:23+00:00"
+  },
   {
    "id": "https://www.supplychaindive.com/news/fed-raises-main-rate-by-quarter-point-seeking-to-curb-rising-inflation/876936/",
    "title": "Fed raises main rate by quarter point, seeking to curb rising inflation",
@@ -16,6 +45,20 @@
    ],
    "excerpt": "Robust economic growth and labor market stability gave the central bank leeway to raise the federal funds rate for the second time in three months.",
    "published": "2026-12-10T15:29:00+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/amazon-nyc-driver-revised",
+   "title": "Amazon’s NYC driver hiring mandate scrapped in revised bill",
+   "url": "https://www.ttnews.com/articles/amazon-nyc-driver-revised",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "Amazon would be allowed to keep using its network of small delivery businesses under revised legislation that removes a requirement for the company to hire thousands of drivers directly.",
+   "published": "2026-12-10T15:23:43+00:00"
   },
   {
    "id": "https://www.truckingdive.com/news/ymx-logistics-targets-q1-2027-for-driverless-yard-spotting/876776/",
@@ -1117,53 +1160,6 @@
    ],
    "excerpt": "Ten years ago, the insurance market was a different place for commercial trucking businesses. Obtaining good coverage was not so difficult a feat. Times have changed. Today, nuclear verdicts , rising litigation and cargo theft have changed how carriers view trucking risk, and the proof is in the…",
    "published": "2026-12-08T14:55:25+00:00"
-  },
-  {
-   "id": "https://www.supplychaindive.com/news/amazon-shipping-to-raise-rates-surcharges-in-2027/876583/",
-   "title": "Amazon Shipping to raise rates, surcharges in 2027",
-   "url": "https://www.supplychaindive.com/news/amazon-shipping-to-raise-rates-surcharges-in-2027/876583/",
-   "source": "Supply Chain Dive",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Rates",
-    "Ports/Rail"
-   ],
-   "excerpt": "The parcel carrier's upcoming cost increases will land Jan. 5 and feature some similarities to planned hikes from FedEx and UPS, according to pricing experts.",
-   "published": "2026-12-08T14:28:20+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/trade-deficit-widens-october",
-   "title": "Trade deficit widens as technology import surge continues",
-   "url": "https://www.ttnews.com/articles/trade-deficit-widens-october",
-   "source": "Transport Topics",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "U.S. companies have been spending heavily on components manufactured abroad to build out artificial intelligence capabilities, pushing imports to record levels and fueling a wider deficit.",
-   "published": "2026-12-08T14:14:25+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587554",
-   "title": "Seasonal Freight Capacity: Produce, Imports, and Peak Shipping Months",
-   "url": "https://www.freightwaves.com/news/seasonal-freight-capacity-produce-imports-and-peak-shipping-months",
-   "source": "FreightWaves SONAR",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Rates",
-    "Tariffs",
-    "Capacity"
-   ],
-   "excerpt": "What ships when, where it ships from, and what it does to truck capacity A month-by-month guide for shippers built on three years of SONAR tender data (2023–2025), read against the tighter capacity of late 2026 EXECUTIVE SUMMARY Every freight year runs on the same calendar: Florida and Arizona…",
-   "published": "2026-12-08T14:01:00+00:00"
   }
  ]
 }

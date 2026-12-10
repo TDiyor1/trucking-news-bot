@@ -1,4 +1,48 @@
 {
  "last_digest": "2026-12-10",
- "queue": []
+ "queue": [
+  {
+   "id": "https://www.ttnews.com/articles/amazon-nyc-driver-revised",
+   "title": "Amazon’s NYC driver hiring mandate scrapped in revised bill",
+   "url": "https://www.ttnews.com/articles/amazon-nyc-driver-revised",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "Amazon would be allowed to keep using its network of small delivery businesses under revised legislation that removes a requirement for the company to hire thousands of drivers directly.",
+   "published": "2026-12-10T15:23:43+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588078",
+   "title": "Indiana trooper finds $1.5M in suspected cocaine during truck inspection",
+   "url": "https://www.freightwaves.com/news/indiana-trooper-finds-1-5m-in-suspected-cocaine-during-truck-inspection",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "An Indiana State Police (ISP) trooper discovered approximately 110 pounds of suspected cocaine during a commercial vehicle inspection. Authorities estimated its street value at $1.5 million. The Dec. 6 encounter occurred along Interstate 70 in Putnam County.",
+   "published": "2026-12-10T15:39:23+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/fmcsa-freight-broker-rules",
+   "title": "FMCSA proposes stricter freight broker rules",
+   "url": "https://www.ttnews.com/articles/fmcsa-freight-broker-rules",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "“Whether you’re a large trucking company or an independent owner-operator, you deserve a fair opportunity to compete,” said Derek Barrs, FMCSA administrator.",
+   "published": "2026-12-10T15:45:31+00:00"
+  }
+ ]
 }
