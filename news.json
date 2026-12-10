@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-09T23:42:15+00:00",
+ "updated": "2026-12-10T00:12:17+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=588162",
+   "title": "Broker transparency: FMCSA goals shift from rate disclosure to fraud",
+   "url": "https://www.freightwaves.com/news/broker-transparency-fmcsa-goals-shift-from-rate-disclosure-to-fraud",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Rates",
+    "Regulation",
+    "Fraud"
+   ],
+   "excerpt": "It is going to be back to the comment window on the issue of broker transparency, as the latest proposal on the issue from the Federal Motor Carrier Safety Administration (FMCSA) is seeking a new round of input on changes that in some instances would be extremely significant.",
+   "published": "2026-12-09T23:41:47+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=588158",
    "title": "Surprise surcharges hit 77% of small international shippers, Ship4wd finds",
@@ -1147,22 +1164,6 @@
    ],
    "excerpt": "Reefer spot linehaul rates paid to carriers averaged $2.88 per mile last week, minus fuel, up 0.2%, or $0.01 per mile, from the week before. Rates climbed 33.1%, or $0.72 per mile, year over year and held 30.2%, or $0.67 per mile, above the nine-year seasonal average of $2.21 per mile, near the top…",
    "published": "2026-12-07T22:43:53+00:00"
-  },
-  {
-   "id": "https://www.dat.com/blog/?p=27786",
-   "title": "Flatbed Report: Factory orders climb while plants wait on inputs",
-   "url": "https://www.dat.com/blog/flatbed-report-factory-orders-climb-while-plants-wait-on-inputs",
-   "source": "DAT iQ",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Diesel"
-   ],
-   "excerpt": "Flatbed spot linehaul rates paid to carriers averaged $2.71 per mile last week, minus fuel, up 3.9%, or $0.10 per mile, from the week before. Rates climbed 32.9%, or $0.67 per mile, year over year and held 29.5%, or $0.62 per mile, above the nine-year seasonal average of $2.09 per mile, near the…",
-   "published": "2026-12-07T22:27:46+00:00"
   }
  ]
 }
