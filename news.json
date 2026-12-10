@@ -1,6 +1,90 @@
 {
- "updated": "2026-12-10T08:14:50+00:00",
+ "updated": "2026-12-10T15:34:47+00:00",
  "items": [
+  {
+   "id": "https://www.supplychaindive.com/news/fed-raises-main-rate-by-quarter-point-seeking-to-curb-rising-inflation/876936/",
+   "title": "Fed raises main rate by quarter point, seeking to curb rising inflation",
+   "url": "https://www.supplychaindive.com/news/fed-raises-main-rate-by-quarter-point-seeking-to-curb-rising-inflation/876936/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "Robust economic growth and labor market stability gave the central bank leeway to raise the federal funds rate for the second time in three months.",
+   "published": "2026-12-10T15:29:00+00:00"
+  },
+  {
+   "id": "https://www.truckingdive.com/news/ymx-logistics-targets-q1-2027-for-driverless-yard-spotting/876776/",
+   "title": "YMX Logistics targets Q1 2027 for driverless yard spotting",
+   "url": "https://www.truckingdive.com/news/ymx-logistics-targets-q1-2027-for-driverless-yard-spotting/876776/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "The company’s five-year deal with tech firm Outrider is a step toward scaling autonomous yard operations.",
+   "published": "2026-12-10T15:13:00+00:00"
+  },
+  {
+   "id": "https://www.ccjdigital.com/16580991",
+   "title": "Heavy-duty truck parts inflation holds in November as manufacturer prices hit record high",
+   "url": "https://www.ccjdigital.com/maintenance/components/article/16580991/heavyduty-truck-parts-prices-november-2026-inflation-trends",
+   "source": "CCJ",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [],
+   "excerpt": "Overall price growth for U.S. heavy-duty truck parts held steady below 1% for the third consecutive month in November, even as manufacturer prices climbed to a new record high and distributor prices continued to fall, according to new marketplace data from FindItParts .",
+   "published": "2026-12-10T15:07:49+00:00"
+  },
+  {
+   "id": "https://www.truckingdive.com/news/werner-to-take-95m-hit-in-q4-related-to-2024-accident/876653/",
+   "title": "Werner to take $9.5M hit in Q4 related to 2024 accident",
+   "url": "https://www.truckingdive.com/news/werner-to-take-95m-hit-in-q4-related-to-2024-accident/876653/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "The company expects insurance costs to keep rising, but CFO Chris Wikoff says smaller brokers will feel more of the pressure.",
+   "published": "2026-12-10T15:04:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588184",
+   "title": "Retailers raise cargo import forecast, December to be busiest on record",
+   "url": "https://www.freightwaves.com/news/retailers-raise-cargo-import-forecast-december-to-be-busiest-on-record",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Tariffs",
+    "Ports/Rail"
+   ],
+   "excerpt": "The National Retail Federation (NRF) has revised its import forecast upward , and into record territory. The retail trade group’s Global Port Tracker now projects that high consumer demand and frontloading ahead of proposed new tariffs by the Trump administration will keep cargo volumes strong at…",
+   "published": "2026-12-10T14:43:42+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588165",
+   "title": "Six transportation firms file for bankruptcy as year-end nears",
+   "url": "https://www.freightwaves.com/news/six-transportation-firms-file-for-bankruptcy-as-year-end-nears",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Capacity"
+   ],
+   "excerpt": "The latest Freight Distress Report includes six transportation and logistics companies across the U.S. filing for Chapter 11 bankruptcy, including a North Carolina food distributor reporting between $10 million and $50 million in liabilities. The filings, submitted between Dec.",
+   "published": "2026-12-10T13:00:00+00:00"
+  },
   {
    "id": "https://www.ccjdigital.com/16580932",
    "title": "Trucking conditions improved in October",
@@ -1080,89 +1164,6 @@
    ],
    "excerpt": "What ships when, where it ships from, and what it does to truck capacity A month-by-month guide for shippers built on three years of SONAR tender data (2023–2025), read against the tighter capacity of late 2026 EXECUTIVE SUMMARY Every freight year runs on the same calendar: Florida and Arizona…",
    "published": "2026-12-08T14:01:00+00:00"
-  },
-  {
-   "id": "https://www.dcvelocity.com/editorial/featured/report-ai-leads-the-forces-reshaping-work",
-   "title": "Report: AI leads the forces reshaping work",
-   "url": "https://www.dcvelocity.com/editorial/featured/report-ai-leads-the-forces-reshaping-work",
-   "source": "DC Velocity",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Tech"
-   ],
-   "excerpt": "Employers expect a net gain of 89 million jobs over the next five years, but many workers will lack the skills or pathways to fill them, according to the World Economic Forum’s recently released Future of Jobs Report 2027 . The net gain reflects the anticipated creation of 217 million jobs and…",
-   "published": "2026-12-08T13:58:56+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587958",
-   "title": "Postal services rely more on parcel business even as growth slows",
-   "url": "https://www.freightwaves.com/news/postal-services-rely-more-on-parcel-business-even-as-growth-slows",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "Package volume and revenue growth for global postal operators slowed in 2025, but parcel and express revenue continue to be a more important part of the business mix as letter mail spirals downward, according to an annual report from the International Post Corporation.",
-   "published": "2026-12-08T13:56:57+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/tesla-battery-chief-exits",
-   "title": "Tesla’s battery production chief exits amid output push",
-   "url": "https://www.ttnews.com/articles/tesla-battery-chief-exits",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Capacity"
-   ],
-   "excerpt": "Tesla is pushing to boost battery manufacturing capacity to address shortfalls that executives have blamed for limiting vehicle production, which brings in critical cash to fund the company’s newer business lines.",
-   "published": "2026-12-08T13:47:34+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/oil-prices-concerns-supply",
-   "title": "Oil prices tick up on new concerns about supply disruptions",
-   "url": "https://www.ttnews.com/articles/oil-prices-concerns-supply",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Diesel"
-   ],
-   "excerpt": "Brent crude rose 0.6% to $90.45 a barrel following three sessions of declines. A wave of attacks on vessels around the Persian Gulf renewed concerns over supply disruptions.",
-   "published": "2026-12-08T13:05:20+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587924",
-   "title": "AI agents move warehouse inventory without human sign-off",
-   "url": "https://www.freightwaves.com/news/mit-mecalux-ai-agents-warehouse-inventory",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Tech"
-   ],
-   "excerpt": "Warehouse AI agents are getting more authority. According to a survey by the MIT Intelligent Logistics Systems Lab and Mecalux, they can reorder or reposition stock with no human approval in 51% of the agentic AI applications. There is a catch. Authority over customers and money is less common.…",
-   "published": "2026-12-08T12:30:00+00:00"
-  },
-  {
-   "id": "https://www.supplychaindive.com/news/fedex-to-scale-freighter-capacity-amid-md-11-phase-out/876462/",
-   "title": "FedEx to scale freighter capacity amid MD-11 phase out",
-   "url": "https://www.supplychaindive.com/news/fedex-to-scale-freighter-capacity-amid-md-11-phase-out/876462/",
-   "source": "Supply Chain Dive",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Capacity"
-   ],
-   "excerpt": "The carrier will acquire 16 Boeing 777F aircraft to support expedited delivery operations, with some aircraft scheduled to be delivered through 2029.",
-   "published": "2026-12-08T12:06:00+00:00"
   }
  ]
 }
