@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-10T04:02:15+00:00",
+ "updated": "2026-12-10T08:14:50+00:00",
  "items": [
+  {
+   "id": "https://www.ccjdigital.com/16580932",
+   "title": "Trucking conditions improved in October",
+   "url": "https://www.ccjdigital.com/economic-trends/article/16580932/trucking-conditions-improved-in-october",
+   "source": "CCJ",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Rates",
+    "Diesel"
+   ],
+   "excerpt": "Trucking news and briefs for Thursday, Dec. 10, 2026: Trucking conditions rebounded in October after September slide Market conditions for motor carriers improved in October from September, according to FTR Transportation Intelligence. FTR’s Trucking Conditions Index for October recovered to 12.9…",
+   "published": "2026-12-10T06:07:00+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=588162",
    "title": "Broker transparency: FMCSA goals shift from rate disclosure to fraud",
@@ -1148,22 +1163,6 @@
    ],
    "excerpt": "The carrier will acquire 16 Boeing 777F aircraft to support expedited delivery operations, with some aircraft scheduled to be delivered through 2029.",
    "published": "2026-12-08T12:06:00+00:00"
-  },
-  {
-   "id": "https://www.dat.com/blog/?p=27789",
-   "title": "Reefer Report: Rates flatten after November run-up as truck supply tightens",
-   "url": "https://www.dat.com/blog/reefer-report-rates-flatten-after-november-run-up-as-truck-supply-tightens",
-   "source": "DAT iQ",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Diesel"
-   ],
-   "excerpt": "Reefer spot linehaul rates paid to carriers averaged $2.88 per mile last week, minus fuel, up 0.2%, or $0.01 per mile, from the week before. Rates climbed 33.1%, or $0.72 per mile, year over year and held 30.2%, or $0.67 per mile, above the nine-year seasonal average of $2.21 per mile, near the top…",
-   "published": "2026-12-07T22:43:53+00:00"
   }
  ]
 }
