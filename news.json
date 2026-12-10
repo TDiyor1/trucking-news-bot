@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-10T17:34:38+00:00",
+ "updated": "2026-12-10T18:04:41+00:00",
  "items": [
+  {
+   "id": "https://landline.media/?p=105128",
+   "title": "Roadside rest or risky stop? Study analyzes truck parking on highway ramps",
+   "url": "https://landline.media/roadside-rest-or-risky-stop-study-analyzes-truck-parking-on-highway-ramps/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "Truck parking often extends to highway ramps. A study examined what forces trucks to stop in less than ideal locations.",
+   "published": "2026-12-10T17:49:58+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=105124",
+   "title": "Truckers are losing the left lane. Will roads get safer?",
+   "url": "https://landline.media/truckers-are-losing-the-left-lane-will-roads-get-safer/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "States are tightening left-lane rules for trucks. See what’s changing in states – and why OOIDA is pushing back.",
+   "published": "2026-12-10T17:45:15+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=588197",
    "title": "Maersk reflags ships in U.S. ahead of January port fee deadline",
@@ -1130,34 +1156,6 @@
    ],
    "excerpt": "Samsara will offer its extended orchestration layer for excavators, forklifts, cranes, drones, humanoid robots and trucks.",
    "published": "2026-12-08T15:43:13+00:00"
-  },
-  {
-   "id": "https://www.truckingdive.com/news/fixing-motus-glitches-a-focus-for-new-mid-west-truckers-association-ceo/876509/",
-   "title": "Fixing Motus glitches a focus for new Mid-West Truckers Association CEO",
-   "url": "https://www.truckingdive.com/news/fixing-motus-glitches-a-focus-for-new-mid-west-truckers-association-ceo/876509/",
-   "source": "Trucking Dive",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "Matt Wells aims to pursue “meaningful solutions” to resolve issues with the new registration system as head of the organization.",
-   "published": "2026-12-08T15:29:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587969",
-   "title": "The Road to Autonomy presses truck developers on driverless runs",
-   "url": "https://www.freightwaves.com/news/the-road-to-autonomy-driverless-truck-disclosure",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Tech"
-   ],
-   "excerpt": "There’s one figure Grayson Brulte wants autonomous trucking companies to publish in 2027: the real share of their runs with no one in the cab. Brulte, who founded The Road to Autonomy and co-founded AUTNMY AI , made the case in an interview with FreightWaves earlier in December.",
-   "published": "2026-12-08T15:26:02+00:00"
   }
  ]
 }
