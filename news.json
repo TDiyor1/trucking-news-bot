@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-10T19:34:55+00:00",
+ "updated": "2026-12-10T20:04:50+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=588250",
+   "title": "Minimal joins growing field of startups building road-going delivery bots",
+   "url": "https://www.freightwaves.com/news/minimal-bot-autonomous-delivery-vehicle",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "Minimal, the London company whose Pedal 4 cargo bikes run delivery routes for Royal Mail and Evri, has launched an electric vehicle built to drive itself on city streets. The company announced Bot, its autonomous delivery vehicle in a Dec. 2 release. Minimal plans remote-supervised road trials in…",
+   "published": "2026-12-10T19:40:59+00:00"
+  },
   {
    "id": "https://theloadstar.com/?p=329841",
    "title": "Bloomberg: It’s never mattered more that gold can’t be hacked",
@@ -1147,20 +1161,6 @@
    "tags": [],
    "excerpt": "DoorDash will expand the reach of its embryonic drone delivery service to seven major cities in 2027 with existing partner Wing as part of its strategy to connect more storefronts and customers by increasing convenience for onine orders of meals and everyday staples.",
    "published": "2026-12-08T18:46:08+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588003",
-   "title": "Port Watchmen, Driverless Trucks, and the Economics of Labor Supply",
-   "url": "https://www.freightwaves.com/news/port-watchmen-driverless-trucks-and-the-economics-of-labor-supply",
-   "source": "FreightWaves SONAR",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "In late October 2026, roughly 250 security guards — “watchmen,” in the union’s own term — at six marine terminals across the Ports of Los Angeles and Long Beach authorized a strike. FreightWaves reported that the watchmen, members of Local 26 of the International Longshore and Warehouse Union…",
-   "published": "2026-12-08T18:39:28+00:00"
   }
  ]
 }
