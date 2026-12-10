@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-10T16:34:40+00:00",
+ "updated": "2026-12-10T17:04:37+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=588197",
+   "title": "Maersk reflags ships in U.S. ahead of January port fee deadline",
+   "url": "https://www.freightwaves.com/news/maersk-reflags-ships-in-u-s-ahead-of-january-port-fee-deadline",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "Maersk, the world’s second-largest container line, has shifted several vessels to a United States registry as the Trump administration’s port charges on China-linked ships are set to resume in January. Maersk (OTC: AMKBY ), based in Denmark, said in an advisory that the first five vessels on its…",
+   "published": "2026-12-10T16:15:16+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588202",
+   "title": "NYC delivery bill allows 3rd-party operators, raises independent contractor status question",
+   "url": "https://www.freightwaves.com/news/nyc-delivery-bill-allows-3rd-party-operators-raises-independent-contractor-status-question",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "The revised Delivery Protection Act in New York City is likely to open up an entire new front of litigation regarding the age-old question in transportation: when is an independent contractor truly independent? Gone from the original legislation that was targeted mostly at Amazon but which also…",
+   "published": "2026-12-10T16:10:53+00:00"
+  },
   {
    "id": "https://www.ttnews.com/articles/fmcsa-freight-broker-rules",
    "title": "FMCSA proposes stricter freight broker rules",
@@ -1129,37 +1158,6 @@
    ],
    "excerpt": "There’s one figure Grayson Brulte wants autonomous trucking companies to publish in 2027: the real share of their runs with no one in the cab. Brulte, who founded The Road to Autonomy and co-founded AUTNMY AI , made the case in an interview with FreightWaves earlier in December.",
    "published": "2026-12-08T15:26:02+00:00"
-  },
-  {
-   "id": "https://www.supplychaindive.com/news/nmfta-evaluates-potential-mixed-freight-rule-update/876542/",
-   "title": "NMFTA evaluates potential mixed-freight rule update",
-   "url": "https://www.supplychaindive.com/news/nmfta-evaluates-potential-mixed-freight-rule-update/876542/",
-   "source": "Supply Chain Dive",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "The association rejected previous dockets following industry feedback, but another review could prompt a decision this December.",
-   "published": "2026-12-08T15:14:00+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16580607",
-   "title": "Tightening capacity and rising claims: What commercial fleets face for insurance in 2027",
-   "url": "https://www.ccjdigital.com/business/insurance/article/16580607/2027-commercial-trucking-insurance-outlook-rates-risks-trends",
-   "source": "CCJ",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Capacity",
-    "Fraud"
-   ],
-   "excerpt": "Ten years ago, the insurance market was a different place for commercial trucking businesses. Obtaining good coverage was not so difficult a feat. Times have changed. Today, nuclear verdicts , rising litigation and cargo theft have changed how carriers view trucking risk, and the proof is in the…",
-   "published": "2026-12-08T14:55:25+00:00"
   }
  ]
 }
