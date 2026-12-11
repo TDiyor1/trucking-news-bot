@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-11T17:35:03+00:00",
+ "updated": "2026-12-11T18:02:28+00:00",
  "items": [
+  {
+   "id": "https://landline.media/?p=105143",
+   "title": "New Mexico looking for highway funding as fuel tax increase fails",
+   "url": "https://landline.media/new-mexico-looking-for-highway-funding-as-fuel-tax-increase-fails/",
+   "source": "Land Line",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "New Mexico faces a $7.5 billion road funding gap. See how lawmakers could shift tax dollars and why a fuel tax hike failed.",
+   "published": "2026-12-11T18:00:44+00:00"
+  },
   {
    "id": "https://www.supplychaindive.com/news/bmw-to-pay-almost-24m-for-tariff-evasion-allegations/877092/",
    "title": "BMW to pay almost $24M for tariff evasion allegations",
@@ -1154,21 +1169,6 @@
    ],
    "excerpt": "A Minnesota federal judge allowed a recycler to pursue two claims against Trinity Logistics over nearly $178,000 in stolen copper. The ruling leaves open whether the freight broker accepted legal responsibility as a carrier. JAZME, LLC, which does business as Alliance Recycling Group, hired Trinity…",
    "published": "2026-12-09T15:05:30+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/paccar-quebec-plant-overhaul",
-   "title": "Paccar to add sleeper options via Quebec plant overhaul",
-   "url": "https://www.ttnews.com/articles/paccar-quebec-plant-overhaul",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "The Washington-based original equipment manufacturer currently employs the equivalent of 940 full-time jobs in Canada, with 624 of them based in Sainte-Thérèse.",
-   "published": "2026-12-09T14:53:47+00:00"
   }
  ]
 }
