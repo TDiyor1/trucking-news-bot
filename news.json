@@ -1,6 +1,140 @@
 {
- "updated": "2026-12-11T13:33:54+00:00",
+ "updated": "2026-12-11T15:35:03+00:00",
  "items": [
+  {
+   "id": "https://theloadstar.com/?p=329872",
+   "title": "‘Peak season that just won’t stop’ piles pressure on US intermodal system",
+   "url": "https://theloadstar.com/peak-season-that-just-wont-stop-piles-pressure-on-us-intermodal-system/",
+   "source": "The Loadstar",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Tariffs",
+    "Ports/Rail"
+   ],
+   "excerpt": "Elevated retail predictions, tariffs, and a shorter window for pre-Chinese New Year shipping all point to continuing pressure on a strained US intermodal system, auguring more congestion at gateways and rail hubs. The port complex of Los Angeles and Long Beach, which accounts for over 40% of US…",
+   "published": "2026-12-11T15:00:04+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588329",
+   "title": "Rail volumes climb 7.7% in Week 48, led by double-digit intermodal growth",
+   "url": "https://www.freightwaves.com/news/rail-volumes-climb-7-7-in-week-48-led-by-double-digit-intermodal-growth",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "The American rail freight network is cooking. U.S. freight railroads posted a strong week to open December. Total rail traffic for the week ended Dec. 5 improved 7.7% from the same week a year ago, the Association of American Railroads said. Intermodal volume increased 10.7% year over year, while…",
+   "published": "2026-12-11T14:53:11+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588314",
+   "title": "ILWU Local 26 watchmen ratify new contract at LA-Long Beach ports with reported $198K average pay",
+   "url": "https://www.freightwaves.com/news/ilwu-local-26-watchmen-ratify-new-contract-at-la-long-beach-ports-with-reported-198k-average-pay",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "Members of ILWU Local 26, which represents about 250 port security watchmen at the Ports of Los Angeles and Long Beach, ratified a new contract with employers. The vote Thursday followed a tentative agreement reached Nov. 21 with the the Pacific Maritime Association under federal mediation.",
+   "published": "2026-12-11T14:15:16+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/costco-earnings-q1-2027",
+   "title": "Costco profit tops Wall Street estimates on tariff refunds",
+   "url": "https://www.ttnews.com/articles/costco-earnings-q1-2027",
+   "source": "Transport Topics",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "The big-box retailer reported it has received about $489 million in tariff refunds, and is reinvesting them to lower prices.&nbsp;",
+   "published": "2026-12-11T14:14:42+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588274",
+   "title": "TL recovery to hold through 2027 despite muted demand, blue wave",
+   "url": "https://www.freightwaves.com/news/tl-recovery-to-hold-through-2027-despite-muted-demand-blue-wave",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Rates",
+    "Regulation"
+   ],
+   "excerpt": "The truckload industry’s upswing, driven primarily by supply-side dynamics, is likely to carry through next year, equity analysts said this week. While acknowledging that better demand will be required at some point to sustain the upcycle, and that a seat change in Congress can’t lead to the…",
+   "published": "2026-12-11T14:08:51+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=587772",
+   "title": "FUEL SURCHARGE WHIPLASH",
+   "url": "https://www.freightwaves.com/news/fuel-surcharge-whiplash",
+   "source": "FreightWaves SONAR",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Diesel",
+    "Regulation"
+   ],
+   "excerpt": "What record diesel volatility and mismatched fuel schedules are doing to broker margins When the scale you bill and the scale you pay don’t match, every weekly DOE print moves your margin. EXECUTIVE SUMMARY 2026 is the most volatile year since the DOE diesel series began in 1994: a record $6.529 on…",
+   "published": "2026-12-11T14:00:00+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/stellantis-reverse-sale-plant",
+   "title": "Stellantis reverses sale of idled Canadian auto plant",
+   "url": "https://www.ttnews.com/articles/stellantis-reverse-sale-plant",
+   "source": "Transport Topics",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "Stellantis will retain ownership while the automaker, Canada, Ontario and the union seek partners and explore new uses for the site.&nbsp;",
+   "published": "2026-12-11T13:46:59+00:00"
+  },
+  {
+   "id": "https://www.truckingdive.com/news/trucking-broker-groups-voice-issues-over-transaction-reg-proposal/876956/",
+   "title": "Trucking, broker groups voice issues over transaction reg proposal",
+   "url": "https://www.truckingdive.com/news/trucking-broker-groups-voice-issues-over-transaction-reg-proposal/876956/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "Small Business in Transportation Coalition Executive Director James Lamb said the potential rule change currently “has everything in it except what we asked for.”",
+   "published": "2026-12-11T13:36:00+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/oil-prices-investors-retreat",
+   "title": "Oil prices plummet as investors retreat from risk",
+   "url": "https://www.ttnews.com/articles/oil-prices-investors-retreat",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Diesel",
+    "Tech"
+   ],
+   "excerpt": "Brent crude fell&nbsp;5.4% to $85.28&nbsp;a barrel, the lowest intraday price since mid-August, with equities and other commodities earlier slumping on doubts around the AI boom.",
+   "published": "2026-12-11T13:20:55+00:00"
+  },
   {
    "id": "https://joc.com/article/ilwu-local-26-ratifies-new-la-lb-labor-contract-with-pma-6338738",
    "title": "ILWU Local 26 ratifies new LA-LB labor contract with PMA",
@@ -1039,131 +1173,6 @@
    ],
    "excerpt": "The strategy reduces cost pressure on suppliers and gives the outdoor products maker more sourcing flexibility, CEO Brian Murphy said.",
    "published": "2026-12-09T12:08:00+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16580770",
-   "title": "How the midterms could curb federal trucking enforcement",
-   "url": "https://www.ccjdigital.com/regulations/equipment/article/16580770/how-the-midterms-could-reshape-federal-trucking-enforcement",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "Pundits are debating what the new Congress will mean for public policy, but few have asked how it might address trucking matters like the Trump administration’s aggressive enforcement agenda. The administration’s handling of non-domiciled commercial driver’s licenses and English-language…",
-   "published": "2026-12-09T12:06:40+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588093",
-   "title": "STB slates January environmental review meetings for Union Pacific-Norfolk Southern rail merger",
-   "url": "https://www.freightwaves.com/news/stb-slates-january-environmental-review-meetings-for-union-pacific-norfolk-southern-rail-merger",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "The Surface Transportation Board has started the environmental review of the proposed merger of Union Pacific and Norfolk Southern, including more than a dozen public meetings scheduled for January. The regulator’s Office of Environmental Analysis (OEA) issued a Notice of Intent on Dec.",
-   "published": "2026-12-09T11:25:00+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16580722",
-   "title": "Penske Logistics names 15 drivers to 2026 Driver Wall of Fame",
-   "url": "https://www.ccjdigital.com/workforce/article/16580722/penske-logistics-names-15-drivers-to-2026-driver-wall-of-fame",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "Trucking news and briefs for Wednesday, Dec. 9, 2026: Penske recognizes 15 drivers with 20 years of safe driving Penske Logistics ( CCJ Top 250 , No. 14) this week announced its 2026 Driver Wall of Fame class, comprised of 15 truck drivers from North Carolina, Florida, Georgia and Michigan.",
-   "published": "2026-12-09T06:03:00+00:00"
-  },
-  {
-   "id": "https://www.dcvelocity.com/material-handling/companies-seek-greener-pastures-as-new-packaging-regs-take-shape",
-   "title": "Companies seek greener pastures as new packaging regs take shape",
-   "url": "https://www.dcvelocity.com/material-handling/companies-seek-greener-pastures-as-new-packaging-regs-take-shape",
-   "source": "DC Velocity",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "Business leaders across the country are keeping tabs on a patchwork of regulations affecting the way companies produce, manage, and report on the packaging materials that flow through their supply chains—and industry watchers say that work is creating both headaches and opportunities up and down…",
-   "published": "2026-12-08T23:01:34+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588072",
-   "title": "FMCA rejects HOS request, decision awaits on PAMT ask",
-   "url": "https://www.freightwaves.com/news/fmca-rejects-hos-request-decision-awaits-on-pamt-ask",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "One carrier has been denied a request for an exemption from the Federal Motor Carrier Safety Administration (FMCSA) on an Hours of Service-related petition, while another on issues of training drivers for their CDL recently had its comment period closed.",
-   "published": "2026-12-08T22:32:15+00:00"
-  },
-  {
-   "id": "https://www.dcvelocity.com/transportation/ocean/port-of-savannah-posts-record-november",
-   "title": "Port of Savannah posts record November",
-   "url": "https://www.dcvelocity.com/transportation/ocean/port-of-savannah-posts-record-november",
-   "source": "DC Velocity",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "Last month was the busiest November on record for the Port of Savannah in Georgia. The port handled 503,499 twenty-foot equivalent container units (TEUs), an increase of 13.6% compared to the previous year. So far this fiscal year, volumes are up 8.9% year over year,to 2,606,141 TEUs.",
-   "published": "2026-12-08T22:00:35+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/lytx-custom-camera-checks-fleets",
-   "title": "Lytx adds custom camera checks to fleet AI suite",
-   "url": "https://www.ttnews.com/articles/lytx-custom-camera-checks-fleets",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Tech"
-   ],
-   "excerpt": "Lytx announced a tool that lets fleets tell vehicle cameras what to look for using plain language, without waiting for the company to build a new detection model.",
-   "published": "2026-12-08T22:00:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588063",
-   "title": "Air cargo executive de Bruijn resurfaces at ATSG",
-   "url": "https://www.freightwaves.com/news/air-cargo-executive-de-bruijn-resurfaces-at-atsg",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "Kirsten de Bruijn, who presided over WestJet’s cargo division for three years before the company gave up on operating freighter aircraft, has been named chief commercial strategy officer at Amazon partner carrier and aircraft leasing company Air Transport Services Group.",
-   "published": "2026-12-08T21:35:44+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587769",
-   "title": "Transfix adds AI tool that turns emailed tenders into shipment drafts for brokers",
-   "url": "https://www.freightwaves.com/news/transfix-adds-ai-tool-that-turns-emailed-tenders-into-shipment-drafts-for-brokers",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tech",
-    "Ports/Rail"
-   ],
-   "excerpt": "Transfix has launched Smart Build, an artificial intelligence tool that converts incoming freight tenders into prefilled shipment drafts, aiming to reduce manual data entry for freight brokers. The New York-based freight tech company announced Tuesday, Dec.",
-   "published": "2026-12-08T21:08:05+00:00"
   }
  ]
 }
