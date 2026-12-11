@@ -1,4 +1,49 @@
 {
  "last_digest": "2026-12-11",
- "queue": []
+ "queue": [
+  {
+   "id": "https://www.freightwaves.com/?p=588335",
+   "title": "Global container volumes hit record 17.89M TEUs in October, up 5.5% for the year",
+   "url": "https://www.freightwaves.com/news/global-container-volumes-hit-record-17-89m-teus-in-october-up-5-5-for-the-year",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "Global container shipping set another monthly record in October 2026 as volumes reached 17.89 million TEUs, and are up 5.5% year to date. October was about 6% (almost 1 million TEUs) above the previous record month, August 2025, according to Container Trade Statistics.",
+   "published": "2026-12-11T15:30:27+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588342",
+   "title": "US-Mexico trade surges 33% to record $103.7B in October",
+   "url": "https://www.freightwaves.com/news/us-mexico-trade-surges-33-to-record-103-7b-in-october",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs",
+    "Ports/Rail"
+   ],
+   "excerpt": "Mexico ranked as the United States’ top trading partner in October, with two-way trade surging 32.8% year over year to a record $103.7 billion, driven by booming demand for computers, electronics and other technology-related products. Bilateral commerce increased by $25.6 billion compared with…",
+   "published": "2026-12-11T15:45:19+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588349",
+   "title": "Passport Global to acquire UK e-commerce shipper with parent company help",
+   "url": "https://www.freightwaves.com/news/passport-global-to-acquire-uk-e-commerce-shipper-with-parent-company-help",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "Israel-based cross-border e-commerce services platform Global-e Online Ltd. announced Thursday it has a deal in place to acquire Starlinks Global, based in the United Kingdom, and will place it under Passport Global, the California e-commerce logistics provider it acquired in July.",
+   "published": "2026-12-11T15:48:49+00:00"
+  }
+ ]
 }
