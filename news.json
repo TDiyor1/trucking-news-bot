@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-11T06:31:48+00:00",
+ "updated": "2026-12-11T13:33:54+00:00",
  "items": [
+  {
+   "id": "https://joc.com/article/ilwu-local-26-ratifies-new-la-lb-labor-contract-with-pma-6338738",
+   "title": "ILWU Local 26 ratifies new LA-LB labor contract with PMA",
+   "url": "https://joc.com/article/ilwu-local-26-ratifies-new-la-lb-labor-contract-with-pma-6338738",
+   "source": "JOC",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "The deal covers about 250 security workers, known as watchmen, who staff terminals that handle more than half of the cargo moving through the Southern California port complex.",
+   "published": "2026-12-11T13:03:14+00:00"
+  },
+  {
+   "id": "https://www.ccjdigital.com/16580454",
+   "title": "Pent-up demand drives Class 8 orders surge",
+   "url": "https://www.ccjdigital.com/economic-trends/article/16580454/class-8-truck-orders-jumped-240-in-november",
+   "source": "CCJ",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "FTR reported North American Class 8 net orders jumped 240% from October and 147% from a year earlier to 50,100 units. The firm said it’s the best monthly total since September 2022 and 71% above the 10-year average of 28,285 units. FTR September through November 2026 orders totaled 85,233 units, up…",
+   "published": "2026-12-11T11:39:37+00:00"
+  },
   {
    "id": "https://www.ccjdigital.com/16581095",
    "title": "Konexial seeks exemption for ELDs to automatically change duty status for ag haulers",
@@ -1135,36 +1164,6 @@
    ],
    "excerpt": "Transfix has launched Smart Build, an artificial intelligence tool that converts incoming freight tenders into prefilled shipment drafts, aiming to reduce manual data entry for freight brokers. The New York-based freight tech company announced Tuesday, Dec.",
    "published": "2026-12-08T21:08:05+00:00"
-  },
-  {
-   "id": "https://joc.com/article/heavier-truckload-freight-pushing-up-tonnage-at-us-ltl-carriers-6336583",
-   "title": "Heavier truckload freight pushing up tonnage at US LTL carriers",
-   "url": "https://joc.com/article/heavier-truckload-freight-pushing-up-tonnage-at-us-ltl-carriers-6336583",
-   "source": "JOC",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "A modal shift within trucking continued in November as truckload pricing rose and LTL carriers accepted heavier shipments.",
-   "published": "2026-12-08T20:27:14+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588028",
-   "title": "SONAR Pricing Power Index Rises to 79 as Rail Volume Surges",
-   "url": "https://www.freightwaves.com/news/sonar-pricing-power-index-rises-to-79-as-rail-volume-surges",
-   "source": "FreightWaves SONAR",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Ports/Rail"
-   ],
-   "excerpt": "Rail volume climbed to 37,058 loaded containers, its second-highest reading in its history and within 0.2% of the all-time daily high of 37,117 set on November 25. The spot-to-contract spread narrowed to near breakeven, and spot rates climbed to their highest level since early July.",
-   "published": "2026-12-08T19:51:27+00:00"
   }
  ]
 }
