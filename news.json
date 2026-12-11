@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-11T19:05:07+00:00",
+ "updated": "2026-12-11T19:35:09+00:00",
  "items": [
+  {
+   "id": "https://landline.media/?p=105160",
+   "title": "Another court sides with state in non-domiciled CDL dispute",
+   "url": "https://landline.media/another-court-sides-with-state-in-non-domiciled-cdl-dispute/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "The latest ruling represents another blow to FMCSA’s attempts to penalize states for how they issued non-domiciled CDLs.",
+   "published": "2026-12-11T19:30:26+00:00"
+  },
   {
    "id": "https://landline.media/?p=105155",
    "title": "Trial date set for trucker accused of stabbing at Wyoming rest area",
@@ -1148,21 +1162,6 @@
    ],
    "excerpt": "The FMCSA is moving toward a regulatory revamp on transaction records that must be released to motor carriers.",
    "published": "2026-12-09T16:45:00+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/senate-group-opposes-e15",
-   "title": "Senate group opposes E15 measure in threat to farm bill",
-   "url": "https://www.ttnews.com/articles/senate-group-opposes-e15",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "The lawmakers say that legislation that Congress has considered this year has not addressed their concerns that a separate biofuel mandate program is hiking costs for oil refineries.",
-   "published": "2026-12-09T16:32:47+00:00"
   }
  ]
 }
