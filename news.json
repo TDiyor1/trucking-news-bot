@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-11T18:02:28+00:00",
+ "updated": "2026-12-11T18:05:04+00:00",
  "items": [
+  {
+   "id": "https://landline.media/?p=105151",
+   "title": "Is AI rigging fuel prices?",
+   "url": "https://landline.media/is-ai-rigging-fuel-prices/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Diesel",
+    "Tech"
+   ],
+   "excerpt": "Two lawsuits claim AI software helped gas stations keep gas prices high. One of them pulls in truck stops and diesel.",
+   "published": "2026-12-11T18:04:42+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=105147",
+   "title": "Truck driver gets fired then reassigned after disability lawsuit",
+   "url": "https://landline.media/truck-driver-gets-fired-then-reassigned-after-disability-lawsuit/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "Medical issues forced a truck driver, who was later terminated, off the road. A disability discrimination lawsuit followed.",
+   "published": "2026-12-11T18:02:46+00:00"
+  },
   {
    "id": "https://landline.media/?p=105143",
    "title": "New Mexico looking for highway funding as fuel tax increase fails",
@@ -1137,38 +1164,6 @@
    ],
    "excerpt": "One of Market Express’ load planners asked a co-worker in the operations bullpen to plan his trucks while he went to lunch. In the past, this was a tall order, with each planner having to remember not only their drivers’ current loads and availability, but also their preferences.",
    "published": "2026-12-09T16:09:56+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16580797",
-   "title": "FMCSA pivots broker transparency push to cargo theft fight",
-   "url": "https://www.ccjdigital.com/regulations/safety-compliance/article/16580797/fmcsa-broker-transparency-rule-2026-cargo-theft-redefining-brokers",
-   "source": "CCJ",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation",
-    "Fraud"
-   ],
-   "excerpt": "The Federal Motor Carrier Safety Administration (FMCSA) has rewritten its broker transparency proposal, shifting focus toward combating surging cargo theft and freight fraud alongside disputes over carrier pay. A supplemental notice of proposed rulemaking, scheduled for publication in the Federal…",
-   "published": "2026-12-09T15:51:17+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588041",
-   "title": "Judge lets shipper pursue Trinity Logistics over $178K copper theft",
-   "url": "https://www.freightwaves.com/news/judge-lets-shipper-pursue-trinity-logistics-over-178k-copper-theft",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Fraud"
-   ],
-   "excerpt": "A Minnesota federal judge allowed a recycler to pursue two claims against Trinity Logistics over nearly $178,000 in stolen copper. The ruling leaves open whether the freight broker accepted legal responsibility as a carrier. JAZME, LLC, which does business as Alliance Recycling Group, hired Trinity…",
-   "published": "2026-12-09T15:05:30+00:00"
   }
  ]
 }
