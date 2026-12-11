@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-11T01:59:25+00:00",
+ "updated": "2026-12-11T06:31:48+00:00",
  "items": [
+  {
+   "id": "https://www.ccjdigital.com/16581095",
+   "title": "Konexial seeks exemption for ELDs to automatically change duty status for ag haulers",
+   "url": "https://www.ccjdigital.com/regulations/article/16581095/konexial-seeks-exemption-for-elds-to-automatically-change-duty-status-for-ag-haulers",
+   "source": "CCJ",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation",
+    "Tech"
+   ],
+   "excerpt": "Trucking news and briefs for Friday, Dec. 11, 2026: ELD provider petitions FMCSA for exemption to cover ag haulers ELD and telematics provider Konexial has applied for an exemption with the Federal Motor Carrier Safety Administration from certain technical specifications in the electronic logging…",
+   "published": "2026-12-11T06:11:00+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=588302",
    "title": "Nuclear verdict for TQL; says it was hit by double-brokering",
@@ -1150,21 +1165,6 @@
    ],
    "excerpt": "Rail volume climbed to 37,058 loaded containers, its second-highest reading in its history and within 0.2% of the all-time daily high of 37,117 set on November 25. The spot-to-contract spread narrowed to near breakeven, and spot rates climbed to their highest level since early July.",
    "published": "2026-12-08T19:51:27+00:00"
-  },
-  {
-   "id": "https://joc.com/article/strong-demand-helps-ecsa-us-freight-rates-climb-to-nearly-two-year-high-6336565",
-   "title": "Strong demand helps ECSA-US freight rates climb to nearly two-year high",
-   "url": "https://joc.com/article/strong-demand-helps-ecsa-us-freight-rates-climb-to-nearly-two-year-high-6336565",
-   "source": "JOC",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Rates",
-    "Regulation"
-   ],
-   "excerpt": "Business group Amcham Brasil said the value of Brazil’s exports to the US surged to $4.3 billion in October, the highest total for that month in 10 years and an 87% jump over the prior year.",
-   "published": "2026-12-08T19:45:13+00:00"
   }
  ]
 }
