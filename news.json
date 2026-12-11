@@ -1,6 +1,49 @@
 {
- "updated": "2026-12-11T19:35:09+00:00",
+ "updated": "2026-12-11T23:37:08+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=588371",
+   "title": "FMCSA loses again on withholding federal funding over non-domiciled dispute",
+   "url": "https://www.freightwaves.com/news/fmcsa-loses-again-on-withholding-over-non-domiciled-dispute",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "The Federal Motor Carrier Safety Administration (FMCSA), for the second time in four weeks, has seen one knock-on effect of its tighter regulations for non-domiciled CDLs overturned by an appellate court. Much as the Second Circuit Court of Appeals did last month in a case involving FMCSA’s…",
+   "published": "2026-12-11T21:15:02+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588369",
+   "title": "Union Pacific–Norfolk Southern merger: Regulator sets timeline for 54 condition requests",
+   "url": "https://www.freightwaves.com/news/union-pacific-norfolk-southern-merger-regulator-sets-timeline-for-54-condition-requests",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "The Surface Transportation Board announced Friday that it accepted for consideration the responsive applications filed in the proposed merger of Union Pacific (NYSE: UNP ) and Norfolk Southern (NYSE: NSC ). The responsive applications, which differ from comments, ask for specific conditions and…",
+   "published": "2026-12-11T21:03:12+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588364",
+   "title": "DHL discloses system hacked by outside party",
+   "url": "https://www.freightwaves.com/news/dhl-discloses-system-hacked-by-outside-party",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "Unauthorized parties hacked into two employee accounts, gaining access to low-critical data, DHL Group said Friday, adding that operations and services were not affected by the incident. The disclosure is the latest example of cyberattacks impacting the logistics industry amid a global…",
+   "published": "2026-12-11T19:31:06+00:00"
+  },
   {
    "id": "https://landline.media/?p=105160",
    "title": "Another court sides with state in non-domiciled CDL dispute",
@@ -97,6 +140,22 @@
    "tags": [],
    "excerpt": "After years of development and a few delays, next-generation engines are making their debut in 2027 . Not every original equipment manufacturer is taking part in this first round, but Cummins, Detroit, Volvo, Mack and International will all release compliant engines in the new year, along with…",
    "published": "2026-12-11T17:17:35+00:00"
+  },
+  {
+   "id": "https://www.logisticsmgmt.com/article/fed_rate_hike_raise_concerns_about_2027_freight_demand_and_logistics_costs",
+   "title": "Fed rate hike raises concerns about 2027 freight demand and logistics costs",
+   "url": "https://www.logisticsmgmt.com/article/fed_rate_hike_raise_concerns_about_2027_freight_demand_and_logistics_costs",
+   "source": "Logistics Management",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "With the Federal Reserve recently announcung that it raised the target rate, for the federal funds rate, which comes from its Federal Open Market Committee (FOMC) by 0.25%, to 4%-to-4.25%, it did not come as a surprise, given that it was largely expected.",
+   "published": "2026-12-11T16:46:00+00:00"
   },
   {
    "id": "https://www.truckingdive.com/news/hub-group-proposes-january-2027-roadmap-to-file-annual-results-amid-nasdaq/877066/",
@@ -1106,62 +1165,6 @@
    ],
    "excerpt": "Larsen played a big role in the BUILD America 250 Act as one of the bill’s two Democratic co-sponsors, joining Del. Eleanor Holmes Norton (D-D.C.).",
    "published": "2026-12-09T17:57:05+00:00"
-  },
-  {
-   "id": "https://www.supplychaindive.com/news/transpacific-ocean-rates-could-rebound-as-lunar-new-year-nears/876708/",
-   "title": "Transpacific ocean rates could rebound as Lunar New Year nears",
-   "url": "https://www.supplychaindive.com/news/transpacific-ocean-rates-could-rebound-as-lunar-new-year-nears/876708/",
-   "source": "Supply Chain Dive",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "Due to the holiday’s early start in 2027, shippers will have less time to build critical buffer stock, potentially leading to demand and rate increases.",
-   "published": "2026-12-09T17:19:56+00:00"
-  },
-  {
-   "id": "https://www.logisticsmgmt.com/article/qa_janelle_griffith_managing_director_global_logistics_practice_leader_at_marsh_risk",
-   "title": "Q&A: Janelle Griffith, Managing Director, Global Logistics Practice Leader, at Marsh Risk",
-   "url": "https://www.logisticsmgmt.com/article/qa_janelle_griffith_managing_director_global_logistics_practice_leader_at_marsh_risk",
-   "source": "Logistics Management",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "Nearly six months after the unanimous landmark Supreme Court decision, Montgomery v. Caribe Transport II, LLC, which addressed whether federal preemption under the Federal Aviation Administration Authorization Act (FAAAA) applies to negligent hiring claims involving motor carrier vehicle safety…",
-   "published": "2026-12-09T16:59:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588116",
-   "title": "Flatbed operator settles with EEOC over female hiring practices",
-   "url": "https://www.freightwaves.com/news/flatbed-operator-settles-with-eeoc-over-female-hiring-practices",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "A case against a trucking company with operations in Kentucky that goes back more than four years regarding the hiring of female applicants as flatbed truck drivers has come to an end with an out-of-court settlement. The Equal Employment Opportunity Commission and flatbed carrier Gypsum Express…",
-   "published": "2026-12-09T16:47:52+00:00"
-  },
-  {
-   "id": "https://www.truckingdive.com/news/proposed-freight-broker-transparency-rule-calls-for-5-business-day-disclosure/876804/",
-   "title": "Proposed broker transparency rule calls for 5-business-day disclosure",
-   "url": "https://www.truckingdive.com/news/proposed-freight-broker-transparency-rule-calls-for-5-business-day-disclosure/876804/",
-   "source": "Trucking Dive",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "The FMCSA is moving toward a regulatory revamp on transaction records that must be released to motor carriers.",
-   "published": "2026-12-09T16:45:00+00:00"
   }
  ]
 }
