@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-11T18:05:04+00:00",
+ "updated": "2026-12-11T18:35:06+00:00",
  "items": [
+  {
+   "id": "https://landline.media/?p=105155",
+   "title": "Trial date set for trucker accused of stabbing at Wyoming rest area",
+   "url": "https://landline.media/trial-date-set-for-trucker-accused-of-stabbing-at-wyoming-rest-area/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "A trucker is facing murder charges in connection with a stabbing at a Wyoming rest area. With a trial date set, here’s the latest in the case.",
+   "published": "2026-12-11T18:16:41+00:00"
+  },
   {
    "id": "https://landline.media/?p=105151",
    "title": "Is AI rigging fuel prices?",
@@ -1149,21 +1163,6 @@
    ],
    "excerpt": "The lawmakers say that legislation that Congress has considered this year has not addressed their concerns that a separate biofuel mandate program is hiking costs for oil refineries.",
    "published": "2026-12-09T16:32:47+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588109",
-   "title": "Carriers move planners’ tribal knowledge into AI software",
-   "url": "https://www.freightwaves.com/news/market-express-fraley-schilling-ai-load-planning",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Tech",
-    "Ports/Rail"
-   ],
-   "excerpt": "One of Market Express’ load planners asked a co-worker in the operations bullpen to plan his trucks while he went to lunch. In the past, this was a tall order, with each planner having to remember not only their drivers’ current loads and availability, but also their preferences.",
-   "published": "2026-12-09T16:09:56+00:00"
   }
  ]
 }
