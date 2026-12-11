@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-11T17:04:53+00:00",
+ "updated": "2026-12-11T17:35:03+00:00",
  "items": [
+  {
+   "id": "https://www.supplychaindive.com/news/bmw-to-pay-almost-24m-for-tariff-evasion-allegations/877092/",
+   "title": "BMW to pay almost $24M for tariff evasion allegations",
+   "url": "https://www.supplychaindive.com/news/bmw-to-pay-almost-24m-for-tariff-evasion-allegations/877092/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "The auto manufacturer allegedly skipped Section 301 duties by misidentifying the country of origin for roof rails used for its X7 SUV, according to the DOJ.",
+   "published": "2026-12-11T17:30:00+00:00"
+  },
+  {
+   "id": "https://www.ccjdigital.com/16581215",
+   "title": "Preparing fleet shops and technicians for EPA 2027 trucks",
+   "url": "https://www.ccjdigital.com/trucks/class-7-8/article/16581215/epa-2027-emissions-standards-fleet-maintenance-tech-prep-guide",
+   "source": "CCJ",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [],
+   "excerpt": "After years of development and a few delays, next-generation engines are making their debut in 2027 . Not every original equipment manufacturer is taking part in this first round, but Cummins, Detroit, Volvo, Mack and International will all release compliant engines in the new year, along with…",
+   "published": "2026-12-11T17:17:35+00:00"
+  },
   {
    "id": "https://www.truckingdive.com/news/hub-group-proposes-january-2027-roadmap-to-file-annual-results-amid-nasdaq/877066/",
    "title": "Hub Group proposes January 2027 roadmap to file annual results amid Nasdaq woes",
@@ -1142,36 +1169,6 @@
    ],
    "excerpt": "The Washington-based original equipment manufacturer currently employs the equivalent of 940 full-time jobs in Canada, with 624 of them based in Sainte-Thérèse.",
    "published": "2026-12-09T14:53:47+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/container-ship-vessel-glut",
-   "title": "Container shipping windfall year to give way to vessel glut",
-   "url": "https://www.ttnews.com/articles/container-ship-vessel-glut",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "The global container fleet is expected to expand 9.6% in 2027, more than double this year’s pace. That would outpace container demand.",
-   "published": "2026-12-09T14:52:09+00:00"
-  },
-  {
-   "id": "https://joc.com/article/interest-in-heavy-lift-transport-contributes-to-surge-in-us-flag-ma-activity-6337573",
-   "title": "Interest in heavy-lift transport contributes to surge in US-flag M&A activity",
-   "url": "https://joc.com/article/interest-in-heavy-lift-transport-contributes-to-surge-in-us-flag-ma-activity-6337573",
-   "source": "JOC",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Capacity",
-    "Ports/Rail"
-   ],
-   "excerpt": "Government policy shifts, favorable business conditions, infrastructure availability, and shipyard capacity are promoting a boom in inland fleets and logistics platforms deals, an M&A advisor told the Marine Money conference.",
-   "published": "2026-12-09T14:41:14+00:00"
   }
  ]
 }
