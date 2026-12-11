@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-11T16:04:56+00:00",
+ "updated": "2026-12-11T16:34:58+00:00",
  "items": [
+  {
+   "id": "https://www.truckingdive.com/news/hub-group-proposes-january-2027-roadmap-to-file-annual-results-amid-nasdaq/877066/",
+   "title": "Hub Group proposes January 2027 roadmap to file annual results amid Nasdaq woes",
+   "url": "https://www.truckingdive.com/news/hub-group-proposes-january-2027-roadmap-to-file-annual-results-amid-nasdaq/877066/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "The company noted it will not be able to meet a Dec. 31 deadline to file late quarterly results, per a regulatory filing.",
+   "published": "2026-12-11T16:04:00+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/house-passes-farm-bill",
+   "title": "U.S. House passes 5-year farm bill",
+   "url": "https://www.ttnews.com/articles/house-passes-farm-bill",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "The bill goes to the Senate, whose leaders are supportive of the measure but are also dealing with a time crunch and several competing priorities in the waning days of a GOP-controlled Congress.",
+   "published": "2026-12-11T15:59:08+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=588349",
    "title": "Passport Global to acquire UK e-commerce shipper with parent company help",
@@ -73,6 +102,20 @@
    ],
    "excerpt": "The American rail freight network is cooking. U.S. freight railroads posted a strong week to open December. Total rail traffic for the week ended Dec. 5 improved 7.7% from the same week a year ago, the Association of American Railroads said. Intermodal volume increased 10.7% year over year, while…",
    "published": "2026-12-11T14:53:11+00:00"
+  },
+  {
+   "id": "https://www.logisticsmgmt.com/article/u.s_rail_carload_and_intermodal_volumes_post_annual_gains_for_week_ending_december_5_reports_aar",
+   "title": "U.S. rail carload and intermodal volumes post annual gains, for week ending December 5, reports AAR",
+   "url": "https://www.logisticsmgmt.com/article/u.s_rail_carload_and_intermodal_volumes_post_annual_gains_for_week_ending_december_5_reports_aar",
+   "source": "Logistics Management",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "United States rail carload and intermodal volumes, for the week ending December 5, posted annual gains, according to data issued this week by the Association of American Railroads (AAR). Rail carloads, at 238,655, increased 3.9% annually, topping the week ending November 28, at 202,934 (with both…",
+   "published": "2026-12-11T14:47:00+00:00"
   },
   {
    "id": "https://www.freightwaves.com/?p=588314",
@@ -1129,50 +1172,6 @@
    ],
    "excerpt": "Government policy shifts, favorable business conditions, infrastructure availability, and shipyard capacity are promoting a boom in inland fleets and logistics platforms deals, an M&A advisor told the Marine Money conference.",
    "published": "2026-12-09T14:41:14+00:00"
-  },
-  {
-   "id": "https://www.supplychaindive.com/news/cbps-looming-import-rule-change-sparks-concern-among-supply-chain-stakehol/876706/",
-   "title": "CBP’s looming import rule change sparks concern among supply chain stakeholders",
-   "url": "https://www.supplychaindive.com/news/cbps-looming-import-rule-change-sparks-concern-among-supply-chain-stakehol/876706/",
-   "source": "Supply Chain Dive",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "Industry groups are urging the agency to delay the Jan. 5 implementation date for new restrictions on foreign importers.",
-   "published": "2026-12-09T14:38:51+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=587577",
-   "title": "THE CAPACITY PURGE",
-   "url": "https://www.freightwaves.com/news/the-capacity-purge",
-   "source": "FreightWaves SONAR",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Rates",
-    "Regulation",
-    "Capacity"
-   ],
-   "excerpt": "Which lanes lose trucks next? How federal enforcement is removing truckload capacity, how much has already left, and which regions face the tightest 2027 EXECUTIVE SUMMARY Federal enforcement is now the biggest force on truckload supply. The non-domiciled CDL rule, roadside English proficiency…",
-   "published": "2026-12-09T14:00:00+00:00"
-  },
-  {
-   "id": "https://www.freightcaviar.com/stories/diesel-prices-drop-dollar-2027-forecast",
-   "title": "🎣 Some Relief",
-   "url": "https://www.freightcaviar.com/stories/diesel-prices-drop-dollar-2027-forecast",
-   "source": "Freight Caviar",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Diesel"
-   ],
-   "excerpt": "Diesel falls $1 in five weeks, and EIA cuts its 2027 forecast by 37 cents.",
-   "published": "2026-12-09T13:55:00+00:00"
   }
  ]
 }
