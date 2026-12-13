@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-13T01:22:04+00:00",
+ "updated": "2026-12-13T01:33:26+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=588353",
+   "title": "Warehousing prices hit COVID-era highs as capacity shrinks",
+   "url": "https://www.freightwaves.com/news/warehousing-prices-hit-covid-era-highs-as-capacity-shrinks",
+   "source": "FreightWaves SONAR",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Rates",
+    "Capacity"
+   ],
+   "excerpt": "Chart of the Week: Logistics Managers’ Index – Warehouse Prices, Warehouse Capacity SONAR : LMI.WHPR, LMI.WHCP According to the Logistics Managers’ Index (LMI), warehousing prices are rising at COVID-era rates while warehouse capacity is shrinking sharply.",
+   "published": "2026-12-13T01:30:00+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=588371",
    "title": "FMCSA loses again on withholding federal funding over non-domiciled dispute",
@@ -1150,21 +1165,6 @@
    ],
    "excerpt": "Dwell for nearly 30% of import containers at Port of Los Angeles terminals was nine or more days as of Dec. 4, 2026, a sharp rise as traffic surges at the top U.S. import gateway. The port’s data showed 13,294 of 44,686 import boxes at 9+ days, or 29.7%, according to public data aggregated by…",
    "published": "2026-12-09T18:07:33+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/rick-larsen-house-committee",
-   "title": "Rick Larsen will chair the House T&I Committee in 2027",
-   "url": "https://www.ttnews.com/articles/rick-larsen-house-committee",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "Larsen played a big role in the BUILD America 250 Act as one of the bill’s two Democratic co-sponsors, joining Del. Eleanor Holmes Norton (D-D.C.).",
-   "published": "2026-12-09T17:57:05+00:00"
   }
  ]
 }
