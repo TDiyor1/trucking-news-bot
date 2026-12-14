@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-14T18:55:15+00:00",
+ "updated": "2026-12-14T19:25:20+00:00",
  "items": [
+  {
+   "id": "https://www.dat.com/blog/?p=27801",
+   "title": "Dry Van Report: Truckload capacity is still the story in the LMI",
+   "url": "https://www.dat.com/blog/dry-van-report-truckload-capacity-is-still-the-story-in-the-lmi-2",
+   "source": "DAT iQ",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Rates",
+    "Diesel",
+    "Capacity"
+   ],
+   "excerpt": "Dry van spot linehaul rates paid to carriers averaged $2.53 per mile last week, minus fuel, up 3.1%, or $0.08 per mile, from the week before. Rates climbed 34.5%, or $0.65 per mile, year over year and held 33.9%, or $0.64 per mile, above the nine-year seasonal average of $1.89 per mile, near the…",
+   "published": "2026-12-14T19:21:33+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=105171",
+   "title": "Major change to busy California truck route",
+   "url": "https://landline.media/major-change-to-busy-california-truck-route/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "Truck traffic makes up as much as 30% of traffic on one California highway. An ongoing project is altering those routes.",
+   "published": "2026-12-14T18:56:38+00:00"
+  },
   {
    "id": "https://landline.media/?p=105166",
    "title": "Double dose of driver training? Carrier seeks exemption",
@@ -1138,31 +1169,6 @@
    ],
    "excerpt": "The company’s five-year deal with tech firm Outrider is a step toward scaling autonomous yard operations.",
    "published": "2026-12-10T15:13:00+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16580991",
-   "title": "Heavy-duty truck parts inflation holds in November as manufacturer prices hit record high",
-   "url": "https://www.ccjdigital.com/maintenance/components/article/16580991/heavyduty-truck-parts-prices-november-2026-inflation-trends",
-   "source": "CCJ",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [],
-   "excerpt": "Overall price growth for U.S. heavy-duty truck parts held steady below 1% for the third consecutive month in November, even as manufacturer prices climbed to a new record high and distributor prices continued to fall, according to new marketplace data from FindItParts .",
-   "published": "2026-12-10T15:07:49+00:00"
-  },
-  {
-   "id": "https://www.truckingdive.com/news/werner-to-take-95m-hit-in-q4-related-to-2024-accident/876653/",
-   "title": "Werner to take $9.5M hit in Q4 related to 2024 accident",
-   "url": "https://www.truckingdive.com/news/werner-to-take-95m-hit-in-q4-related-to-2024-accident/876653/",
-   "source": "Trucking Dive",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "The company expects insurance costs to keep rising, but CFO Chris Wikoff says smaller brokers will feel more of the pressure.",
-   "published": "2026-12-10T15:04:00+00:00"
   }
  ]
 }
