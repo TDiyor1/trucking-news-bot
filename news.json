@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-14T22:33:56+00:00",
+ "updated": "2026-12-14T23:08:21+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=588400",
+   "title": "Deputies recover $4.2M in stolen rail cargo, sheriff links four arrested to Sinaloa Cartel",
+   "url": "https://www.freightwaves.com/news/deputies-recover-4-2m-in-stolen-rail-cargo-sheriff-links-four-arrested-to-sinaloa-cartel",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs",
+    "Fraud",
+    "Ports/Rail"
+   ],
+   "excerpt": "California investigators recovered stolen merchandise worth more than $4.2 million, the San Bernardino County Sheriff’s Department estimates. Deputies found the goods at a San Bernardino storage facility. Authorities arrested four people the department says have suspected ties to Mexico’s Sinaloa…",
+   "published": "2026-12-14T22:55:54+00:00"
+  },
   {
    "id": "https://www.ttnews.com/articles/trump-us-vietnam-trade-deal",
    "title": "Trump says U.S., Vietnam agree to trade deal",
@@ -1161,18 +1178,6 @@
    ],
    "excerpt": "A trucking owner faces up to 20 years in prison after pleading guilty to fraud charges. His con cost victims hundreds of thousands of dollars.",
    "published": "2026-12-10T19:12:38+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588215",
-   "title": "Factory reshoring push draws $64M to metals supplier Nox",
-   "url": "https://www.freightwaves.com/news/nox-metals-64m-series-a-khosla-reindustrialization",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [],
-   "excerpt": "Nox Metals, based in Ferndale, Michigan, announced a $64 million Series A on Monday. The round was led by Khosla Ventures, with Khosla partner Jon Chu joining its board. Nox is a supplier that cuts aluminum plate for U.S. aerospace, defense, and robotics manufacturers.",
-   "published": "2026-12-10T19:08:32+00:00"
   }
  ]
 }
