@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-14T16:55:01+00:00",
+ "updated": "2026-12-14T17:25:20+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=588477",
+   "title": "Carvana to buy Yellow Corp.’s largest terminal for $17M",
+   "url": "https://www.freightwaves.com/news/carvana-to-buy-yellow-corp-s-largest-terminal-for-17m",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Rates",
+    "Capacity"
+   ],
+   "excerpt": "Bankrupt Yellow Corp. is selling its Chicago Heights, Illinois, terminal to online car dealer Carvana for $17 million, according to a Friday court filing. Yellow was the nation’s third-largest less-than-truckload carrier, operating approximately 325 terminals when it closed in July 2023 .",
+   "published": "2026-12-14T16:59:03+00:00"
+  },
+  {
+   "id": "https://www.truckingdive.com/news/judges-side-with-california-over-funding-non-domiciled-cdl-dispute/877213/",
+   "title": "Judges side with California over funding, non-domiciled CDL dispute",
+   "url": "https://www.truckingdive.com/news/judges-side-with-california-over-funding-non-domiciled-cdl-dispute/877213/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "“California may resume issuing non-domiciled commercial licenses to foreign nationals,” a panel decision for the U.S. Court of Appeals for the D.C. circuit wrote.",
+   "published": "2026-12-14T16:55:00+00:00"
+  },
   {
    "id": "https://joc.com/article/thank-you-farewell-and-some-words-of-warning-for-the-intermodal-market-6339633",
    "title": "Thank you, farewell — and some words of warning for the intermodal market",
@@ -74,6 +103,21 @@
    "published": "2026-12-14T14:54:50+00:00"
   },
   {
+   "id": "https://www.logisticsmgmt.com/article/highway_bill_gets_extended_into_democrat_controlled_congress_for_2027",
+   "title": "Highway bill gets extended into Democrat-controlled Congress for 2027",
+   "url": "https://www.logisticsmgmt.com/article/highway_bill_gets_extended_into_democrat_controlled_congress_for_2027",
+   "source": "Logistics Management",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "The most important spending bill affecting highways, bridges and transit will be in the hands of the new Democrat-controlled Congress, effective in January The old Republican-controlled Congress, ignoring a deadline to work out a $580 billion highway bill optimistically labeled the “BUILD America…",
+   "published": "2026-12-14T14:52:00+00:00"
+  },
+  {
    "id": "https://www.freightwaves.com/?p=588421",
    "title": "US shut out of Panama Canal’s $2.6B container terminals plan",
    "url": "https://www.freightwaves.com/news/us-shut-out-of-panama-canals-2-6b-terminals-plan",
@@ -86,6 +130,22 @@
    ],
    "excerpt": "The Panama Canal Authority (ACP) has cleared three companies to compete for concessions to build and run two container transshipment terminals. The terminals are planned at Corozal on the Pacific side of the canal and Telfers Island on the Atlantic side.",
    "published": "2026-12-14T14:43:23+00:00"
+  },
+  {
+   "id": "https://www.logisticsmgmt.com/article/reveel_analysis_points_to_ups_and_fedex_surcharges_pushing_rates_over_5.9",
+   "title": "Reveel analysis points to UPS and FedEx surcharges pushing rates over 5.9%",
+   "url": "https://www.logisticsmgmt.com/article/reveel_analysis_points_to_ups_and_fedex_surcharges_pushing_rates_over_5.9",
+   "source": "Logistics Management",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "American companies may see their parcel rates rise by more than 5.9% next year, as parcel bellwethers UPS and FedEx are set to raise fees for home deliveries and also make shifts in how they charge for some packages, according to the recently-release annual rate guide from parcel shipping software…",
+   "published": "2026-12-14T14:35:00+00:00"
   },
   {
    "id": "https://www.freightcaviar.com/stories/broker-transparency-comments-5-percent-cap",
@@ -1107,69 +1167,6 @@
    ],
    "excerpt": "It is going to be back to the comment window on the issue of broker transparency, as the latest proposal on the issue from the Federal Motor Carrier Safety Administration (FMCSA) is seeking a new round of input on changes that in some instances would be extremely significant.",
    "published": "2026-12-09T23:41:47+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588158",
-   "title": "Surprise surcharges hit 77% of small international shippers, Ship4wd finds",
-   "url": "https://www.freightwaves.com/news/ship4wd-survey-surprise-shipping-surcharges",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "Nearly 1 in 5 small and midsize U.S. businesses that ship internationally are frequently billed shipping fees they didn’t expect, according to a survey freight forwarder Ship4wd released Tuesday . Another 51.6% said it happens occasionally. In all, 77.4% of the 500 businesses surveyed had been hit…",
-   "published": "2026-12-09T22:37:27+00:00"
-  },
-  {
-   "id": "https://www.truckingdive.com/news/fed-raises-main-rate-by-quarter-point-seeking-to-curb-rising-inflation/876894/",
-   "title": "Fed raises main rate by quarter point, seeking to curb rising inflation",
-   "url": "https://www.truckingdive.com/news/fed-raises-main-rate-by-quarter-point-seeking-to-curb-rising-inflation/876894/",
-   "source": "Trucking Dive",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "Robust economic growth and labor market stability supported the shift to a range from 4% to 4.25%.",
-   "published": "2026-12-09T22:01:00+00:00"
-  },
-  {
-   "id": "https://www.logisticsmgmt.com/article/fed_raises_interest_rates_by_0.25_as_inflation_concerns_persist",
-   "title": "Fed raises interest rates by 0.25% as inflation concerns persist",
-   "url": "https://www.logisticsmgmt.com/article/fed_raises_interest_rates_by_0.25_as_inflation_concerns_persist",
-   "source": "Logistics Management",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "As was widely expected, the Federal Reserve announced today that the target rate, for the federal funds rate, which comes from its Federal Open Market Committee (FOMC), was increased by 0.25%, to 4%-to-4.25%. The FOMC approved the increase by a 12-0 vote.",
-   "published": "2026-12-09T21:37:00+00:00"
-  },
-  {
-   "id": "https://www.dcvelocity.com/transportation/regulation-government/fmcsa-proposes-new-rule-to-strengthen-broker-recordkeeping-requirements",
-   "title": "FMCSA proposes new rule to strengthen broker recordkeeping requirements",
-   "url": "https://www.dcvelocity.com/transportation/regulation-government/fmcsa-proposes-new-rule-to-strengthen-broker-recordkeeping-requirements",
-   "source": "DC Velocity",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation",
-    "Fraud"
-   ],
-   "excerpt": "The U.S. Department of Transportation’s Federal Motor Carrier Safety Administration (FMCSA) today announced a proposed new rule that would require freight brokers to keep clearer records of charges carriers can incur during shipments. It also proposes new chain-of-custody recording requirements to…",
-   "published": "2026-12-09T21:18:58+00:00"
   }
  ]
 }
