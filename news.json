@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:08:21+00:00",
+ "updated": "2026-12-14T23:26:52+00:00",
  "items": [
   {
    "id": "https://www.freightwaves.com/?p=588400",
@@ -575,6 +575,20 @@
    "tags": [],
    "excerpt": "Optym’s newest linehaul product took a Kentucky shipment bound for the Northeast and routed it south to Knoxville, Tennessee, early in its rollout at Estes Express Lines. Estes is running the software at a few terminals to see what it comes up with. “In my brain, very much the wrong direction,”…",
    "published": "2026-12-14T12:30:00+00:00"
+  },
+  {
+   "id": "https://www.supplychaindive.com/news/house-passes-bill-to-map-critical-supply-chain-risks/877044/",
+   "title": "House passes bill to map critical supply chain risks",
+   "url": "https://www.supplychaindive.com/news/house-passes-bill-to-map-critical-supply-chain-risks/877044/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "The legislation would establish a working group to identify gaps and vulnerabilities in the networks of essential industries if signed by the president.",
+   "published": "2026-12-14T12:18:00+00:00"
   },
   {
    "id": "https://www.freightwaves.com/?p=588392",
@@ -1163,21 +1177,6 @@
    ],
    "excerpt": "Carriers hauling produce had a busier week and a better-paid one than a year ago, but the gains weren’t evenly spread. Volume bounced back 21% week over week after a Thanksgiving week that saw almost no loads move on the holiday itself. It’s still 4% below last year, which means rates are doing the…",
    "published": "2026-12-10T19:14:50+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105133",
-   "title": "Trucking owner’s fraud scheme doesn’t pass the check",
-   "url": "https://landline.media/trucking-owners-fraud-scheme-doesnt-pass-the-check/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Fraud"
-   ],
-   "excerpt": "A trucking owner faces up to 20 years in prison after pleading guilty to fraud charges. His con cost victims hundreds of thousands of dollars.",
-   "published": "2026-12-10T19:12:38+00:00"
   }
  ]
 }
