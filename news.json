@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-14T17:55:13+00:00",
+ "updated": "2026-12-14T18:25:12+00:00",
  "items": [
+  {
+   "id": "https://www.ttnews.com/articles/congress-no-shutdown-2026",
+   "title": "Congress averts shutdown, extends transportation funding",
+   "url": "https://www.ttnews.com/articles/congress-no-shutdown-2026",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "The continuing resolution also extends funds authorized by the Highway Trust Fund, except for the mass transit account, until Sept. 30.",
+   "published": "2026-12-14T18:04:29+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/federal-efforts-cdl-fraud",
+   "title": "Federal efforts uncover CDL fraud, criminal networks",
+   "url": "https://www.ttnews.com/articles/federal-efforts-cdl-fraud",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation",
+    "Fraud"
+   ],
+   "excerpt": "Federal authorities are expanding investigations into CDL fraud, targeting unqualified drivers, fraudulent training schools and trucking companies evading enforcement.&nbsp;",
+   "published": "2026-12-14T17:30:00+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=588477",
    "title": "Carvana to buy Yellow Corp.’s largest terminal for $17M",
@@ -1135,38 +1165,6 @@
    ],
    "excerpt": "The latest Freight Distress Report includes six transportation and logistics companies across the U.S. filing for Chapter 11 bankruptcy, including a North Carolina food distributor reporting between $10 million and $50 million in liabilities. The filings, submitted between Dec.",
    "published": "2026-12-10T13:00:00+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16580932",
-   "title": "Trucking conditions improved in October",
-   "url": "https://www.ccjdigital.com/economic-trends/article/16580932/trucking-conditions-improved-in-october",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Rates",
-    "Diesel"
-   ],
-   "excerpt": "Trucking news and briefs for Thursday, Dec. 10, 2026: Trucking conditions rebounded in October after September slide Market conditions for motor carriers improved in October from September, according to FTR Transportation Intelligence. FTR’s Trucking Conditions Index for October recovered to 12.9…",
-   "published": "2026-12-10T06:07:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588162",
-   "title": "Broker transparency: FMCSA goals shift from rate disclosure to fraud",
-   "url": "https://www.freightwaves.com/news/broker-transparency-fmcsa-goals-shift-from-rate-disclosure-to-fraud",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Regulation",
-    "Fraud"
-   ],
-   "excerpt": "It is going to be back to the comment window on the issue of broker transparency, as the latest proposal on the issue from the Federal Motor Carrier Safety Administration (FMCSA) is seeking a new round of input on changes that in some instances would be extremely significant.",
-   "published": "2026-12-09T23:41:47+00:00"
   }
  ]
 }
