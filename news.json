@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-14T15:54:56+00:00",
+ "updated": "2026-12-14T16:25:01+00:00",
  "items": [
+  {
+   "id": "https://joc.com/article/thank-you-farewell-and-some-words-of-warning-for-the-intermodal-market-6339633",
+   "title": "Thank you, farewell — and some words of warning for the intermodal market",
+   "url": "https://joc.com/article/thank-you-farewell-and-some-words-of-warning-for-the-intermodal-market-6339633",
+   "source": "JOC",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "As Larry Gross ends his monthly column, he looks back on how the North American intermodal market has changed — and what challenges await.",
+   "published": "2026-12-14T16:02:14+00:00"
+  },
   {
    "id": "https://www.truckingdive.com/news/jj-snack-foods-tackles-rising-freight-costs-with-leaner-shipping/876566/",
    "title": "J&J Snack Foods tackles rising freight costs with leaner shipping",
@@ -1156,20 +1170,6 @@
    ],
    "excerpt": "The U.S. Department of Transportation’s Federal Motor Carrier Safety Administration (FMCSA) today announced a proposed new rule that would require freight brokers to keep clearer records of charges carriers can incur during shipments. It also proposes new chain-of-custody recording requirements to…",
    "published": "2026-12-09T21:18:58+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588155",
-   "title": "LA-Long Beach port security workers vote Thursday on union contract that averted strike",
-   "url": "https://www.freightwaves.com/news/la-long-beach-port-security-workers-vote-thursday-on-union-contract-that-averted-strike",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "About 250 port security workers at the Ports of Los Angeles and Long Beach vote Thursday on whether to ratify a tentative contract. The agreement ended a standoff between employers of the Pacific Maritime Association and members of International Longshore and Warehouse Union (ILWU) Local 26 that…",
-   "published": "2026-12-09T21:15:59+00:00"
   }
  ]
 }
