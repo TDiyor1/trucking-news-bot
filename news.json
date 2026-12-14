@@ -1,6 +1,123 @@
 {
- "updated": "2026-12-14T20:25:29+00:00",
+ "updated": "2026-12-14T22:04:05+00:00",
  "items": [
+  {
+   "id": "https://www.ttnews.com/articles/trump-us-vietnam-trade-deal",
+   "title": "Trump says U.S., Vietnam agree to trade deal",
+   "url": "https://www.ttnews.com/articles/trump-us-vietnam-trade-deal",
+   "source": "Transport Topics",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "President Donald Trump said the U.S. reached a trade deal with Vietnam that eliminates duties on almost all American exports.",
+   "published": "2026-12-14T21:50:00+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/china-xi-us-trump-tariffs",
+   "title": "China's Xi rebukes protectionism after Trump praises tariffs",
+   "url": "https://www.ttnews.com/articles/china-xi-us-trump-tariffs",
+   "source": "Transport Topics",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "It didn’t take long for one of the global economy’s biggest fights to spill over onto the public stage at the Group of 20 summit.",
+   "published": "2026-12-14T21:30:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588574",
+   "title": "Boeing wins tentative 777-8 order from Uzbekistan’s My Freighter",
+   "url": "https://www.freightwaves.com/news/boeing-wins-tentative-777-8-order-from-uzbekistans-my-freighter",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "My Freighter, a startup cargo airline based in Tashkent, Uzbekistan, said Monday it has signed a non-binding letter of intent to purchase five Boeing 777-8 next generation to expand its international route network and cargo capabilities. My Freighter currently operates a fleet of 10 Boeing 767-300…",
+   "published": "2026-12-14T21:10:18+00:00"
+  },
+  {
+   "id": "https://joc.com/article/west-coast-operational-woes-make-their-way-to-chicago-market-6339786",
+   "title": "West Coast operational woes make their way to Chicago market",
+   "url": "https://joc.com/article/west-coast-operational-woes-make-their-way-to-chicago-market-6339786",
+   "source": "JOC",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "Truck drivers say they are concerned about delays in getting ocean boxes from BNSF and Union Pacific in Chicago, which is tied in large part to high rail dwell times in Southern California ports.",
+   "published": "2026-12-14T20:54:14+00:00"
+  },
+  {
+   "id": "https://www.ccjdigital.com/16581412",
+   "title": "Transportation and logistics companies report cost savings using AI",
+   "url": "https://www.ccjdigital.com/technology/artificial-intelligence/article/16581412/fleet-ai-solutions-save-time-cut-operating-costs",
+   "source": "CCJ",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "Artificial intelligence has reduced costs for 68% of transportation and logistics (T&L) organizations—the highest among the industries in Motive’s 2027 Fleet and Physical Operations Outlook, which also included oil and gas, construction, and food and bev.",
+   "published": "2026-12-14T20:35:42+00:00"
+  },
+  {
+   "id": "https://www.dcvelocity.com/transportation/trucking/parcel-postal-carriers/report-shippers-will-pay-more-than-the-5-9-rate-increase-posted-by-fedex-ups-dhl-and-usps",
+   "title": "Report: shippers will pay more than the 5.9% rate increase posted by FedEx, UPS, DHL, and USPS",
+   "url": "https://www.dcvelocity.com/transportation/trucking/parcel-postal-carriers/report-shippers-will-pay-more-than-the-5-9-rate-increase-posted-by-fedex-ups-dhl-and-usps",
+   "source": "DC Velocity",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "U.S. businesses will see increased shipping costs in 2027 as parcel carriers seek their profits more through surcharges than traditional annual general rate increases (GRIs), according to a report from Reveel, which offers a carrier network management platform.",
+   "published": "2026-12-14T20:26:31+00:00"
+  },
+  {
+   "id": "https://www.dcvelocity.com/transportation/ocean/report-details-hurdles-to-building-battery-powered-containerships",
+   "title": "Report details hurdles to building battery-powered containerships",
+   "url": "https://www.dcvelocity.com/transportation/ocean/report-details-hurdles-to-building-battery-powered-containerships",
+   "source": "DC Velocity",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "Battery-powered containerships will be set for greater adoption in the coming decades, with marine battery demand growing to exceed 26 GWh by 2047, ushering in a new era of clean maritime transportation, according to a report from IDTechEx. But to reach that point, the market for electric vessels…",
+   "published": "2026-12-14T20:22:44+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588517",
+   "title": "TL linehaul rates surge 12% in November as capacity tightens",
+   "url": "https://www.freightwaves.com/news/tl-linehaul-rates-surge-12-in-november-as-capacity-tightens",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Rates",
+    "Capacity"
+   ],
+   "excerpt": "Truckload linehaul rates surged again in November, “and the rate cycle shows no sign of ending soon,” according to a Monday report from Cass Information Systems. Cass’ TL linehaul index, which tracks rates excluding fuel and accessorial surcharges, jumped 11.8% year over year in the recent month,…",
+   "published": "2026-12-14T20:21:24+00:00"
+  },
   {
    "id": "https://www.dcvelocity.com/transportation/maritime-ocean/ports/moodys-raises-2027-ports-outlook-to-stable-from-negative",
    "title": "Moody’s raises 2027 ports outlook to “stable” from “negative”",
@@ -1056,121 +1173,6 @@
    "tags": [],
    "excerpt": "Nox Metals, based in Ferndale, Michigan, announced a $64 million Series A on Monday. The round was led by Khosla Ventures, with Khosla partner Jon Chu joining its board. Nox is a supplier that cuts aluminum plate for U.S. aerospace, defense, and robotics manufacturers.",
    "published": "2026-12-10T19:08:32+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16581057",
-   "title": "Eaton Cummins expanding AMT portfolio, engine pairings in 2027",
-   "url": "https://www.ccjdigital.com/trucks/class-7-8/article/16581057/endurant-hd-v-hits-110000lb-gcwr-adds-cummins-x15-dd13-pairings",
-   "source": "CCJ",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [],
-   "excerpt": "Eaton Cummins Automated Transmission Technologies announced plans Thursday to expand engine integrations, transmission capabilities and application coverage across its automated transmission portfolio beginning in 2027. The updates are designed to give commercial vehicle manufacturers and fleets…",
-   "published": "2026-12-10T19:01:29+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16581051",
-   "title": "Delo revamps diesel engine oil lineup ahead of 2027 transition",
-   "url": "https://www.ccjdigital.com/maintenance/oils-lubricants/article/16581051/chevron-updates-delo-engine-oils-for-2027",
-   "source": "CCJ",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Diesel",
-    "Regulation"
-   ],
-   "excerpt": "Chevron Lubricants has refreshed its lineup of its Delo heavy-duty engine oils to align with upcoming industry standards and 2027 emissions regulations, the company announced Thursday. The updated portfolio, which includes Delo 200, Delo 400, Delo 600 and Delo 800, is formulated to meet the new API…",
-   "published": "2026-12-10T18:49:20+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/duie-pyle-maryland-terminal",
-   "title": "A. Duie Pyle opens Maryland LTL terminal in latest expansion",
-   "url": "https://www.ttnews.com/articles/duie-pyle-maryland-terminal",
-   "source": "Transport Topics",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "The facility, located along the Interstate 95 corridor between Baltimore and Philadelphia, is intended to strengthen connections with the Northeast and Ohio.",
-   "published": "2026-12-10T18:48:59+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588231",
-   "title": "Amazon testing last-mile delivery robots in Texas",
-   "url": "https://www.freightwaves.com/news/amazon-testing-last-mile-delivery-robots-in-texas",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "Amazon is conducting small-scale trials of wheeled-legged delivery robots that can support persons making doorstep parcel dropoffs of e-commerce orders. The retail and logistics giant said in a blog post on Monday that it is conducting pilot tests of the technology in Austin, Texas, in partnership…",
-   "published": "2026-12-10T18:44:48+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588214",
-   "title": "East Coast Warehouse & Distribution grows to 14 locations, adds 5M SF after acquiring trucker P. Judge, port warehouser",
-   "url": "https://www.freightwaves.com/news/east-coast-warehouse-distribution-grows-to-14-locations-adds-5m-sf-after-acquiring-trucker-p-judge-port-warehouser",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "East Coast Warehouse & Distribution, a temperature-controlled third-party logistics (3PL) provider , has acquired assets of P. Judge & Sons Trucking and Port Elizabeth Terminal & Warehouse. Financial terms were not disclosed. Judge was founded in 1924 as a trucking operation in Brooklyn, N.Y., and…",
-   "published": "2026-12-10T18:42:22+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105128",
-   "title": "Roadside rest or risky stop? Study analyzes truck parking on highway ramps",
-   "url": "https://landline.media/roadside-rest-or-risky-stop-study-analyzes-truck-parking-on-highway-ramps/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "Truck parking often extends to highway ramps. A study examined what forces trucks to stop in less than ideal locations.",
-   "published": "2026-12-10T17:49:58+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105124",
-   "title": "Truckers are losing the left lane. Will roads get safer?",
-   "url": "https://landline.media/truckers-are-losing-the-left-lane-will-roads-get-safer/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "States are tightening left-lane rules for trucks. See what’s changing in states – and why OOIDA is pushing back.",
-   "published": "2026-12-10T17:45:15+00:00"
-  },
-  {
-   "id": "https://www.logisticsmgmt.com/article/fmcsas_broker_transparency_proposal_draws_mixed_reactions_from_trucking_industry",
-   "title": "FMCSA’s broker transparency proposal draws mixed reactions from trucking industry",
-   "url": "https://www.logisticsmgmt.com/article/fmcsas_broker_transparency_proposal_draws_mixed_reactions_from_trucking_industry",
-   "source": "Logistics Management",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation",
-    "Fraud"
-   ],
-   "excerpt": "With a focus on protecting truck drivers and trucking companies from hidden fees, financial losses, and freight fraud, the Department of Transportation’s Federal Motor Carrier Safety Administration (FMCSA) issued a Supplemental Notice of Proposed Rulemaking (SNPRM) yesterday on Transparency in…",
-   "published": "2026-12-10T17:07:00+00:00"
   }
  ]
 }
