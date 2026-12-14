@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-14T19:25:20+00:00",
+ "updated": "2026-12-14T19:55:18+00:00",
  "items": [
+  {
+   "id": "https://www.dat.com/blog/?p=27806",
+   "title": "Flatbed Report: Factory orders are climbing while plants wait on inputs",
+   "url": "https://www.dat.com/blog/flatbed-report-factory-orders-are-climbing-while-plants-wait-on-inputs",
+   "source": "DAT iQ",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Rates",
+    "Diesel"
+   ],
+   "excerpt": "Flatbed spot linehaul rates paid to carriers averaged $2.73 per mile last week, minus fuel, up 1.5%, or $0.04 per mile, from the week before. Rates climbed 32.2%, or $0.66 per mile, year over year and held 32.0%, or $0.66 per mile, above the nine-year seasonal average of $2.07 per mile, near the…",
+   "published": "2026-12-14T19:47:35+00:00"
+  },
   {
    "id": "https://www.dat.com/blog/?p=27801",
    "title": "Dry Van Report: Truckload capacity is still the story in the LMI",
@@ -1155,20 +1171,6 @@
    ],
    "excerpt": "Amazon would be allowed to keep using its network of small delivery businesses under revised legislation that removes a requirement for the company to hire thousands of drivers directly.",
    "published": "2026-12-10T15:23:43+00:00"
-  },
-  {
-   "id": "https://www.truckingdive.com/news/ymx-logistics-targets-q1-2027-for-driverless-yard-spotting/876776/",
-   "title": "YMX Logistics targets Q1 2027 for driverless yard spotting",
-   "url": "https://www.truckingdive.com/news/ymx-logistics-targets-q1-2027-for-driverless-yard-spotting/876776/",
-   "source": "Trucking Dive",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Tech"
-   ],
-   "excerpt": "The company’s five-year deal with tech firm Outrider is a step toward scaling autonomous yard operations.",
-   "published": "2026-12-10T15:13:00+00:00"
   }
  ]
 }
