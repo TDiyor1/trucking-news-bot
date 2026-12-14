@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-14T18:25:12+00:00",
+ "updated": "2026-12-14T18:55:15+00:00",
  "items": [
+  {
+   "id": "https://landline.media/?p=105166",
+   "title": "Double dose of driver training? Carrier seeks exemption",
+   "url": "https://landline.media/double-dose-of-driver-training-carrier-seeks-exemption/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "Would allowing commercial learner’s permit holders to train with double trailers be dangerous or a step forward? A carrier seeks an exemption.",
+   "published": "2026-12-14T18:54:44+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588502",
+   "title": "Customs brokers ask court to pause US crackdown on foreign importers",
+   "url": "https://www.freightwaves.com/news/customs-brokers-ask-court-to-pause-us-crackdown-on-foreign-importers",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "Growing opposition from business groups toward new Trump administration rules that change the basic definition of who qualifies to be a U.S. importer come with warnings of severe supply chain disruptions, with trade professionals saying insufficient time was given to comply with the looming…",
+   "published": "2026-12-14T18:42:09+00:00"
+  },
   {
    "id": "https://www.ttnews.com/articles/congress-no-shutdown-2026",
    "title": "Congress averts shutdown, extends transportation funding",
@@ -1136,35 +1163,6 @@
    "tags": [],
    "excerpt": "The company expects insurance costs to keep rising, but CFO Chris Wikoff says smaller brokers will feel more of the pressure.",
    "published": "2026-12-10T15:04:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588184",
-   "title": "Retailers raise cargo import forecast, December to be busiest on record",
-   "url": "https://www.freightwaves.com/news/retailers-raise-cargo-import-forecast-december-to-be-busiest-on-record",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Tariffs",
-    "Ports/Rail"
-   ],
-   "excerpt": "The National Retail Federation (NRF) has revised its import forecast upward , and into record territory. The retail trade group’s Global Port Tracker now projects that high consumer demand and frontloading ahead of proposed new tariffs by the Trump administration will keep cargo volumes strong at…",
-   "published": "2026-12-10T14:43:42+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588165",
-   "title": "Six transportation firms file for bankruptcy as year-end nears",
-   "url": "https://www.freightwaves.com/news/six-transportation-firms-file-for-bankruptcy-as-year-end-nears",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Capacity"
-   ],
-   "excerpt": "The latest Freight Distress Report includes six transportation and logistics companies across the U.S. filing for Chapter 11 bankruptcy, including a North Carolina food distributor reporting between $10 million and $50 million in liabilities. The filings, submitted between Dec.",
-   "published": "2026-12-10T13:00:00+00:00"
   }
  ]
 }
