@@ -1,6 +1,181 @@
 {
- "updated": "2026-12-14T05:38:29+00:00",
+ "updated": "2026-12-14T15:25:20+00:00",
  "items": [
+  {
+   "id": "https://www.truckingdive.com/news/jj-snack-foods-tackles-rising-freight-costs-with-leaner-shipping/876566/",
+   "title": "J&J Snack Foods tackles rising freight costs with leaner shipping",
+   "url": "https://www.truckingdive.com/news/jj-snack-foods-tackles-rising-freight-costs-with-leaner-shipping/876566/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "The snack maker has reconfigured pallet sizes to reduce truck counts, moved a small quantity of product to rail and reduced haul distance.",
+   "published": "2026-12-14T15:24:00+00:00"
+  },
+  {
+   "id": "https://www.dcvelocity.com/logistics/inventory/inventory-tops-supply-chain-concerns-in-2026-earnings-calls",
+   "title": "Inventory tops supply chain concerns in 2026 earnings calls",
+   "url": "https://www.dcvelocity.com/logistics/inventory/inventory-tops-supply-chain-concerns-in-2026-earnings-calls",
+   "source": "DC Velocity",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "Researchers at Cleo, a supply chain orchestration software company, have a theory: One of the best ways to identify what supply chain trends and issues are top of mind at major companies is to listen in on their earnings calls. What did the company learn after analyzing 286 earnings calls from…",
+   "published": "2026-12-14T15:04:03+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/mexican-class-8-november-2026",
+   "title": "Mexican heavy-duty truck exports to U.S. continue to rise",
+   "url": "https://www.ttnews.com/articles/mexican-class-8-november-2026",
+   "source": "Transport Topics",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "Freightliner, International and Kenworth exported 12,330 trucks built in Mexico in November, an increase of 19% compared with 10,367 trucks last year.",
+   "published": "2026-12-14T14:57:09+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588420",
+   "title": "Airline cargo agent AGI to pay $1.8M for wage theft, OSHA violations",
+   "url": "https://www.freightwaves.com/news/airline-cargo-agent-agi-to-pay-1-8m-for-wage-theft-osha-violations",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "Alliance Ground International, a major airport services and cargo handling agent for airlines, faces more than $1.8 million in penalties and judgments after being sanctioned by state and federal regulators for wage and safety violations. The Miami-based company has agreed to pay $1.6 million in…",
+   "published": "2026-12-14T14:54:50+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588421",
+   "title": "US shut out of Panama Canal’s $2.6B container terminals plan",
+   "url": "https://www.freightwaves.com/news/us-shut-out-of-panama-canals-2-6b-terminals-plan",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "The Panama Canal Authority (ACP) has cleared three companies to compete for concessions to build and run two container transshipment terminals. The terminals are planned at Corozal on the Pacific side of the canal and Telfers Island on the Atlantic side.",
+   "published": "2026-12-14T14:43:23+00:00"
+  },
+  {
+   "id": "https://www.freightcaviar.com/stories/broker-transparency-comments-5-percent-cap",
+   "title": "🎣 Cap Brokers at 5%",
+   "url": "https://www.freightcaviar.com/stories/broker-transparency-comments-5-percent-cap",
+   "source": "Freight Caviar",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "We read the latest comments on FMCSA’s broker transparency proposal. Some were too funny to keep to ourselves.",
+   "published": "2026-12-14T13:55:00+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/holiday-delivery-costs-rise",
+   "title": "Holiday delivery costs rise in part due to fuel prices",
+   "url": "https://www.ttnews.com/articles/holiday-delivery-costs-rise",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Diesel"
+   ],
+   "excerpt": "The elevated oil prices that made driving and flying more expensive for most of 2026 are affecting Santa’s sleigh.",
+   "published": "2026-12-14T13:54:57+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588411",
+   "title": "Lawmakers move to end Postal Service prohibition on shipping alcohol",
+   "url": "https://www.freightwaves.com/news/lawmakers-move-to-end-postal-service-prohibition-on-shipping-alcohol",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "Pacific Northwest lawmakers are trying again to end the Prohibition-era ban on the U.S. Postal Service shipping alcoholic beverages to consumers, saying the rule unfairly treats the agency differently than private carriers and deprives businesses of more transportation choices. Sen.",
+   "published": "2026-12-14T13:45:09+00:00"
+  },
+  {
+   "id": "https://theloadstar.com/?p=329958",
+   "title": "Box capacity injection next year will likely lead to more blanked sailings",
+   "url": "https://theloadstar.com/box-capacity-injection-next-year-will-likely-lead-to-more-blanked-sailings/",
+   "source": "The Loadstar",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Capacity",
+    "Ports/Rail"
+   ],
+   "excerpt": "With the containership orderbook at record highs and a slew of new deliveries set to enter service next year, shippers should expect 2027 to be pockmarked with blank sailings as carriers try to match capacity with demand. This is likely to be especially true on the Asia-Mediterranean and Asia-US…",
+   "published": "2026-12-14T13:14:48+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/oil-prices-4-month-low",
+   "title": "Oil prices near 4-month low as glut concerns outweigh Hormuz",
+   "url": "https://www.ttnews.com/articles/oil-prices-4-month-low",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Diesel"
+   ],
+   "excerpt": "Brent crude rose 0.7% to $85.34 a barrel. Supplies from the Persian Gulf have neared prewar levels, leading the region’s producers to lower their prices in a bid to retain market share.&nbsp;",
+   "published": "2026-12-14T13:08:35+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/warehouses-increase-throughput",
+   "title": "Perspective: How warehouses can do more without adding labor",
+   "url": "https://www.ttnews.com/articles/warehouses-increase-throughput",
+   "source": "Transport Topics",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Capacity",
+    "Tech"
+   ],
+   "excerpt": "In many warehouses, the biggest operational gains are coming from simpler improvements, not from automation or AI, writes Capacity's Sunada Chakravarthy.",
+   "published": "2026-12-14T13:00:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588396",
+   "title": "Estes tests Optym linehaul software that finds routes humans reject",
+   "url": "https://www.freightwaves.com/news/estes-tests-optym-linehaul-software",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "Optym’s newest linehaul product took a Kentucky shipment bound for the Northeast and routed it south to Knoxville, Tennessee, early in its rollout at Estes Express Lines. Estes is running the software at a few terminals to see what it comes up with. “In my brain, very much the wrong direction,”…",
+   "published": "2026-12-14T12:30:00+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=588392",
    "title": "Borderlands Mexico: Texas bridge pilot expansion hinges on cross-border freight growth",
@@ -995,178 +1170,6 @@
    ],
    "excerpt": "About 250 port security workers at the Ports of Los Angeles and Long Beach vote Thursday on whether to ratify a tentative contract. The agreement ended a standoff between employers of the Pacific Maritime Association and members of International Longshore and Warehouse Union (ILWU) Local 26 that…",
    "published": "2026-12-09T21:15:59+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16580896",
-   "title": "All in the family: Kevin Williams to succeed John Culp as Maverick Transportation CEO",
-   "url": "https://www.ccjdigital.com/ccj-top-250/article/16580896/kevin-williams-to-succeed-john-culp-as-maverick-transportation-ceo",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "Maverick Transportation ( CCJ Top 250 , No. 67) is ushering in a second generation of Williams family leadership, appointing Executive Vice President Kevin Williams to succeed John Culp as president and CEO on Jan. 1, 2027, the open-deck carrier announced Wednesday.",
-   "published": "2026-12-09T20:51:26+00:00"
-  },
-  {
-   "id": "https://joc.com/article/texas-cedar-port-terminal-gets-federal-approval-for-channel-dredging-6337722",
-   "title": "Texas’ Cedar Port terminal gets federal approval for channel dredging",
-   "url": "https://joc.com/article/texas-cedar-port-terminal-gets-federal-approval-for-channel-dredging-6337722",
-   "source": "JOC",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "Industrial developer TGS is looking to build a rival to the Port of Houston’s container terminals that would serve tenants of its logistics park.",
-   "published": "2026-12-09T19:57:14+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588138",
-   "title": "Logistics warehouse demand to surge in 2027 on power, automation needs",
-   "url": "https://www.freightwaves.com/news/logistics-warehouse-demand-to-surge-in-2027-on-power-automation-needs",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "Prologis Research said global logistics warehouse demand will hit its third-highest growth rate on record in 2027, with rents growing the fastest in heavily populated urban areas in the U.S. and Europe. The world’s largest industrial REIT also said that tenants are seeking custom spaces to…",
-   "published": "2026-12-09T19:51:22+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105114",
-   "title": "Trucking jobs bounce back, but the comeback is complicated",
-   "url": "https://landline.media/trucking-jobs-bounce-back-but-the-comeback-is-complicated/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "Trucking jobs are back above last year, and truck orders hit a record. So why aren't owner-operators celebrating? Here's the footnote.",
-   "published": "2026-12-09T19:20:08+00:00"
-  },
-  {
-   "id": "https://joc.com/article/us-retailers-upgrade-import-forecast-amid-peak-season-that-wont-stop-6337699",
-   "title": "US retailers upgrade import forecast amid peak season that 'won't stop'",
-   "url": "https://joc.com/article/us-retailers-upgrade-import-forecast-amid-peak-season-that-wont-stop-6337699",
-   "source": "JOC",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Tariffs",
-    "Ports/Rail"
-   ],
-   "excerpt": "October set a one-month record for containerized imports and December is poised to hit an all-time high for that month as consumer spending and frontloading drive a cargo surge, the National Retail Federation says.",
-   "published": "2026-12-09T19:18:14+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105110",
-   "title": "Trucker busted for hauling 194,000 pounds without permit",
-   "url": "https://landline.media/trucker-busted-for-hauling-194000-pounds-without-permit/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "Troopers in one state are watching trucks closely between Thanksgiving and Christmas. Two recent stops show what they are looking for.",
-   "published": "2026-12-09T19:18:09+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105105",
-   "title": "On thin ice: Colorado ramps up chain law enforcement",
-   "url": "https://landline.media/on-thin-ice-colorado-ramps-up-chain-law-enforcement/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "The first snowstorm of 2026 dishes out a reminder that some truckers may not know the chain laws. Here’s how to avoid a costly ticket this winter.",
-   "published": "2026-12-09T19:08:18+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105101",
-   "title": "Pennsylvania towing law targets bad tow bills and hidden fees",
-   "url": "https://landline.media/pennsylvania-towing-law-targets-bad-tow-bills-and-hidden-fees/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "Pennsylvania’s new towing law targets unfair fees and vehicle holds. See what truckers can demand and what towing companies could face.",
-   "published": "2026-12-09T19:06:16+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/federal-reserve-lifts-rate",
-   "title": "Federal Reserve lifts key interest rate by a quarter point",
-   "url": "https://www.ttnews.com/articles/federal-reserve-lifts-rate",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "The Fed &nbsp;voted unanimously to raise its rate a quarter-point to about 4.1%, a step the central bank takes to slow borrowing and spending, cool the economy, and bring down inflation.&nbsp;",
-   "published": "2026-12-09T19:02:08+00:00"
-  },
-  {
-   "id": "https://www.logisticsmgmt.com/article/tariff_concerns_and_record_holiday_shopping_extend_peak_season_activity_states_port_tracker",
-   "title": "Tariff concerns and record holiday shopping extend peak season activity, states Port Tracker",
-   "url": "https://www.logisticsmgmt.com/article/tariff_concerns_and_record_holiday_shopping_extend_peak_season_activity_states_port_tracker",
-   "source": "Logistics Management",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs",
-    "Ports/Rail"
-   ],
-   "excerpt": "While its previous editions indicated that a lengthy peak season may be nearing its, end, the new edition of the Global Port Tracker Report, which was issued today by the National Retail Federation and maritime consultancy Hackett Associates, stated that may not be the case That is due to a few…",
-   "published": "2026-12-09T18:49:00+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105093",
-   "title": "We have a broker transparency proposal. What’s in it? What’s not?",
-   "url": "https://landline.media/we-have-a-broker-transparency-proposal-whats-in-it-whats-not/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "After years of waiting, FMCSA has issued a plan to strengthen broker transparency regulations in trucking. Find out what’s in it and what’s not.",
-   "published": "2026-12-09T18:26:08+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588125",
-   "title": "FMCSA Proposes New Broker Transparency Rules Focused on Cargo Theft and Fraud",
-   "url": "https://www.freightwaves.com/news/fmcsa-proposes-new-broker-transparency-rules-focused-on-cargo-theft-and-fraud",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation",
-    "Fraud"
-   ],
-   "excerpt": "( The views expressed here are solely those of the author and do not necessarily represent the views of FreightWaves or its affiliates. ) The Federal Motor Carrier Safety Administration (FMCSA) is moving forward with updated rules aimed at making freight broker transactions more transparent.",
-   "published": "2026-12-09T18:12:56+00:00"
   }
  ]
 }
