@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T19:09:56+00:00",
+ "updated": "2026-12-15T19:39:58+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -16,6 +16,20 @@
    "published": "2026-12-21T05:00:00+00:00"
   },
   {
+   "id": "https://theloadstar.com/?p=330031",
+   "title": "Evidence from scaling agents at Anthropic",
+   "url": "https://theloadstar.com/evidence-from-scaling-agents-at-anthropic/",
+   "source": "The Loadstar",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "Anthropic: “What eight months of agents at work tells us about the future of AI in scientific research?” First off: “Agents now substantially outnumber employees at Anthropic. By October 2026, our most-used internal agent platform had about 43,000 agents running at any one time, compared with about…",
+   "published": "2026-12-15T19:27:06+00:00"
+  },
+  {
    "id": "https://landline.media/?p=105202",
    "title": "Are companies really on board with Colorado’s chain-up program?",
    "url": "https://landline.media/are-companies-really-on-board-with-colorados-chain-up-program/",
@@ -29,6 +43,20 @@
    ],
    "excerpt": "Reports indicate that Colorado’s chain-up program is struggling to gain traction with local companies. The state DOT says that isn’t the case.",
    "published": "2026-12-15T19:05:08+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588660",
+   "title": "Freight Company raises $20M for broker-free freight booking",
+   "url": "https://www.freightwaves.com/news/freight-company-raises-20m-seed-eclipse",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "Freight Company, a San Francisco startup that lets shippers contract directly with trucking companies, emerged from stealth Tuesday with $20 million in seed funding led by Eclipse. Khosla Ventures, Autotech, Avid Ventures, and Play Time Ventures also participated.",
+   "published": "2026-12-15T19:02:22+00:00"
   },
   {
    "id": "https://landline.media/?p=105198",
@@ -1143,35 +1171,6 @@
    "tags": [],
    "excerpt": "The company noted it will not be able to meet a Dec. 31 deadline to file late quarterly results, per a regulatory filing.",
    "published": "2026-12-11T16:04:00+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/house-passes-farm-bill",
-   "title": "U.S. House passes 5-year farm bill",
-   "url": "https://www.ttnews.com/articles/house-passes-farm-bill",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "The bill goes to the Senate, whose leaders are supportive of the measure but are also dealing with a time crunch and several competing priorities in the waning days of a GOP-controlled Congress.",
-   "published": "2026-12-11T15:59:08+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588349",
-   "title": "Passport Global to acquire UK e-commerce shipper with parent company help",
-   "url": "https://www.freightwaves.com/news/passport-global-to-acquire-uk-e-commerce-shipper-with-parent-company-help",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "Israel-based cross-border e-commerce services platform Global-e Online Ltd. announced Thursday it has a deal in place to acquire Starlinks Global, based in the United Kingdom, and will place it under Passport Global, the California e-commerce logistics provider it acquired in July.",
-   "published": "2026-12-11T15:48:49+00:00"
   }
  ]
 }
