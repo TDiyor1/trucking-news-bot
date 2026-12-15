@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-15T16:39:42+00:00",
+ "updated": "2026-12-15T17:02:06+00:00",
  "items": [
+  {
+   "id": "https://www.ttnews.com/articles/protect-your-business",
+   "title": "Protect your business",
+   "url": "https://www.ttnews.com/articles/protect-your-business",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
+   "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588646",
+   "title": "SONAR PPI Outlook Rises to 79 on Tightening Truckload Capacity",
+   "url": "https://www.freightwaves.com/news/sonar-ppi-outlook-rises-to-79-on-tightening-truckload-capacity",
+   "source": "FreightWaves SONAR",
+   "audience": [
+    "Broker"
+   ],
+   "tags": [
+    "Rates",
+    "Capacity"
+   ],
+   "excerpt": "Spot rates held at $3.78 a mile, within $0.02 of the all-time daily high of $3.80 set on July 5, while the rejection rate climbed to 14.18%—its highest since late September—and the spot-to-contract spread held firmly positive at $0.17 a mile in the weekly series.",
+   "published": "2026-12-15T16:40:55+00:00"
+  },
+  {
+   "id": "https://www.ccjdigital.com/16581561",
+   "title": "A new risk reality for fleets: 4 ways to protect your safety rating",
+   "url": "https://www.ccjdigital.com/business/growth-strategies/article/16581561/postmontgomery-compliance-how-custom-driver-apps-protect-csa-scores",
+   "source": "CCJ",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "In May 2026, the Supreme Court’s decision in Montgomery v. Caribe Transport II raised the stakes for carriers to maintain acceptable safety ratings. A slip-up could lead shippers and freight brokers to shun carriers with “Conditional” status in one of FMCSA’s seven BASIC assessment categories.",
+   "published": "2026-12-15T16:40:12+00:00"
+  },
   {
    "id": "https://www.ccjdigital.com/16581559",
    "title": "Making fuel economy part of your corporate culture",
@@ -1131,50 +1176,6 @@
    ],
    "excerpt": "Stellantis will retain ownership while the automaker, Canada, Ontario and the union seek partners and explore new uses for the site.&nbsp;",
    "published": "2026-12-11T13:46:59+00:00"
-  },
-  {
-   "id": "https://www.truckingdive.com/news/trucking-broker-groups-voice-issues-over-transaction-reg-proposal/876956/",
-   "title": "Trucking, broker groups voice issues over transaction reg proposal",
-   "url": "https://www.truckingdive.com/news/trucking-broker-groups-voice-issues-over-transaction-reg-proposal/876956/",
-   "source": "Trucking Dive",
-   "audience": [
-    "Broker"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "Small Business in Transportation Coalition Executive Director James Lamb said the potential rule change currently “has everything in it except what we asked for.”",
-   "published": "2026-12-11T13:36:00+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/oil-prices-investors-retreat",
-   "title": "Oil prices plummet as investors retreat from risk",
-   "url": "https://www.ttnews.com/articles/oil-prices-investors-retreat",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Diesel",
-    "Tech"
-   ],
-   "excerpt": "Brent crude fell&nbsp;5.4% to $85.28&nbsp;a barrel, the lowest intraday price since mid-August, with equities and other commodities earlier slumping on doubts around the AI boom.",
-   "published": "2026-12-11T13:20:55+00:00"
-  },
-  {
-   "id": "https://joc.com/article/ilwu-local-26-ratifies-new-la-lb-labor-contract-with-pma-6338738",
-   "title": "ILWU Local 26 ratifies new LA-LB labor contract with PMA",
-   "url": "https://joc.com/article/ilwu-local-26-ratifies-new-la-lb-labor-contract-with-pma-6338738",
-   "source": "JOC",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "The deal covers about 250 security workers, known as watchmen, who staff terminals that handle more than half of the cargo moving through the Southern California port complex.",
-   "published": "2026-12-11T13:03:14+00:00"
   }
  ]
 }
