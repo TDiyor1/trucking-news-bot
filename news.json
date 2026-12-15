@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:39:59+00:00",
+ "updated": "2026-12-15T19:09:56+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,21 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=105202",
+   "title": "Are companies really on board with Colorado’s chain-up program?",
+   "url": "https://landline.media/are-companies-really-on-board-with-colorados-chain-up-program/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "Reports indicate that Colorado’s chain-up program is struggling to gain traction with local companies. The state DOT says that isn’t the case.",
+   "published": "2026-12-15T19:05:08+00:00"
   },
   {
    "id": "https://landline.media/?p=105198",
@@ -1157,22 +1172,6 @@
    ],
    "excerpt": "Israel-based cross-border e-commerce services platform Global-e Online Ltd. announced Thursday it has a deal in place to acquire Starlinks Global, based in the United Kingdom, and will place it under Passport Global, the California e-commerce logistics provider it acquired in July.",
    "published": "2026-12-11T15:48:49+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588342",
-   "title": "US-Mexico trade surges 33% to record $103.7B in October",
-   "url": "https://www.freightwaves.com/news/us-mexico-trade-surges-33-to-record-103-7b-in-october",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs",
-    "Ports/Rail"
-   ],
-   "excerpt": "Mexico ranked as the United States’ top trading partner in October, with two-way trade surging 32.8% year over year to a record $103.7 billion, driven by booming demand for computers, electronics and other technology-related products. Bilateral commerce increased by $25.6 billion compared with…",
-   "published": "2026-12-11T15:45:19+00:00"
   }
  ]
 }
