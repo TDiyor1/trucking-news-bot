@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:09:56+00:00",
+ "updated": "2026-12-15T18:39:59+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,46 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=105198",
+   "title": "Who’s riding along? FMCSA considers requirement to curb human trafficking",
+   "url": "https://landline.media/whos-riding-along-fmcsa-considers-requirement-to-curb-human-trafficking/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "Will requiring a truck driver to carry a copy of the vehicle’s authorized passengers help prevent human trafficking?",
+   "published": "2026-12-15T18:38:22+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=105194",
+   "title": "No shortcuts to a CDL? Ohio bill targets testing rules",
+   "url": "https://landline.media/no-shortcuts-to-a-cdl-ohio-bill-targets-testing-rules/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "Ohio lawmakers want tougher truck driver rules. See how a bill targets testing, cheating, English skills and who can qualify for a license.",
+   "published": "2026-12-15T18:36:37+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=105190",
+   "title": "A seat at the OOIDA table is up for grabs",
+   "url": "https://landline.media/a-seat-at-the-ooida-table-is-up-for-grabs/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "Get to know the seven drivers who are on the ballot as OOIDA members decide on alternate board members. Voting is open through Jan. 31, 2027.",
+   "published": "2026-12-15T18:33:57+00:00"
   },
   {
    "id": "https://www.freightwaves.com/?p=588654",
@@ -1133,49 +1173,6 @@
    ],
    "excerpt": "Mexico ranked as the United States’ top trading partner in October, with two-way trade surging 32.8% year over year to a record $103.7 billion, driven by booming demand for computers, electronics and other technology-related products. Bilateral commerce increased by $25.6 billion compared with…",
    "published": "2026-12-11T15:45:19+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588335",
-   "title": "Global container volumes hit record 17.89M TEUs in October, up 5.5% for the year",
-   "url": "https://www.freightwaves.com/news/global-container-volumes-hit-record-17-89m-teus-in-october-up-5-5-for-the-year",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "Global container shipping set another monthly record in October 2026 as volumes reached 17.89 million TEUs, and are up 5.5% year to date. October was about 6% (almost 1 million TEUs) above the previous record month, August 2025, according to Container Trade Statistics.",
-   "published": "2026-12-11T15:30:27+00:00"
-  },
-  {
-   "id": "https://theloadstar.com/?p=329872",
-   "title": "‘Peak season that just won’t stop’ piles pressure on US intermodal system",
-   "url": "https://theloadstar.com/peak-season-that-just-wont-stop-piles-pressure-on-us-intermodal-system/",
-   "source": "The Loadstar",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Tariffs",
-    "Ports/Rail"
-   ],
-   "excerpt": "Elevated retail predictions, tariffs, and a shorter window for pre-Chinese New Year shipping all point to continuing pressure on a strained US intermodal system, auguring more congestion at gateways and rail hubs. The port complex of Los Angeles and Long Beach, which accounts for over 40% of US…",
-   "published": "2026-12-11T15:00:04+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588329",
-   "title": "Rail volumes climb 7.7% in Week 48, led by double-digit intermodal growth",
-   "url": "https://www.freightwaves.com/news/rail-volumes-climb-7-7-in-week-48-led-by-double-digit-intermodal-growth",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "The American rail freight network is cooking. U.S. freight railroads posted a strong week to open December. Total rail traffic for the week ended Dec. 5 improved 7.7% from the same week a year ago, the Association of American Railroads said. Intermodal volume increased 10.7% year over year, while…",
-   "published": "2026-12-11T14:53:11+00:00"
   }
  ]
 }
