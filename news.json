@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T20:09:57+00:00",
+ "updated": "2026-12-15T21:38:31+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,36 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588699",
+   "title": "FMCSA revokes 10 ELDs, gives truckers 60 days to comply",
+   "url": "https://www.freightwaves.com/news/fmcsa-revokes-10-elds-gives-truckers-60-days-to-comply",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "Federal trucking regulators on Tuesday removed 10 electronic logging devices (ELDs) from the agency’s list of registered devices. The Federal Motor Carrier Safety Administration (FMCSA) said the devices were revoked because their providers failed to meet minimum federal requirements governing…",
+   "published": "2026-12-15T20:09:36+00:00"
+  },
+  {
+   "id": "https://www.logisticsmgmt.com/article/november_cass_freight_index_posts_strong_freight_shipments_and_expenditures_gains",
+   "title": "November Cass Freight Index posts strong freight shipments and expenditures gains",
+   "url": "https://www.logisticsmgmt.com/article/november_cass_freight_index_posts_strong_freight_shipments_and_expenditures_gains",
+   "source": "Logistics Management",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "The November edition of the Cass Freight Index, which was issued this week by Cass Freight Systems, saw annual gains, for both freight shipments and expenditures. Many freight transportation and logistics executives and analysts consider the Cass Freight Index, which was established in 1985, to be…",
+   "published": "2026-12-15T20:06:00+00:00"
   },
   {
    "id": "https://theloadstar.com/?p=330031",
@@ -366,6 +396,21 @@
    ],
    "excerpt": "India is rapidly strengthening its goods export appeal through bilateral trade deals with major economies. Indian government leaders – led by Prime Minister Narendra Modi – have concluded two major breakthroughs in trade relations this week: a comprehensive economic partnership agreement (CEPA)…",
    "published": "2026-12-15T12:36:32+00:00"
+  },
+  {
+   "id": "https://www.supplychaindive.com/news/us-concludes-tariff-agreement-talks-with-vietnam-india/877235/",
+   "title": "US concludes tariff agreement talks with Vietnam, India",
+   "url": "https://www.supplychaindive.com/news/us-concludes-tariff-agreement-talks-with-vietnam-india/877235/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "The U.S. signed joint statements with the two countries Monday but did not detail how the pacts would interact with current Trump administration tariffs.",
+   "published": "2026-12-15T12:31:00+00:00"
   },
   {
    "id": "https://www.ccjdigital.com/16581400",
@@ -1128,49 +1173,6 @@
    ],
    "excerpt": "The auto manufacturer allegedly skipped Section 301 duties by misidentifying the country of origin for roof rails used for its X7 SUV, according to the DOJ.",
    "published": "2026-12-11T17:30:00+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16581215",
-   "title": "Preparing fleet shops and technicians for EPA 2027 trucks",
-   "url": "https://www.ccjdigital.com/trucks/class-7-8/article/16581215/epa-2027-emissions-standards-fleet-maintenance-tech-prep-guide",
-   "source": "CCJ",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [],
-   "excerpt": "After years of development and a few delays, next-generation engines are making their debut in 2027 . Not every original equipment manufacturer is taking part in this first round, but Cummins, Detroit, Volvo, Mack and International will all release compliant engines in the new year, along with…",
-   "published": "2026-12-11T17:17:35+00:00"
-  },
-  {
-   "id": "https://www.logisticsmgmt.com/article/fed_rate_hike_raise_concerns_about_2027_freight_demand_and_logistics_costs",
-   "title": "Fed rate hike raises concerns about 2027 freight demand and logistics costs",
-   "url": "https://www.logisticsmgmt.com/article/fed_rate_hike_raise_concerns_about_2027_freight_demand_and_logistics_costs",
-   "source": "Logistics Management",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "With the Federal Reserve recently announcung that it raised the target rate, for the federal funds rate, which comes from its Federal Open Market Committee (FOMC) by 0.25%, to 4%-to-4.25%, it did not come as a surprise, given that it was largely expected.",
-   "published": "2026-12-11T16:46:00+00:00"
-  },
-  {
-   "id": "https://www.truckingdive.com/news/hub-group-proposes-january-2027-roadmap-to-file-annual-results-amid-nasdaq/877066/",
-   "title": "Hub Group proposes January 2027 roadmap to file annual results amid Nasdaq woes",
-   "url": "https://www.truckingdive.com/news/hub-group-proposes-january-2027-roadmap-to-file-annual-results-amid-nasdaq/877066/",
-   "source": "Trucking Dive",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "The company noted it will not be able to meet a Dec. 31 deadline to file late quarterly results, per a regulatory filing.",
-   "published": "2026-12-11T16:04:00+00:00"
   }
  ]
 }
