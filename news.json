@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:08:35+00:00",
+ "updated": "2026-12-15T23:38:37+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,19 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.ccjdigital.com/16581652",
+   "title": "Trimble announces $2.2B sale of its T&L segment",
+   "url": "https://www.ccjdigital.com/business/mergers-acquisitions/article/16581652/trimble-announces-sale-of-transportation-logistics-unit",
+   "source": "CCJ",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [],
+   "excerpt": "Trimble today shared its plans to divest its Transportation & Logistics (T&L) unit, splitting its four divisions among two investment firms. The $2.2 billion deal includes the sale of Trimble’s Transporeon, Enterprise and Forestry businesses to Advent International and Generation Investment…",
+   "published": "2026-12-15T23:14:28+00:00"
   },
   {
    "id": "https://www.ttnews.com/articles/paccar-dana-joint-venture",
@@ -1162,20 +1175,6 @@
    ],
    "excerpt": "The latest ruling represents another blow to FMCSA’s attempts to penalize states for how they issued non-domiciled CDLs.",
    "published": "2026-12-11T19:30:26+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105155",
-   "title": "Trial date set for trucker accused of stabbing at Wyoming rest area",
-   "url": "https://landline.media/trial-date-set-for-trucker-accused-of-stabbing-at-wyoming-rest-area/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "A trucker is facing murder charges in connection with a stabbing at a Wyoming rest area. With a trial date set, here’s the latest in the case.",
-   "published": "2026-12-11T18:16:41+00:00"
   }
  ]
 }
