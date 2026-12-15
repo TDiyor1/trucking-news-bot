@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-15T02:13:59+00:00",
+ "updated": "2026-12-15T10:44:35+00:00",
  "items": [
+  {
+   "id": "https://www.ccjdigital.com/16581400",
+   "title": "Permitting relief available for livestock haulers in Wyoming",
+   "url": "https://www.ccjdigital.com/regulations/article/16581400/permitting-relief-available-for-livestock-haulers-in-wyoming",
+   "source": "CCJ",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "Trucking news and briefs for Tuesday, Dec. 15, 2026: Wyoming livestock haulers get more OS/OW relief Wyoming Gov. Mark Gordon has signed an executive order extending an existing order that grants emergency relief permits for oversize and overweight loads of livestock feed and livestock across the…",
+   "published": "2026-12-15T06:54:00+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=588400",
    "title": "Deputies recover $4.2M in stolen rail cargo, sheriff links four arrested to Sinaloa Cartel",
@@ -1161,22 +1176,6 @@
    ],
    "excerpt": "Bloomberg‘s Simon White writes: Demand for physical gold is rising as encryption-breaking technology advances at an accelerating rate. That places precious metals and other real assets in a unique position to outperform cyber-vulnerable assets such as stocks, bonds and crypto currencies.",
    "published": "2026-12-10T19:16:35+00:00"
-  },
-  {
-   "id": "https://www.dat.com/blog/?p=27794",
-   "title": "Reefer Produce Report: Volume rebounds 21% after Thanksgiving week as rates hold 21% to 57% above last year",
-   "url": "https://www.dat.com/blog/reefer-produce-report-volume-rebounds-21-after-thanksgiving-week-as-rates-hold-21-to-57-above-last-year",
-   "source": "DAT iQ",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "Carriers hauling produce had a busier week and a better-paid one than a year ago, but the gains weren’t evenly spread. Volume bounced back 21% week over week after a Thanksgiving week that saw almost no loads move on the holiday itself. It’s still 4% below last year, which means rates are doing the…",
-   "published": "2026-12-10T19:14:50+00:00"
   }
  ]
 }
