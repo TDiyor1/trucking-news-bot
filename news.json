@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T17:02:06+00:00",
+ "updated": "2026-12-15T17:09:45+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,20 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.truckingdive.com/news/how-3-truck-makers-are-navigating-the-class-8-order-rebound/877195/",
+   "title": "How 3 truck makers are navigating the Class 8 order rebound",
+   "url": "https://www.truckingdive.com/news/how-3-truck-makers-are-navigating-the-class-8-order-rebound/877195/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "Paccar, Volvo and Daimler Truck North America all saw demand build in Q3, but emissions-rule uncertainty and supplier constraints shaped how each one handled it.",
+   "published": "2026-12-15T17:01:00+00:00"
   },
   {
    "id": "https://www.freightwaves.com/?p=588646",
@@ -1161,21 +1175,6 @@
    ],
    "excerpt": "What record diesel volatility and mismatched fuel schedules are doing to broker margins When the scale you bill and the scale you pay don’t match, every weekly DOE print moves your margin. EXECUTIVE SUMMARY 2026 is the most volatile year since the DOE diesel series began in 1994: a record $6.529 on…",
    "published": "2026-12-11T14:00:00+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/stellantis-reverse-sale-plant",
-   "title": "Stellantis reverses sale of idled Canadian auto plant",
-   "url": "https://www.ttnews.com/articles/stellantis-reverse-sale-plant",
-   "source": "Transport Topics",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "Stellantis will retain ownership while the automaker, Canada, Ontario and the union seek partners and explore new uses for the site.&nbsp;",
-   "published": "2026-12-11T13:46:59+00:00"
   }
  ]
 }
