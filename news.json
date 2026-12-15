@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-15T16:10:20+00:00",
+ "updated": "2026-12-15T16:39:42+00:00",
  "items": [
+  {
+   "id": "https://www.ccjdigital.com/16581559",
+   "title": "Making fuel economy part of your corporate culture",
+   "url": "https://www.ccjdigital.com/maintenance/components/article/16581559/5-proven-steps-to-improve-fleet-fuel-economy",
+   "source": "CCJ",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Diesel"
+   ],
+   "excerpt": "Regardless of price, fuel represents a significant portion of a fleet’s operating budget. When fuel prices are high, as they are today, controlling how many miles you get from a gallon of fuel takes on even more importance. To get the most miles from a gallon of diesel, fleet managers need to…",
+   "published": "2026-12-15T16:30:45+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588640",
+   "title": "Burq adds Dexa drones to its delivery AI, starting in Dayton",
+   "url": "https://www.freightwaves.com/news/burq-dexa-drone-delivery-dayton",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Rates",
+    "Tech"
+   ],
+   "excerpt": "Burq named Dexa its first drone delivery provider Tuesday, adding aircraft to a platform whose AI picks a courier for each order from hundreds of ground providers. The partnership begins in Dayton, Ohio, and the companies plan to expand to Columbus after that, according to the release.",
+   "published": "2026-12-15T16:04:43+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=588637",
    "title": "Large parcel carriers hit Cyber Week record for on-time delivery",
@@ -1144,35 +1175,6 @@
    ],
    "excerpt": "The deal covers about 250 security workers, known as watchmen, who staff terminals that handle more than half of the cargo moving through the Southern California port complex.",
    "published": "2026-12-11T13:03:14+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16580454",
-   "title": "Pent-up demand drives Class 8 orders surge",
-   "url": "https://www.ccjdigital.com/economic-trends/article/16580454/class-8-truck-orders-jumped-240-in-november",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "FTR reported North American Class 8 net orders jumped 240% from October and 147% from a year earlier to 50,100 units. The firm said it’s the best monthly total since September 2022 and 71% above the 10-year average of 28,285 units. FTR September through November 2026 orders totaled 85,233 units, up…",
-   "published": "2026-12-11T11:39:37+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16581095",
-   "title": "Konexial seeks exemption for ELDs to automatically change duty status for ag haulers",
-   "url": "https://www.ccjdigital.com/regulations/article/16581095/konexial-seeks-exemption-for-elds-to-automatically-change-duty-status-for-ag-haulers",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation",
-    "Tech"
-   ],
-   "excerpt": "Trucking news and briefs for Friday, Dec. 11, 2026: ELD provider petitions FMCSA for exemption to cover ag haulers ELD and telematics provider Konexial has applied for an exemption with the Federal Motor Carrier Safety Administration from certain technical specifications in the electronic logging…",
-   "published": "2026-12-11T06:11:00+00:00"
   }
  ]
 }
