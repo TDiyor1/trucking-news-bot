@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:38:31+00:00",
+ "updated": "2026-12-15T22:08:31+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,21 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588712",
+   "title": "Bad brakes, busted tires and bogus credentials: Truck safety violations mount",
+   "url": "https://www.freightwaves.com/news/bad-brakes-busted-tires-and-bogus-credentials-truck-safety-violations-mount",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tariffs",
+    "Ports/Rail"
+   ],
+   "excerpt": "A tractor-trailer hauling oversized logging equipment struck a railroad bridge in New York, a runaway truck wheel hit three vehicles in Canada and police in Oregon sidelined more than 80% of commercial vehicles inspected during a recent enforcement operation .",
+   "published": "2026-12-15T21:48:13+00:00"
   },
   {
    "id": "https://www.freightwaves.com/?p=588699",
@@ -1159,20 +1174,6 @@
    ],
    "excerpt": "New Mexico faces a $7.5 billion road funding gap. See how lawmakers could shift tax dollars and why a fuel tax hike failed.",
    "published": "2026-12-11T18:00:44+00:00"
-  },
-  {
-   "id": "https://www.supplychaindive.com/news/bmw-to-pay-almost-24m-for-tariff-evasion-allegations/877092/",
-   "title": "BMW to pay almost $24M for tariff evasion allegations",
-   "url": "https://www.supplychaindive.com/news/bmw-to-pay-almost-24m-for-tariff-evasion-allegations/877092/",
-   "source": "Supply Chain Dive",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "The auto manufacturer allegedly skipped Section 301 duties by misidentifying the country of origin for roof rails used for its X7 SUV, according to the DOJ.",
-   "published": "2026-12-11T17:30:00+00:00"
   }
  ]
 }
