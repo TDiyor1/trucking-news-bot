@@ -1,4 +1,20 @@
 {
  "last_digest": "2026-12-16",
- "queue": []
+ "queue": [
+  {
+   "id": "https://www.truckingdive.com/news/freight-boom-unlikely-in-27-but-no-recession-either/885991/",
+   "title": "Freight boom unlikely in ’27, but no recession either",
+   "url": "https://www.truckingdive.com/news/freight-boom-unlikely-in-27-but-no-recession-either/885991/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Capacity"
+   ],
+   "excerpt": "The current supply-driven recovery will likely continue as signs point to more capacity contraction, according to ATA’s Bob Costello.",
+   "published": "2026-12-16T16:01:00+00:00"
+  }
+ ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:49:48+00:00",
+ "updated": "2026-12-16T16:19:41+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,21 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.truckingdive.com/news/freight-boom-unlikely-in-27-but-no-recession-either/885991/",
+   "title": "Freight boom unlikely in ’27, but no recession either",
+   "url": "https://www.truckingdive.com/news/freight-boom-unlikely-in-27-but-no-recession-either/885991/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Capacity"
+   ],
+   "excerpt": "The current supply-driven recovery will likely continue as signs point to more capacity contraction, according to ATA’s Bob Costello.",
+   "published": "2026-12-16T16:01:00+00:00"
   },
   {
    "id": "https://www.ccjdigital.com/16581669",
@@ -1154,20 +1169,6 @@
    ],
    "excerpt": "The snack maker has reconfigured pallet sizes to reduce truck counts, moved a small quantity of product to rail and reduced haul distance.",
    "published": "2026-12-14T15:24:00+00:00"
-  },
-  {
-   "id": "https://www.dcvelocity.com/logistics/inventory/inventory-tops-supply-chain-concerns-in-2026-earnings-calls",
-   "title": "Inventory tops supply chain concerns in 2026 earnings calls",
-   "url": "https://www.dcvelocity.com/logistics/inventory/inventory-tops-supply-chain-concerns-in-2026-earnings-calls",
-   "source": "DC Velocity",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "Researchers at Cleo, a supply chain orchestration software company, have a theory: One of the best ways to identify what supply chain trends and issues are top of mind at major companies is to listen in on their earnings calls. What did the company learn after analyzing 286 earnings calls from…",
-   "published": "2026-12-14T15:04:03+00:00"
   }
  ]
 }
