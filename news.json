@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:19:41+00:00",
+ "updated": "2026-12-16T16:49:38+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,37 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588819",
+   "title": "Dana, PACCAR form axle joint venture for Kenworth, Peterbilt",
+   "url": "https://www.freightwaves.com/news/dana-paccar-axle-joint-venture",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "Dana Inc. will own 51% of a new joint venture with PACCAR Inc. that will make axles and drivelines for Kenworth and Peterbilt trucks at a Dana plant in Escobedo, Mexico, the companies announced Tuesday . PACCAR owns the remaining 49% and is investing in the business.",
+   "published": "2026-12-16T16:25:30+00:00"
+  },
+  {
+   "id": "https://www.ccjdigital.com/16581605",
+   "title": "AI-enabled freight marketplace eliminates the middlemen",
+   "url": "https://www.ccjdigital.com/technology/load-bidding-and-contracts/article/16581605/direct-shippercarrier-platform-eliminates-brokers",
+   "source": "CCJ",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Rates",
+    "Tech"
+   ],
+   "excerpt": "A freight industry veteran has launched a new platform that directly connects shippers and carriers, using AI to automate the work in between that has traditionally belonged to brokers. But Freight Company isn’t a broker. It’s a direct shipper-to-carrier marketplace that eliminates the labor, risk…",
+   "published": "2026-12-16T16:13:07+00:00"
   },
   {
    "id": "https://www.truckingdive.com/news/freight-boom-unlikely-in-27-but-no-recession-either/885991/",
@@ -1140,35 +1171,6 @@
    ],
    "excerpt": "“California may resume issuing non-domiciled commercial licenses to foreign nationals,” a panel decision for the U.S. Court of Appeals for the D.C. circuit wrote.",
    "published": "2026-12-14T16:55:00+00:00"
-  },
-  {
-   "id": "https://joc.com/article/thank-you-farewell-and-some-words-of-warning-for-the-intermodal-market-6339633",
-   "title": "Thank you, farewell — and some words of warning for the intermodal market",
-   "url": "https://joc.com/article/thank-you-farewell-and-some-words-of-warning-for-the-intermodal-market-6339633",
-   "source": "JOC",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "As Larry Gross ends his monthly column, he looks back on how the North American intermodal market has changed — and what challenges await.",
-   "published": "2026-12-14T16:02:14+00:00"
-  },
-  {
-   "id": "https://www.truckingdive.com/news/jj-snack-foods-tackles-rising-freight-costs-with-leaner-shipping/876566/",
-   "title": "J&J Snack Foods tackles rising freight costs with leaner shipping",
-   "url": "https://www.truckingdive.com/news/jj-snack-foods-tackles-rising-freight-costs-with-leaner-shipping/876566/",
-   "source": "Trucking Dive",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "The snack maker has reconfigured pallet sizes to reduce truck counts, moved a small quantity of product to rail and reduced haul distance.",
-   "published": "2026-12-14T15:24:00+00:00"
   }
  ]
 }
