@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:38:37+00:00",
+ "updated": "2026-12-16T00:08:39+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,20 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588745",
+   "title": "Freight tech shake-up: Trimble sells logistics unit for $2.2B",
+   "url": "https://www.freightwaves.com/news/freight-tech-shake-up-trimble-sells-logistics-unit-for-2-2b",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "Trimble announced Tuesday it has agreed to sell its entire transportation and logistics segment for $2.2 billion in cash, marking a major shake-up in the freight technology industry as the company shifts its focus to construction technology. The Westminster, Colorado-based company (NASDAQ: TRMB )…",
+   "published": "2026-12-15T23:34:35+00:00"
   },
   {
    "id": "https://www.ccjdigital.com/16581652",
@@ -1161,20 +1175,6 @@
    "tags": [],
    "excerpt": "Unauthorized parties hacked into two employee accounts, gaining access to low-critical data, DHL Group said Friday, adding that operations and services were not affected by the incident. The disclosure is the latest example of cyberattacks impacting the logistics industry amid a global…",
    "published": "2026-12-11T19:31:06+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105160",
-   "title": "Another court sides with state in non-domiciled CDL dispute",
-   "url": "https://landline.media/another-court-sides-with-state-in-non-domiciled-cdl-dispute/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "The latest ruling represents another blow to FMCSA’s attempts to penalize states for how they issued non-domiciled CDLs.",
-   "published": "2026-12-11T19:30:26+00:00"
   }
  ]
 }
