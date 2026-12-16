@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:38:56+00:00",
+ "updated": "2026-12-16T22:04:37+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,48 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://joc.com/article/dat-xeneta-partner-to-provide-end-to-end-pricing-options-6341339",
+   "title": "DAT, Xeneta partner to provide end-to-end pricing options",
+   "url": "https://joc.com/article/dat-xeneta-partner-to-provide-end-to-end-pricing-options-6341339",
+   "source": "JOC",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "While the two platforms will remain separate, the partnership could help shippers identify where they are paying above-market rates across their transportation network to determine which contracts to renegotiate.",
+   "published": "2026-12-16T21:53:14+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588880",
+   "title": "Amazon showdown in NYC: online retailer sticks to exit threat",
+   "url": "https://www.freightwaves.com/news/amazon-showdown-in-nyc-online-retailer-sticks-to-exit-threat",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "As the New York City Council heads toward a Thursday vote on the Delivery Protection Act (DPA), a government regulation of the parcel delivery sector more sweeping than anything that has come before it anywhere in the U.S., the primary target of the legislation is not backing down from earlier…",
+   "published": "2026-12-16T21:32:18+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588877",
+   "title": "UniUni halts US parcel pickups as Christmas delivery deadline looms",
+   "url": "https://www.freightwaves.com/news/uniuni-halts-us-parcel-pickups-as-christmas-delivery-deadline-looms",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [],
+   "excerpt": "Canadian startup parcel carrier UniUni has placed an embargo on inbound shipments in the United States as it works to resolve chronic backlogs across its network in the midst of peak shipping season, the company said in a notice sent to customers on Wednesday.",
+   "published": "2026-12-16T21:26:18+00:00"
   },
   {
    "id": "https://www.dat.com/blog/?p=27833",
@@ -1125,51 +1167,6 @@
    ],
    "excerpt": "U.S. businesses will see increased shipping costs in 2027 as parcel carriers seek their profits more through surcharges than traditional annual general rate increases (GRIs), according to a report from Reveel, which offers a carrier network management platform.",
    "published": "2026-12-14T20:26:31+00:00"
-  },
-  {
-   "id": "https://www.dcvelocity.com/transportation/ocean/report-details-hurdles-to-building-battery-powered-containerships",
-   "title": "Report details hurdles to building battery-powered containerships",
-   "url": "https://www.dcvelocity.com/transportation/ocean/report-details-hurdles-to-building-battery-powered-containerships",
-   "source": "DC Velocity",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "Battery-powered containerships will be set for greater adoption in the coming decades, with marine battery demand growing to exceed 26 GWh by 2047, ushering in a new era of clean maritime transportation, according to a report from IDTechEx. But to reach that point, the market for electric vessels…",
-   "published": "2026-12-14T20:22:44+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588517",
-   "title": "TL linehaul rates surge 12% in November as capacity tightens",
-   "url": "https://www.freightwaves.com/news/tl-linehaul-rates-surge-12-in-november-as-capacity-tightens",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Capacity"
-   ],
-   "excerpt": "Truckload linehaul rates surged again in November, “and the rate cycle shows no sign of ending soon,” according to a Monday report from Cass Information Systems. Cass’ TL linehaul index, which tracks rates excluding fuel and accessorial surcharges, jumped 11.8% year over year in the recent month,…",
-   "published": "2026-12-14T20:21:24+00:00"
-  },
-  {
-   "id": "https://www.dcvelocity.com/transportation/maritime-ocean/ports/moodys-raises-2027-ports-outlook-to-stable-from-negative",
-   "title": "Moody’s raises 2027 ports outlook to “stable” from “negative”",
-   "url": "https://www.dcvelocity.com/transportation/maritime-ocean/ports/moodys-raises-2027-ports-outlook-to-stable-from-negative",
-   "source": "DC Velocity",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "The outlook for the U.S. public ports sector has improved to “stable” from “negative” as cargo volume is poised to grow modestly in 2027, following a slight increase in 2026, according to a report from Moody’s. Among drags on the sector, Moody’s noted that the overall tariff burden has eased,…",
-   "published": "2026-12-14T20:20:33+00:00"
   }
  ]
 }
