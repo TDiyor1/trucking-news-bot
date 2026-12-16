@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:19:57+00:00",
+ "updated": "2026-12-16T21:38:56+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,51 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.dat.com/blog/?p=27833",
+   "title": "Reefer Produce Report: California rates to the East Coast jump up to 27% as Chicago falls, and rates hold 5% to 48% above last year",
+   "url": "https://www.dat.com/blog/reefer-produce-report-california-rates-to-the-east-coast-jump-up-to-27-as-chicago-falls-and-rates-hold-5-to-48-above-last-year",
+   "source": "DAT iQ",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "Destination decided who won the produce rate board this week. California lanes to the Northeast jumped as much as 27% week over week, led by Oxnard to Baltimore, while Chicago-bound loads fell 9% to 21% from four California origins. Washington took the softest week, with all ten Yakima Valley and…",
+   "published": "2026-12-16T20:58:40+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/trump-tariff-refund-disputes",
+   "title": "Trump tariff refunds spark disputes over court authority",
+   "url": "https://www.ttnews.com/articles/trump-tariff-refund-disputes",
+   "source": "Transport Topics",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "There are tens of thousands of companies that haven’t gotten refunds yet, according to an October ruling from the U.S. Court of International Trade.",
+   "published": "2026-12-16T20:57:55+00:00"
+  },
+  {
+   "id": "https://www.supplychaindive.com/news/air-cargo-spot-rates-spike-32-yoy-in-november/885939/",
+   "title": "Air cargo spot rates spike 32% YoY in November",
+   "url": "https://www.supplychaindive.com/news/air-cargo-spot-rates-spike-32-yoy-in-november/885939/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "Although Xeneta reported cooling volumes might signal a weakening market, shippers may be in a stronger negotiating position heading into 2027.",
+   "published": "2026-12-16T20:49:00+00:00"
   },
   {
    "id": "https://www.freightwaves.com/?p=588518",
@@ -146,6 +191,20 @@
    ],
    "excerpt": "Heading into 2027, the company is contending with an uneven freight market and uncertainty over upcoming emissions rules that cloud the outlook for truck sales.",
    "published": "2026-12-16T18:37:53+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588857",
+   "title": "Weekly rail intermodal volume up 7% as steel, vehicles lead carload growth",
+   "url": "https://www.freightwaves.com/news/weekly-rail-intermodal-volume-up-7-as-steel-vehicles-lead-carload-growth",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "The Association of American Railroads (AAR) reported that total U.S. rail traffic rose 6.3% in the week ending Dec. 12, compared with the same week a year ago. Intermodal volume improved 7%, while carload traffic gained 5.3%. (Chart: AAR) Eight of the 10 carload commodity groups grew from the same…",
+   "published": "2026-12-16T18:30:00+00:00"
   },
   {
    "id": "https://www.freightwaves.com/?p=588819",
@@ -1111,66 +1170,6 @@
    ],
    "excerpt": "The outlook for the U.S. public ports sector has improved to “stable” from “negative” as cargo volume is poised to grow modestly in 2027, following a slight increase in 2026, according to a report from Moody’s. Among drags on the sector, Moody’s noted that the overall tariff burden has eased,…",
    "published": "2026-12-14T20:20:33+00:00"
-  },
-  {
-   "id": "https://www.dat.com/blog/?p=27809",
-   "title": "Reefer Report: Rates climb against the season as the load-to-truck ratio eases",
-   "url": "https://www.dat.com/blog/reefer-report-rates-climb-against-the-season-as-the-load-to-truck-ratio-eases",
-   "source": "DAT iQ",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Diesel"
-   ],
-   "excerpt": "Reefer spot linehaul rates paid to carriers averaged $2.90 per mile last week, minus fuel, up 1.7%, or $0.05 per mile, from the week before. Rates climbed 32.4%, or $0.71 per mile, year over year and held 33.2%, or $0.72 per mile, above the nine-year seasonal average of $2.18 per mile, near the top…",
-   "published": "2026-12-14T20:19:17+00:00"
-  },
-  {
-   "id": "https://www.dcvelocity.com/transportation/maritime-ocean/ports/u-s-container-imports-posted-second-highest-november-on-record",
-   "title": "U.S. container imports posted second-highest November on record",
-   "url": "https://www.dcvelocity.com/transportation/maritime-ocean/ports/u-s-container-imports-posted-second-highest-november-on-record",
-   "source": "DC Velocity",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Tariffs",
-    "Ports/Rail"
-   ],
-   "excerpt": "U.S. container imports last month posted their second-highest November on record, despite slumping to a seasonal decline, according to a monthly report from supply chain software vendor Descartes Systems Group. In November 2026, U.S. containerized imports were 2,407,104 twenty-foot equivalent units…",
-   "published": "2026-12-14T20:18:10+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105180",
-   "title": "Highway bill responsibilities punted to next Congress",
-   "url": "https://landline.media/highway-bill-responsibilities-punted-to-next-congress/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "The responsibility of passing a new highway bill has officially been handed off to the next Congress, which will convene on Jan. 3.",
-   "published": "2026-12-14T20:17:21+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105176",
-   "title": "Double brokering, nearly $400 million verdict rock TQL",
-   "url": "https://landline.media/double-brokering-nearly-400-million-verdict-rock-tql/",
-   "source": "Land Line",
-   "audience": [
-    "Broker"
-   ],
-   "tags": [
-    "Fraud"
-   ],
-   "excerpt": "Two massive verdicts involving freight brokers have resulted in roughly $1 billion in damages. The latest comes with a double-brokering twist.",
-   "published": "2026-12-14T20:14:59+00:00"
   }
  ]
 }
