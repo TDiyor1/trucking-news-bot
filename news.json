@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:19:51+00:00",
+ "updated": "2026-12-16T18:49:50+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,35 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=105211",
+   "title": "Flashing or steady? Another motor carrier seeks brake light exemption",
+   "url": "https://landline.media/flashing-or-steady-another-motor-carrier-seeks-brake-light-exemption/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "Another trucking company is asking for an individual exemption to use flashing brake lights. Is it time to grant Intellistop’s industrywide exemption?",
+   "published": "2026-12-16T18:48:03+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/rush-targets-ai-growth-2027",
+   "title": "Rush Enterprises targets growth through AI, aftermarket",
+   "url": "https://www.ttnews.com/articles/rush-targets-ai-growth-2027",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Rates",
+    "Tech"
+   ],
+   "excerpt": "Heading into 2027, the company is contending with an uneven freight market and uncertainty over upcoming emissions rules that cloud the outlook for truck sales.",
+   "published": "2026-12-16T18:37:53+00:00"
   },
   {
    "id": "https://www.freightwaves.com/?p=588819",
@@ -1142,36 +1171,6 @@
    ],
    "excerpt": "The continuing resolution also extends funds authorized by the Highway Trust Fund, except for the mass transit account, until Sept. 30.",
    "published": "2026-12-14T18:04:29+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/federal-efforts-cdl-fraud",
-   "title": "Federal efforts uncover CDL fraud, criminal networks",
-   "url": "https://www.ttnews.com/articles/federal-efforts-cdl-fraud",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation",
-    "Fraud"
-   ],
-   "excerpt": "Federal authorities are expanding investigations into CDL fraud, targeting unqualified drivers, fraudulent training schools and trucking companies evading enforcement.&nbsp;",
-   "published": "2026-12-14T17:30:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588477",
-   "title": "Carvana to buy Yellow Corp.’s largest terminal for $17M",
-   "url": "https://www.freightwaves.com/news/carvana-to-buy-yellow-corp-s-largest-terminal-for-17m",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Rates",
-    "Capacity"
-   ],
-   "excerpt": "Bankrupt Yellow Corp. is selling its Chicago Heights, Illinois, terminal to online car dealer Carvana for $17 million, according to a Friday court filing. Yellow was the nation’s third-largest less-than-truckload carrier, operating approximately 325 terminals when it closed in July 2023 .",
-   "published": "2026-12-14T16:59:03+00:00"
   }
  ]
 }
