@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:19:49+00:00",
+ "updated": "2026-12-16T19:49:51+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,21 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/volkswagen-approves-audi-plant-ga",
+   "title": "Volkswagen approves $4 billion Audi plant in Georgia",
+   "url": "https://www.ttnews.com/articles/volkswagen-approves-audi-plant-ga",
+   "source": "Transport Topics",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "Volkswagen's supervisory board approved a $4 billion factory in the U.S. for its Audi brand, part of an effort to reduce exposure to trade tariffs.",
+   "published": "2026-12-16T19:25:00+00:00"
   },
   {
    "id": "https://www.freightwaves.com/?p=588836",
@@ -1155,23 +1170,6 @@
    ],
    "excerpt": "A government audit exposing significant gaps in commercial trucking oversight in Canada’s New Brunswick province has intensified industry calls for a unified national carrier safety database, stronger enforcement and a crackdown on so-called chameleon carriers .",
    "published": "2026-12-14T19:36:58+00:00"
-  },
-  {
-   "id": "https://www.dat.com/blog/?p=27801",
-   "title": "Dry Van Report: Truckload capacity is still the story in the LMI",
-   "url": "https://www.dat.com/blog/dry-van-report-truckload-capacity-is-still-the-story-in-the-lmi-2",
-   "source": "DAT iQ",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Diesel",
-    "Capacity"
-   ],
-   "excerpt": "Dry van spot linehaul rates paid to carriers averaged $2.53 per mile last week, minus fuel, up 3.1%, or $0.08 per mile, from the week before. Rates climbed 34.5%, or $0.65 per mile, year over year and held 33.9%, or $0.64 per mile, above the nine-year seasonal average of $1.89 per mile, near the…",
-   "published": "2026-12-14T19:21:33+00:00"
   }
  ]
 }
