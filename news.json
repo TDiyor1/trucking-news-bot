@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:38:41+00:00",
+ "updated": "2026-12-16T06:27:33+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,20 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588766",
+   "title": "California police recover more than $200M in stolen NVIDIA chips, arrest two",
+   "url": "https://www.freightwaves.com/news/california-police-recover-more-than-200m-in-stolen-nvidia-chips-arrest-two",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Fraud"
+   ],
+   "excerpt": "Southern California authorities recovered stolen NVIDIA chips with an “estimated total retail value exceeding $200 million.” The Fontana Police Department announced two arrests Dec. 15. Ontario patrol officers initiated this investigation six days earlier.",
+   "published": "2026-12-16T03:30:04+00:00"
   },
   {
    "id": "https://www.freightwaves.com/?p=588745",
@@ -1161,20 +1175,6 @@
    ],
    "excerpt": "The Surface Transportation Board announced Friday that it accepted for consideration the responsive applications filed in the proposed merger of Union Pacific (NYSE: UNP ) and Norfolk Southern (NYSE: NSC ). The responsive applications, which differ from comments, ask for specific conditions and…",
    "published": "2026-12-11T21:03:12+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588364",
-   "title": "DHL discloses system hacked by outside party",
-   "url": "https://www.freightwaves.com/news/dhl-discloses-system-hacked-by-outside-party",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "Unauthorized parties hacked into two employee accounts, gaining access to low-critical data, DHL Group said Friday, adding that operations and services were not affected by the incident. The disclosure is the latest example of cyberattacks impacting the logistics industry amid a global…",
-   "published": "2026-12-11T19:31:06+00:00"
   }
  ]
 }
