@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T06:27:33+00:00",
+ "updated": "2026-12-16T08:00:19+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,34 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://theloadstar.com/?p=330041",
+   "title": "Freight Company: Bill Driegert’s $20m bet that a broker isn’t a broker",
+   "url": "https://theloadstar.com/freight-company-bill-driegerts-20m-bet-that-a-broker-isnt-a-broker/",
+   "source": "The Loadstar",
+   "audience": [
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "Uber Freight co-founder Bill Driegert emerges from stealth with $20m and a thesis the industry has heard before – but with a Supreme Court ruling that changes the math for everyone in the middle. Few people in American freight technology have had a better seat for more platform experiments than…",
+   "published": "2026-12-16T07:36:29+00:00"
+  },
+  {
+   "id": "https://www.ccjdigital.com/16581642",
+   "title": "PACCAR, Dana form joint venture to build truck axles and drivelines",
+   "url": "https://www.ccjdigital.com/equipment-controls/article/16581642/paccar-dana-form-joint-venture-to-build-truck-axles-and-drivelines",
+   "source": "CCJ",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "Trucking news and briefs for Wednesday, Dec. 16, 2026: Driverless, on-highway hauls underway in Texas Autonomous trucking tech developer Kodiak AI this month launched driverless long-haul trucking service in Texas, hauling loads for Ikea between Dallas and Houston without a human inside the cab.…",
+   "published": "2026-12-16T06:29:00+00:00"
   },
   {
    "id": "https://www.freightwaves.com/?p=588766",
@@ -1146,35 +1174,6 @@
    ],
    "excerpt": "Chart of the Week: Logistics Managers’ Index – Warehouse Prices, Warehouse Capacity SONAR : LMI.WHPR, LMI.WHCP According to the Logistics Managers’ Index (LMI), warehousing prices are rising at COVID-era rates while warehouse capacity is shrinking sharply.",
    "published": "2026-12-13T01:30:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588371",
-   "title": "FMCSA loses again on withholding federal funding over non-domiciled dispute",
-   "url": "https://www.freightwaves.com/news/fmcsa-loses-again-on-withholding-over-non-domiciled-dispute",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "The Federal Motor Carrier Safety Administration (FMCSA), for the second time in four weeks, has seen one knock-on effect of its tighter regulations for non-domiciled CDLs overturned by an appellate court. Much as the Second Circuit Court of Appeals did last month in a case involving FMCSA’s…",
-   "published": "2026-12-11T21:15:02+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588369",
-   "title": "Union Pacific–Norfolk Southern merger: Regulator sets timeline for 54 condition requests",
-   "url": "https://www.freightwaves.com/news/union-pacific-norfolk-southern-merger-regulator-sets-timeline-for-54-condition-requests",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "The Surface Transportation Board announced Friday that it accepted for consideration the responsive applications filed in the proposed merger of Union Pacific (NYSE: UNP ) and Norfolk Southern (NYSE: NSC ). The responsive applications, which differ from comments, ask for specific conditions and…",
-   "published": "2026-12-11T21:03:12+00:00"
   }
  ]
 }
