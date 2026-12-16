@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:00:19+00:00",
+ "updated": "2026-12-16T12:41:24+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,61 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://theloadstar.com/?p=330066",
+   "title": "US cargo giants eye Vietnam’s booming AI exports as local airlines play catch-up",
+   "url": "https://theloadstar.com/us-cargo-giants-eye-vietnams-booming-ai-exports-as-local-airlines-play-catch-up/",
+   "source": "The Loadstar",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "Vietnam’s AI-related airfreight exports to the US more than quadrupled year on year in October, despite its national airline having no long-haul freighters. And two US cargo giants spotted the opportunity – Atlas Air and FedEx have both signed memorandums of understanding with Vietnam Airlines, as…",
+   "published": "2026-12-16T12:34:35+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588736",
+   "title": "UTLX presses antidumping trade case on Mexican rail tank cars",
+   "url": "https://www.freightwaves.com/news/utlx-presses-antidumping-trade-case-on-mexican-rail-tank-cars",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Tariffs",
+    "Ports/Rail"
+   ],
+   "excerpt": "In a rare open letter, Union Tank Car Company President Neil Finn updated customers on the trade remedy petitions that UTLX Manufacturing LLC filed against railway tank car imports from Mexico . The letter comes as a recent preliminary ruling found that Mexican builders likely dumped cars in the…",
+   "published": "2026-12-16T12:00:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588781",
+   "title": "Benesch dealmakers confab: logistics M&A landscape has shifted after ‘26",
+   "url": "https://www.freightwaves.com/news/benesch-dealmakers-confab-logistics-ma-landscape-has-shifted-after-26",
+   "source": "FreightWaves",
+   "audience": [
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "New York–Some of the biggest dealmakers in trucking came together earlier this month at the annual New York gathering hosted by the Benesch law firm, just as logistics’ legal whirlwind of 2026 is likely to have a massive impact on getting deals done. A year earlier, at the firm’s conference, a…",
+   "published": "2026-12-16T12:00:00+00:00"
+  },
+  {
+   "id": "https://www.ccjdigital.com/16581592",
+   "title": "Heavier loads, not more freight, drove LTL tonnage gains in November",
+   "url": "https://www.ccjdigital.com/business/article/16581592/ltl-tonnage-growth-in-november-on-heavier-shipments",
+   "source": "CCJ",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "Less-than-truckload carriers reported higher tonnage in November, but most of the growth came from heavier shipments. ArcBest’s ( CCJ Top 250 , No. 20) asset-based unit led with tonnage per day up about 10%, followed by XPO (No. 10) at 8.6%, Saia (No. 18) at 6.8% and Old Dominion Freight Line (No.…",
+   "published": "2026-12-16T11:53:17+00:00"
   },
   {
    "id": "https://theloadstar.com/?p=330041",
@@ -1115,65 +1170,6 @@
    ],
    "excerpt": "In many warehouses, the biggest operational gains are coming from simpler improvements, not from automation or AI, writes Capacity's Sunada Chakravarthy.",
    "published": "2026-12-14T13:00:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588396",
-   "title": "Estes tests Optym linehaul software that finds routes humans reject",
-   "url": "https://www.freightwaves.com/news/estes-tests-optym-linehaul-software",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "Optym’s newest linehaul product took a Kentucky shipment bound for the Northeast and routed it south to Knoxville, Tennessee, early in its rollout at Estes Express Lines. Estes is running the software at a few terminals to see what it comes up with. “In my brain, very much the wrong direction,”…",
-   "published": "2026-12-14T12:30:00+00:00"
-  },
-  {
-   "id": "https://www.supplychaindive.com/news/house-passes-bill-to-map-critical-supply-chain-risks/877044/",
-   "title": "House passes bill to map critical supply chain risks",
-   "url": "https://www.supplychaindive.com/news/house-passes-bill-to-map-critical-supply-chain-risks/877044/",
-   "source": "Supply Chain Dive",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "The legislation would establish a working group to identify gaps and vulnerabilities in the networks of essential industries if signed by the president.",
-   "published": "2026-12-14T12:18:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588392",
-   "title": "Borderlands Mexico: Texas bridge pilot expansion hinges on cross-border freight growth",
-   "url": "https://www.freightwaves.com/news/borderlands-mexico-texas-bridge-pilot-expansion-hinges-on-cross-border-freight-growth",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs",
-    "Ports/Rail"
-   ],
-   "excerpt": "Borderlands Mexico is a weekly rundown of developments in the world of United States-Mexico cross-border trucking and trade. This week in Borderlands Mexico: Texas bridge pilot expansion hinges on freight growth; Texas port breaks ground on $33M cold chain facility; and South Korean firm plans…",
-   "published": "2026-12-13T12:00:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588353",
-   "title": "Warehousing prices hit COVID-era highs as capacity shrinks",
-   "url": "https://www.freightwaves.com/news/warehousing-prices-hit-covid-era-highs-as-capacity-shrinks",
-   "source": "FreightWaves SONAR",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Rates",
-    "Capacity"
-   ],
-   "excerpt": "Chart of the Week: Logistics Managers’ Index – Warehouse Prices, Warehouse Capacity SONAR : LMI.WHPR, LMI.WHCP According to the Logistics Managers’ Index (LMI), warehousing prices are rising at COVID-era rates while warehouse capacity is shrinking sharply.",
-   "published": "2026-12-13T01:30:00+00:00"
   }
  ]
 }
