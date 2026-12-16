@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:49:51+00:00",
+ "updated": "2026-12-16T20:19:57+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,37 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588518",
+   "title": "Shipper flags Ohio-bound load veering to LA, triggering $1M computer parts cargo theft bust",
+   "url": "https://www.freightwaves.com/news/shipper-flags-ohio-bound-load-veering-to-la-triggering-1m-computer-parts-cargo-theft-bust",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Fraud"
+   ],
+   "excerpt": "A shipper spotted its $1 million load of computer parts heading toward Los Angeles. The delivery address was in Ohio. Investigators traced that shipment to Sun Valley, California. The Los Angeles Police Department (LAPD) reported recovering the shipment from Shahid Mahmood’s trailer in its Dec.",
+   "published": "2026-12-16T19:55:33+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588830",
+   "title": "2026 SONAR Wrapped",
+   "url": "https://www.freightwaves.com/news/2026-sonar-wrapped",
+   "source": "FreightWaves SONAR",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "SONAR’s Final Feature, Data, and Enhancement release of 2026. Its been a great year at SONAR! As we wrap up 2026, we’re excited to release expanded contract rate coverage and some security enhancements. Expanded Rate Coverage: Introducing Canadian Reefer Rates and Flatbed Contract Rates We’re…",
+   "published": "2026-12-16T19:48:11+00:00"
   },
   {
    "id": "https://www.ttnews.com/articles/volkswagen-approves-audi-plant-ga",
@@ -1140,36 +1171,6 @@
    ],
    "excerpt": "Two massive verdicts involving freight brokers have resulted in roughly $1 billion in damages. The latest comes with a double-brokering twist.",
    "published": "2026-12-14T20:14:59+00:00"
-  },
-  {
-   "id": "https://www.dat.com/blog/?p=27806",
-   "title": "Flatbed Report: Factory orders are climbing while plants wait on inputs",
-   "url": "https://www.dat.com/blog/flatbed-report-factory-orders-are-climbing-while-plants-wait-on-inputs",
-   "source": "DAT iQ",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Diesel"
-   ],
-   "excerpt": "Flatbed spot linehaul rates paid to carriers averaged $2.73 per mile last week, minus fuel, up 1.5%, or $0.04 per mile, from the week before. Rates climbed 32.2%, or $0.66 per mile, year over year and held 32.0%, or $0.66 per mile, above the nine-year seasonal average of $2.07 per mile, near the…",
-   "published": "2026-12-14T19:47:35+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588520",
-   "title": "Canadian trucking safety audit exposes broad enforcement gaps",
-   "url": "https://www.freightwaves.com/news/canadian-trucking-safety-audit-exposes-broad-enforcement-gaps",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "A government audit exposing significant gaps in commercial trucking oversight in Canada’s New Brunswick province has intensified industry calls for a unified national carrier safety database, stronger enforcement and a crackdown on so-called chameleon carriers .",
-   "published": "2026-12-14T19:36:58+00:00"
   }
  ]
 }
