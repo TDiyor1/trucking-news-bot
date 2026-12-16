@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T22:34:10+00:00",
+ "updated": "2026-12-16T23:04:16+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,21 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/fmcsa-pushback-broker-transparency",
+   "title": "FMCSA faces pushback over broker transparency rule",
+   "url": "https://www.ttnews.com/articles/fmcsa-pushback-broker-transparency",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "Federal regulators are facing pushback from freight intermediaries who view a proposed rule to increase broker transparency as misdirected and overly expansive.",
+   "published": "2026-12-16T22:40:00+00:00"
   },
   {
    "id": "https://joc.com/article/dat-xeneta-partner-to-provide-end-to-end-pricing-options-6341339",
@@ -1152,21 +1167,6 @@
    ],
    "excerpt": "Artificial intelligence has reduced costs for 68% of transportation and logistics (T&L) organizations—the highest among the industries in Motive’s 2027 Fleet and Physical Operations Outlook, which also included oil and gas, construction, and food and bev.",
    "published": "2026-12-14T20:35:42+00:00"
-  },
-  {
-   "id": "https://www.dcvelocity.com/transportation/trucking/parcel-postal-carriers/report-shippers-will-pay-more-than-the-5-9-rate-increase-posted-by-fedex-ups-dhl-and-usps",
-   "title": "Report: shippers will pay more than the 5.9% rate increase posted by FedEx, UPS, DHL, and USPS",
-   "url": "https://www.dcvelocity.com/transportation/trucking/parcel-postal-carriers/report-shippers-will-pay-more-than-the-5-9-rate-increase-posted-by-fedex-ups-dhl-and-usps",
-   "source": "DC Velocity",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "U.S. businesses will see increased shipping costs in 2027 as parcel carriers seek their profits more through surcharges than traditional annual general rate increases (GRIs), according to a report from Reveel, which offers a carrier network management platform.",
-   "published": "2026-12-14T20:26:31+00:00"
   }
  ]
 }
