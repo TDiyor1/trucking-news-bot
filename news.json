@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:28:18+00:00",
+ "updated": "2026-12-17T21:58:00+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,63 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://joc.com/article/cma-cgm-backs-1-billion-expansion-of-pier-300-terminal-in-los-angeles-6341930",
+   "title": "CMA CGM backs $1 billion expansion of Pier 300 terminal in Los Angeles",
+   "url": "https://joc.com/article/cma-cgm-backs-1-billion-expansion-of-pier-300-terminal-in-los-angeles-6341930",
+   "source": "JOC",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Capacity",
+    "Ports/Rail"
+   ],
+   "excerpt": "The shipping conglomerate and the Port of Los Angeles will split the cost of the project to expand the terminal's container capacity by 30%, or 600,000 TEUs, by early 2030.",
+   "published": "2026-12-17T21:52:14+00:00"
+  },
+  {
+   "id": "https://www.supplychaindive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886050/",
+   "title": "New York City passes bill tightening oversight on Amazon delivery model",
+   "url": "https://www.supplychaindive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886050/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "Amazon has threatened to move last-mile operations out of the city if the Delivery Protection Act passed. Now, the bill is a step away from becoming law.",
+   "published": "2026-12-17T21:29:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588989",
+   "title": "Sysco closes $29B deal following 8-month FTC probe",
+   "url": "https://www.freightwaves.com/news/sysco-closes-29b-deal-following-8-month-ftc-probe",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [],
+   "excerpt": "Food distributor Sysco Corp. announced it completed the acquisition of cash-and-carry food wholesaler Jetro Restaurant Depot in a deal valued at $29 billion. The cash-and-stock transaction closed following an eight-month investigation by the Federal Trade Commission.",
+   "published": "2026-12-17T20:20:06+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588986",
+   "title": "No deal at G20: US-Mexico freight braces for more trade uncertainty",
+   "url": "https://www.freightwaves.com/news/no-deal-at-g20-us-mexico-freight-braces-for-more-trade-uncertainty",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "President Donald Trump and Mexican President Claudia Sheinbaum left the G20 summit in Miami this week without reaching a new trade agreement, extending uncertainty for North American manufacturers , trucking companies and logistics providers heading into 2027.",
+   "published": "2026-12-17T20:19:19+00:00"
   },
   {
    "id": "https://www.freightwaves.com/?p=588974",
@@ -1097,60 +1154,6 @@
    ],
    "excerpt": "Reports indicate that Colorado’s chain-up program is struggling to gain traction with local companies. The state DOT says that isn’t the case.",
    "published": "2026-12-15T19:05:08+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588660",
-   "title": "Freight Company raises $20M for broker-free freight booking",
-   "url": "https://www.freightwaves.com/news/freight-company-raises-20m-seed-eclipse",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "Freight Company, a San Francisco startup that lets shippers contract directly with trucking companies, emerged from stealth Tuesday with $20 million in seed funding led by Eclipse. Khosla Ventures, Autotech, Avid Ventures, and Play Time Ventures also participated.",
-   "published": "2026-12-15T19:02:22+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105198",
-   "title": "Who’s riding along? FMCSA considers requirement to curb human trafficking",
-   "url": "https://landline.media/whos-riding-along-fmcsa-considers-requirement-to-curb-human-trafficking/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "Will requiring a truck driver to carry a copy of the vehicle’s authorized passengers help prevent human trafficking?",
-   "published": "2026-12-15T18:38:22+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105194",
-   "title": "No shortcuts to a CDL? Ohio bill targets testing rules",
-   "url": "https://landline.media/no-shortcuts-to-a-cdl-ohio-bill-targets-testing-rules/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "Ohio lawmakers want tougher truck driver rules. See how a bill targets testing, cheating, English skills and who can qualify for a license.",
-   "published": "2026-12-15T18:36:37+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105190",
-   "title": "A seat at the OOIDA table is up for grabs",
-   "url": "https://landline.media/a-seat-at-the-ooida-table-is-up-for-grabs/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "Get to know the seven drivers who are on the ballot as OOIDA members decide on alternate board members. Voting is open through Jan. 31, 2027.",
-   "published": "2026-12-15T18:33:57+00:00"
   }
  ]
 }
