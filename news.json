@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:57:52+00:00",
+ "updated": "2026-12-17T18:19:21+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,21 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=105244",
+   "title": "Truckers to FMCSA: There’s no broker transparency with waivers",
+   "url": "https://landline.media/truckers-to-fmcsa-theres-no-broker-transparency-with-waivers/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "OOIDA says FMCSA’s broker transparency proposal is a step in the right direction, but the agency must prohibit waivers.",
+   "published": "2026-12-17T18:16:23+00:00"
   },
   {
    "id": "https://landline.media/?p=105240",
@@ -1137,22 +1152,6 @@
    ],
    "excerpt": "Spot rates held at $3.78 a mile, within $0.02 of the all-time daily high of $3.80 set on July 5, while the rejection rate climbed to 14.18%—its highest since late September—and the spot-to-contract spread held firmly positive at $0.17 a mile in the weekly series.",
    "published": "2026-12-15T16:40:55+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16581561",
-   "title": "A new risk reality for fleets: 4 ways to protect your safety rating",
-   "url": "https://www.ccjdigital.com/business/growth-strategies/article/16581561/postmontgomery-compliance-how-custom-driver-apps-protect-csa-scores",
-   "source": "CCJ",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "In May 2026, the Supreme Court’s decision in Montgomery v. Caribe Transport II raised the stakes for carriers to maintain acceptable safety ratings. A slip-up could lead shippers and freight brokers to shun carriers with “Conditional” status in one of FMCSA’s seven BASIC assessment categories.",
-   "published": "2026-12-15T16:40:12+00:00"
   }
  ]
 }
