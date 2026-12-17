@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:11:45+00:00",
+ "updated": "2026-12-17T14:36:57+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,78 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588906",
+   "title": "8 trucking, logistics firms file for bankruptcy ahead of holidays",
+   "url": "https://www.freightwaves.com/news/8-trucking-logistics-firms-file-for-bankruptcy-ahead-of-holidays",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Capacity"
+   ],
+   "excerpt": "Eight trucking, logistics and transportation-related companies recently filed for bankruptcy, as financial distress continues to ripple across the freight industry heading into the final weeks of 2026 . The bankruptcy filings span eight states, including Texas, California, Colorado, Massachusetts,…",
+   "published": "2026-12-17T14:20:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588928",
+   "title": "EXCLUSIVE: “Conflict of interest” in Panama terminal bidding, says former FMC chief",
+   "url": "https://www.freightwaves.com/news/exclusive-conflict-of-interest-in-panama-terminal-bidding-says-former-fmc-chief",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [],
+   "excerpt": "The former head of the Federal Maritime Commission charged Panama with a blatant conflict of interest after U.S. companies were excluded from final bidding on operations of ocean shipping terminals at the Panama Canal. “Replacing Chinese terminal operators at the Panama Canal with ones owned by…",
+   "published": "2026-12-17T13:31:00+00:00"
+  },
+  {
+   "id": "https://theloadstar.com/?p=330101",
+   "title": "MSC port switch ends its direct UK-US box shipping connection",
+   "url": "https://theloadstar.com/msc-port-switch-ends-its-direct-uk-us-box-shipping-connection/",
+   "source": "The Loadstar",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Tariffs",
+    "Ports/Rail"
+   ],
+   "excerpt": "The world’s largest box shipping line, MSC, appears to be retreating from the oldest container shipping routes – the westbound transatlantic – revealing today that it will no longer offer a direct call for UK exporters to the US. Currently, MSC offers a Felixstowe call on its Mexico Gulf Express…",
+   "published": "2026-12-17T12:25:39+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588913",
+   "title": "Schiff Blocks The Dalilah Law, A Bill To Pull Commercial Licenses From Drivers In The Country Illegally",
+   "url": "https://www.freightwaves.com/news/schiff-blocks-the-dalilah-law-a-bill-to-pull-commercial-licenses-from-drivers-in-the-country-illegally",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation",
+    "Ports/Rail"
+   ],
+   "excerpt": "A bill that would bar states from issuing commercial driver’s licenses to people in the country illegally, revoke the ones already handed out and require that every CDL knowledge and skills test be given only in English ran straight into a wall on the Senate floor yesterday, when Sen.",
+   "published": "2026-12-17T12:15:00+00:00"
+  },
+  {
+   "id": "https://www.ccjdigital.com/16580432",
+   "title": "Hidden consolidation in ELDs creates industrywide cyber risk",
+   "url": "https://www.ccjdigital.com/technology/cybersecurity/article/16580432/are-whitelabeled-elds-putting-your-fleet-at-risk",
+   "source": "CCJ",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "Beneath the hundreds of electronic logging devices approved for use in U.S. commercial trucks lies a heavily consolidated technology ecosystem that exposes the freight industry to widespread cybersecurity, safety and compliance risks, according to a new report from the National Motor Freight…",
+   "published": "2026-12-17T07:58:00+00:00"
   },
   {
    "id": "https://www.ccjdigital.com/16581984",
@@ -72,6 +144,21 @@
    ],
    "excerpt": "As the New York City Council heads toward a Thursday vote on the Delivery Protection Act (DPA), a government regulation of the parcel delivery sector more sweeping than anything that has come before it anywhere in the U.S., the primary target of the legislation is not backing down from earlier…",
    "published": "2026-12-16T21:32:18+00:00"
+  },
+  {
+   "id": "https://www.ccjdigital.com/16581835",
+   "title": "Senator's effort to push Dalilah Law forward rejected",
+   "url": "https://www.ccjdigital.com/regulations/safety-compliance/article/16581835/senators-effort-to-push-dalilah-law-forward-rejected",
+   "source": "CCJ",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation",
+    "Ports/Rail"
+   ],
+   "excerpt": "U.S. Senator Jim Banks (R-Indiana) said on Wednesday that his attempt to expedite Congressional procedures for his Dalilah Law legislation targeting illegal immigrant truck drivers was shot down. Banks sought unanimous consent on the Senate floor for the Dalilah Law, which would have allowed a full…",
+   "published": "2026-12-16T21:32:03+00:00"
   },
   {
    "id": "https://www.freightwaves.com/?p=588877",
@@ -1078,95 +1165,6 @@
    ],
    "excerpt": "The U.S. signed joint statements with the two countries Monday but did not detail how the pacts would interact with current Trump administration tariffs.",
    "published": "2026-12-15T12:31:00+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16581400",
-   "title": "Permitting relief available for livestock haulers in Wyoming",
-   "url": "https://www.ccjdigital.com/regulations/article/16581400/permitting-relief-available-for-livestock-haulers-in-wyoming",
-   "source": "CCJ",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "Trucking news and briefs for Tuesday, Dec. 15, 2026: Wyoming livestock haulers get more OS/OW relief Wyoming Gov. Mark Gordon has signed an executive order extending an existing order that grants emergency relief permits for oversize and overweight loads of livestock feed and livestock across the…",
-   "published": "2026-12-15T06:54:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588400",
-   "title": "Deputies recover $4.2M in stolen rail cargo, sheriff links four arrested to Sinaloa Cartel",
-   "url": "https://www.freightwaves.com/news/deputies-recover-4-2m-in-stolen-rail-cargo-sheriff-links-four-arrested-to-sinaloa-cartel",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs",
-    "Fraud",
-    "Ports/Rail"
-   ],
-   "excerpt": "California investigators recovered stolen merchandise worth more than $4.2 million, the San Bernardino County Sheriff’s Department estimates. Deputies found the goods at a San Bernardino storage facility. Authorities arrested four people the department says have suspected ties to Mexico’s Sinaloa…",
-   "published": "2026-12-14T22:55:54+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/trump-us-vietnam-trade-deal",
-   "title": "Trump says U.S., Vietnam agree to trade deal",
-   "url": "https://www.ttnews.com/articles/trump-us-vietnam-trade-deal",
-   "source": "Transport Topics",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "President Donald Trump said the U.S. reached a trade deal with Vietnam that eliminates duties on almost all American exports.",
-   "published": "2026-12-14T21:50:00+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/china-xi-us-trump-tariffs",
-   "title": "China's Xi rebukes protectionism after Trump praises tariffs",
-   "url": "https://www.ttnews.com/articles/china-xi-us-trump-tariffs",
-   "source": "Transport Topics",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "It didn’t take long for one of the global economy’s biggest fights to spill over onto the public stage at the Group of 20 summit.",
-   "published": "2026-12-14T21:30:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588574",
-   "title": "Boeing wins tentative 777-8 order from Uzbekistan’s My Freighter",
-   "url": "https://www.freightwaves.com/news/boeing-wins-tentative-777-8-order-from-uzbekistans-my-freighter",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "My Freighter, a startup cargo airline based in Tashkent, Uzbekistan, said Monday it has signed a non-binding letter of intent to purchase five Boeing 777-8 next generation to expand its international route network and cargo capabilities. My Freighter currently operates a fleet of 10 Boeing 767-300…",
-   "published": "2026-12-14T21:10:18+00:00"
-  },
-  {
-   "id": "https://joc.com/article/west-coast-operational-woes-make-their-way-to-chicago-market-6339786",
-   "title": "West Coast operational woes make their way to Chicago market",
-   "url": "https://joc.com/article/west-coast-operational-woes-make-their-way-to-chicago-market-6339786",
-   "source": "JOC",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "Truck drivers say they are concerned about delays in getting ocean boxes from BNSF and Union Pacific in Chicago, which is tied in large part to high rail dwell times in Southern California ports.",
-   "published": "2026-12-14T20:54:14+00:00"
   }
  ]
 }
