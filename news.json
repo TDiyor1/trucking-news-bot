@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:36:57+00:00",
+ "updated": "2026-12-17T15:57:49+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,78 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/fmcsa-removes-10-more-elds",
+   "title": "FMCSA removes 10 more ELDs from approved registry",
+   "url": "https://www.ttnews.com/articles/fmcsa-removes-10-more-elds",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "FMCSA removed 10 more ELDs from its registry Dec. 15 as it continued enforcing federal standards for devices that record truck drivers’ hours of service.",
+   "published": "2026-12-17T15:30:00+00:00"
+  },
+  {
+   "id": "https://www.truckingdive.com/news/3-trucking-business-file-year-end-bankruptcies-in-california-illinois-and/877370/",
+   "title": "3 trucking business file year-end bankruptcies in California, Illinois and Pennsylvania",
+   "url": "https://www.truckingdive.com/news/3-trucking-business-file-year-end-bankruptcies-in-california-illinois-and/877370/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Capacity"
+   ],
+   "excerpt": "Empire Freight Systems, J & L Trucking Service and Tafoya & Sons Transport filed voluntary petitions in court.",
+   "published": "2026-12-17T15:02:00+00:00"
+  },
+  {
+   "id": "https://www.supplychaindive.com/news/tariffs-arent-going-away-anytime-soon-kpmg-trade-chief/877357/",
+   "title": "Tariffs aren’t going away anytime soon: KPMG trade chief",
+   "url": "https://www.supplychaindive.com/news/tariffs-arent-going-away-anytime-soon-kpmg-trade-chief/877357/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "“There’s a lot of revenue being collected from these tariffs that would have to be replaced so I don’t think they’re just going to go away,” KPMG’s Andrew Siciliano said.",
+   "published": "2026-12-17T14:41:41+00:00"
+  },
+  {
+   "id": "https://www.truckingdive.com/news/waabi-autonomous-trucks-delivering-cement-for-crusoe-data-center-project/877168/",
+   "title": "Waabi autonomous trucks delivering cement for Crusoe data center project",
+   "url": "https://www.truckingdive.com/news/waabi-autonomous-trucks-delivering-cement-for-crusoe-data-center-project/877168/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "The developer of self-driving technology is collaborating with Detmar Logistics to haul materials to a construction site in West Texas.",
+   "published": "2026-12-17T14:38:00+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/oil-pipeline-keystone-delays",
+   "title": "Oil pipeline like Keystone XL faces regulatory delays in U.S.",
+   "url": "https://www.ttnews.com/articles/oil-pipeline-keystone-delays",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Diesel"
+   ],
+   "excerpt": "The proposed pipeline would transport roughly 500,000 barrels of Canadian crude daily from Alberta to Wyoming, connecting to another planned line serving Oklahoma.",
+   "published": "2026-12-17T14:31:37+00:00"
   },
   {
    "id": "https://www.freightwaves.com/?p=588906",
@@ -1089,82 +1161,6 @@
    "tags": [],
    "excerpt": "OTR Solutions, one of the trucking industry’s largest factoring companies as well as providing other financial services, is getting a significant new owner that already has deep involvement in logistics. Much of the ownership stake that is now owned by Summit Partners will be acquired by TJC L.P.,…",
    "published": "2026-12-15T14:15:00+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/trucking-ai-hardware-thefts",
-   "title": "Thieves increasingly target trucks carrying AI, crypto gear",
-   "url": "https://www.ttnews.com/articles/trucking-ai-hardware-thefts",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Fraud",
-    "Tech"
-   ],
-   "excerpt": "Trucking companies are deploying enhanced tracking, AI-enabled cameras and stricter driver verification as sophisticated cargo theft schemes challenge law enforcement.",
-   "published": "2026-12-15T13:28:58+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/oil-prices-flows-resilient",
-   "title": "Oil prices extend decline as Hormuz flows remain resilient",
-   "url": "https://www.ttnews.com/articles/oil-prices-flows-resilient",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Diesel"
-   ],
-   "excerpt": "Brent crude fell 0.79%&nbsp;to $84.11&nbsp;a barrel. Brent is still on track for its biggest annual gain since 2021, but the global benchmark has fallen by more than a quarter since the end of October.",
-   "published": "2026-12-15T13:03:38+00:00"
-  },
-  {
-   "id": "https://theloadstar.com/?p=329975",
-   "title": "One year with Kuehne + Nagel – looking forward to (AI-driven) 2027",
-   "url": "https://theloadstar.com/one-year-with-kuehne-nagel-looking-forward-to-ai-driven-2027/",
-   "source": "The Loadstar",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Tech",
-    "Ports/Rail"
-   ],
-   "excerpt": "It is easy to get carried away judging Kuehne + Nagel (K+N) by its eye-catching performance on the stock market this year. M&A… In a town hall* at the start of the fourth quarter (Q4 26), Stefan Paul talked up the success of “Roadmap 2026: 7+ acquisitions”, most notably: IMC in the US, “a very…",
-   "published": "2026-12-15T12:41:25+00:00"
-  },
-  {
-   "id": "https://theloadstar.com/?p=330008",
-   "title": "India’s export push sees new trade deals with Canada and the US",
-   "url": "https://theloadstar.com/indias-export-push-sees-new-trade-deals-with-canada-and-the-us/",
-   "source": "The Loadstar",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs",
-    "Ports/Rail"
-   ],
-   "excerpt": "India is rapidly strengthening its goods export appeal through bilateral trade deals with major economies. Indian government leaders – led by Prime Minister Narendra Modi – have concluded two major breakthroughs in trade relations this week: a comprehensive economic partnership agreement (CEPA)…",
-   "published": "2026-12-15T12:36:32+00:00"
-  },
-  {
-   "id": "https://www.supplychaindive.com/news/us-concludes-tariff-agreement-talks-with-vietnam-india/877235/",
-   "title": "US concludes tariff agreement talks with Vietnam, India",
-   "url": "https://www.supplychaindive.com/news/us-concludes-tariff-agreement-talks-with-vietnam-india/877235/",
-   "source": "Supply Chain Dive",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "The U.S. signed joint statements with the two countries Monday but did not detail how the pacts would interact with current Trump administration tariffs.",
-   "published": "2026-12-15T12:31:00+00:00"
   }
  ]
 }

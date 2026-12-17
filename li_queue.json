@@ -1,4 +1,77 @@
 {
  "last_digest": "2026-12-17",
- "queue": []
+ "queue": [
+  {
+   "id": "https://www.ttnews.com/articles/oil-pipeline-keystone-delays",
+   "title": "Oil pipeline like Keystone XL faces regulatory delays in U.S.",
+   "url": "https://www.ttnews.com/articles/oil-pipeline-keystone-delays",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Diesel"
+   ],
+   "excerpt": "The proposed pipeline would transport roughly 500,000 barrels of Canadian crude daily from Alberta to Wyoming, connecting to another planned line serving Oklahoma.",
+   "published": "2026-12-17T14:31:37+00:00"
+  },
+  {
+   "id": "https://www.truckingdive.com/news/waabi-autonomous-trucks-delivering-cement-for-crusoe-data-center-project/877168/",
+   "title": "Waabi autonomous trucks delivering cement for Crusoe data center project",
+   "url": "https://www.truckingdive.com/news/waabi-autonomous-trucks-delivering-cement-for-crusoe-data-center-project/877168/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "The developer of self-driving technology is collaborating with Detmar Logistics to haul materials to a construction site in West Texas.",
+   "published": "2026-12-17T14:38:00+00:00"
+  },
+  {
+   "id": "https://www.supplychaindive.com/news/tariffs-arent-going-away-anytime-soon-kpmg-trade-chief/877357/",
+   "title": "Tariffs aren’t going away anytime soon: KPMG trade chief",
+   "url": "https://www.supplychaindive.com/news/tariffs-arent-going-away-anytime-soon-kpmg-trade-chief/877357/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "“There’s a lot of revenue being collected from these tariffs that would have to be replaced so I don’t think they’re just going to go away,” KPMG’s Andrew Siciliano said.",
+   "published": "2026-12-17T14:41:41+00:00"
+  },
+  {
+   "id": "https://www.truckingdive.com/news/3-trucking-business-file-year-end-bankruptcies-in-california-illinois-and/877370/",
+   "title": "3 trucking business file year-end bankruptcies in California, Illinois and Pennsylvania",
+   "url": "https://www.truckingdive.com/news/3-trucking-business-file-year-end-bankruptcies-in-california-illinois-and/877370/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Capacity"
+   ],
+   "excerpt": "Empire Freight Systems, J & L Trucking Service and Tafoya & Sons Transport filed voluntary petitions in court.",
+   "published": "2026-12-17T15:02:00+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/fmcsa-removes-10-more-elds",
+   "title": "FMCSA removes 10 more ELDs from approved registry",
+   "url": "https://www.ttnews.com/articles/fmcsa-removes-10-more-elds",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "FMCSA removed 10 more ELDs from its registry Dec. 15 as it continued enforcing federal standards for devices that record truck drivers’ hours of service.",
+   "published": "2026-12-17T15:30:00+00:00"
+  }
+ ]
 }
