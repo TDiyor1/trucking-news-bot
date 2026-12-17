@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:57:54+00:00",
+ "updated": "2026-12-17T19:18:22+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -212,6 +212,20 @@
    ],
    "excerpt": "Empire Freight Systems, J & L Trucking Service and Tafoya & Sons Transport filed voluntary petitions in court.",
    "published": "2026-12-17T15:02:00+00:00"
+  },
+  {
+   "id": "https://www.logisticsmgmt.com/article/shipmatrix_data_highlights_major_parcel_carriers_maintaining_high_on_time_delivery_rates_as_holiday_volumes_hit_records",
+   "title": "ShipMatrix data highlights major parcel carriers maintaining high on-time delivery rates as holiday volumes hit records",
+   "url": "https://www.logisticsmgmt.com/article/shipmatrix_data_highlights_major_parcel_carriers_maintaining_high_on_time_delivery_rates_as_holiday_volumes_hit_records",
+   "source": "Logistics Management",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "Data issued this week by ShipMatrix, a subsidiary of Pittsburgh-based SJ Consulting, highlighted how major parcel delivery services providers again posted strong on-time delivery for online orders over Cyber Week, as deliveries of holiday online shopping reached what the firm said were record…",
+   "published": "2026-12-17T14:57:00+00:00"
   },
   {
    "id": "https://www.supplychaindive.com/news/tariffs-arent-going-away-anytime-soon-kpmg-trade-chief/877357/",
@@ -1136,23 +1150,6 @@
    ],
    "excerpt": "Global container schedule reliability fell for a sixth straight month in November, as on-time arrivals dropped to 22%, the lowest monthly average since June 2022. According to Xeneta’s latest Schedule Reliability Scorecard, the figure is two percentage points below October and 17 points below the…",
    "published": "2026-12-15T17:45:08+00:00"
-  },
-  {
-   "id": "https://www.dat.com/blog/?p=27816",
-   "title": "DAT and Xeneta partner to help shippers benchmark truck and ocean freight",
-   "url": "https://www.dat.com/blog/dat-and-xeneta-partner-to-help-shippers-benchmark-truck-and-ocean-freight",
-   "source": "DAT iQ",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Tech",
-    "Ports/Rail"
-   ],
-   "excerpt": "DAT just announced a partnership with Xeneta, the AI-driven ocean and air freight intelligence platform behind the world’s biggest shippers. Together, the two companies give shippers a complete benchmarking view of their freight network, from the truck at the dock to the container on the water.",
-   "published": "2026-12-15T17:09:46+00:00"
   }
  ]
 }
