@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:18:22+00:00",
+ "updated": "2026-12-17T19:27:54+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,21 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588974",
+   "title": "US container imports reached 2.41 million TEUs in November, up 10.3% year over year",
+   "url": "https://www.freightwaves.com/news/us-container-imports-reached-2-41-million-teus-in-november-up-10-3-year-over-year",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Tariffs",
+    "Ports/Rail"
+   ],
+   "excerpt": "U.S. container imports in November totaled 2,407,104 twenty-foot equivalent units (TEUs), the second-highest November volume on record, according to Descartes Systems Group’s December Global Shipping Report. Volumes fell 10% from October’s all-time high but rose 10.3% from November 2025.",
+   "published": "2026-12-17T18:54:01+00:00"
   },
   {
    "id": "https://joc.com/article/southern-california-cargo-surge-to-extend-well-into-new-year-6341851",
@@ -1136,20 +1151,6 @@
    "tags": [],
    "excerpt": "Get to know the seven drivers who are on the ballot as OOIDA members decide on alternate board members. Voting is open through Jan. 31, 2027.",
    "published": "2026-12-15T18:33:57+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588654",
-   "title": "Global container ship schedule reliability falls to 22%, lowest since June 2022",
-   "url": "https://www.freightwaves.com/news/global-container-ship-schedule-reliability-falls-to-22-lowest-since-june-2022",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "Global container schedule reliability fell for a sixth straight month in November, as on-time arrivals dropped to 22%, the lowest monthly average since June 2022. According to Xeneta’s latest Schedule Reliability Scorecard, the figure is two percentage points below October and 17 points below the…",
-   "published": "2026-12-15T17:45:08+00:00"
   }
  ]
 }
