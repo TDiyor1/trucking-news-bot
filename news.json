@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:57:49+00:00",
+ "updated": "2026-12-17T16:27:53+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,60 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.dcvelocity.com/finance-strategy/mhi-and-deloitte-ai-will-be-the-top-supply-chain-trend-of-2027",
+   "title": "MHI and Deloitte: AI will be the top supply chain trend of 2027",
+   "url": "https://www.dcvelocity.com/finance-strategy/mhi-and-deloitte-ai-will-be-the-top-supply-chain-trend-of-2027",
+   "source": "DC Velocity",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "AI will be the top supply chain trend of 2027, finishing just ahead of workforce, talent shortage and reskilling at No. 2 and inflation and the rising cost of capital at No. 3, according to a survey from MHI and Deloitte. After those top three, cybersecurity, risk management and data security…",
+   "published": "2026-12-17T16:22:32+00:00"
+  },
+  {
+   "id": "https://www.dcvelocity.com/transportation/air/air-cargo/ups-to-add-20-boeing-aircraft-to-its-cargo-fleet",
+   "title": "UPS to add 20 Boeing aircraft to its cargo fleet",
+   "url": "https://www.dcvelocity.com/transportation/air/air-cargo/ups-to-add-20-boeing-aircraft-to-its-cargo-fleet",
+   "source": "DC Velocity",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Capacity"
+   ],
+   "excerpt": "Parcel and logistics giant UPS will add 20 Boeing 777 aircraft to its fleet , saying the move strengthens its global network by expanding capacity and reach for customers in healthcare, high tech, manufacturing, and automotive to move time-sensitive shipments and expand into new markets.",
+   "published": "2026-12-17T16:19:23+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588942",
+   "title": "The Rail Shippers’ Guide to Choosing the Right TMS",
+   "url": "https://www.freightwaves.com/news/the-rail-shippers-guide-to-choosing-the-right-tms",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "Most rail TMS evaluations go wrong the same way: the system tracks shipments but doesn’t understand rail. This 20-page guide shows you how to tell the difference before you select a vendor. Built for shippers moving bulk and break-bulk freight on Class I, regional, and shortline networks, it gives…",
+   "published": "2026-12-17T16:08:43+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588936",
+   "title": "UPS orders Boeing 777 freighter aircraft for first time",
+   "url": "https://www.freightwaves.com/news/ups-orders-boeing-777-freighter-aircraft-for-first-time",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "United Parcel Service on Thursday announced it has placed a major order with Boeing for 20 widebody freighter aircraft, adding the 777 model to its fleet for the first time to support its growth strategy, especially in premium B2B segments such as healthcare, high tech, manufacturing and automotive…",
+   "published": "2026-12-17T15:49:46+00:00"
   },
   {
    "id": "https://www.ttnews.com/articles/fmcsa-removes-10-more-elds",
@@ -1104,63 +1158,6 @@
    "tags": [],
    "excerpt": "Large parcel carriers are smoothly handling record volumes during the peak holiday shipping season with exceedingly high on-time performance levels, reflecting how years of infrastructure investment and lessons learned are translating into fewer delays than ever for shippers.",
    "published": "2026-12-15T15:46:53+00:00"
-  },
-  {
-   "id": "https://www.logisticsmgmt.com/article/national_diesel_average_sees_declines_for_seventh_consecutive_week_reports_eia",
-   "title": "National diesel average sees declines for seventh consecutive week, reports EIA",
-   "url": "https://www.logisticsmgmt.com/article/national_diesel_average_sees_declines_for_seventh_consecutive_week_reports_eia",
-   "source": "Logistics Management",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Diesel"
-   ],
-   "excerpt": "The national average price per gallon of diesel gasoline declined for the seventh consecutive week, according to data issued today by the Department of Energy’s Energy Information Administration (EIA). For the week of December 14, the national average price per gallon, at $5.015, saw a 27.1-cent…",
-   "published": "2026-12-15T15:21:00+00:00"
-  },
-  {
-   "id": "https://www.supplychaindive.com/news/cbp-eases-upcoming-import-rule-changes-after-stakeholder-outcry/877220/",
-   "title": "CBP eases upcoming import rule changes after stakeholder outcry",
-   "url": "https://www.supplychaindive.com/news/cbp-eases-upcoming-import-rule-changes-after-stakeholder-outcry/877220/",
-   "source": "Supply Chain Dive",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "The agency will allow foreign importers to temporarily use a wider range of brokers to comply with the new requirements taking effect Jan. 5.",
-   "published": "2026-12-15T15:13:00+00:00"
-  },
-  {
-   "id": "https://www.truckingdive.com/news/humble-robotics-to-test-self-driving-system-on-california-public-roads/877164/",
-   "title": "Humble Robotics to test self-driving system on California public roads",
-   "url": "https://www.truckingdive.com/news/humble-robotics-to-test-self-driving-system-on-california-public-roads/877164/",
-   "source": "Trucking Dive",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Tech"
-   ],
-   "excerpt": "Securing a permit to test its autonomous technology with a safety driver behind the wheel sets a path toward commercialization, the startup said.",
-   "published": "2026-12-15T14:24:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588613",
-   "title": "OTR Solutions’ new majority owner is TJC, which also owns Echo Global",
-   "url": "https://www.freightwaves.com/news/otr-solutions-new-majority-owner-is-tjc-which-also-owns-echo-global",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "OTR Solutions, one of the trucking industry’s largest factoring companies as well as providing other financial services, is getting a significant new owner that already has deep involvement in logistics. Much of the ownership stake that is now owned by Summit Partners will be acquired by TJC L.P.,…",
-   "published": "2026-12-15T14:15:00+00:00"
   }
  ]
 }
