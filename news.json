@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:04:23+00:00",
+ "updated": "2026-12-17T07:11:45+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,20 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.ccjdigital.com/16581984",
+   "title": "FMCSA fielding comments on proposal to require passenger-authorization docs in-cab",
+   "url": "https://www.ccjdigital.com/regulations/article/16581984/fmcsa-fielding-comments-on-proposal-to-require-passengerauthorization-docs-incab",
+   "source": "CCJ",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "Trucking news and briefs for Thursday, Dec. 17, 2026: FMCSA fielding comments on proposal to require documentation of passenger authorization Following a petition for rulemaking filed earlier this year by the Commercial Vehicle Safety Alliance (CVSA), the Federal Motor Carrier Safety Administration…",
+   "published": "2026-12-17T06:38:00+00:00"
   },
   {
    "id": "https://www.ttnews.com/articles/fmcsa-pushback-broker-transparency",
@@ -1153,20 +1167,6 @@
    ],
    "excerpt": "Truck drivers say they are concerned about delays in getting ocean boxes from BNSF and Union Pacific in Chicago, which is tied in large part to high rail dwell times in Southern California ports.",
    "published": "2026-12-14T20:54:14+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16581412",
-   "title": "Transportation and logistics companies report cost savings using AI",
-   "url": "https://www.ccjdigital.com/technology/artificial-intelligence/article/16581412/fleet-ai-solutions-save-time-cut-operating-costs",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Tech"
-   ],
-   "excerpt": "Artificial intelligence has reduced costs for 68% of transportation and logistics (T&L) organizations—the highest among the industries in Motive’s 2027 Fleet and Physical Operations Outlook, which also included oil and gas, construction, and food and bev.",
-   "published": "2026-12-14T20:35:42+00:00"
   }
  ]
 }
