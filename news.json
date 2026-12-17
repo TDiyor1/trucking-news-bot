@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:28:03+00:00",
+ "updated": "2026-12-17T17:57:52+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,48 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=105240",
+   "title": "One road, two speeds: Is that making highways less safe?",
+   "url": "https://landline.media/one-road-two-speeds-is-that-making-highways-less-safe/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "Two states are revisiting highway speed limits. Here’s why the debate over faster cars and truck rules matters.",
+   "published": "2026-12-17T17:39:31+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=105236",
+   "title": "A joint mistake: trucking company gets surprising delivery",
+   "url": "https://landline.media/a-joint-mistake-trucking-company-gets-surprising-delivery/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "A Florida trucking company got more than they bargained for with a recent load. What they found prompted them to call the cops.",
+   "published": "2026-12-17T16:59:11+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=105232",
+   "title": "Candidates make their case for OOIDA alternate spot",
+   "url": "https://landline.media/candidates-make-their-case-for-ooida-alternate-spot/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "OOIDA has opened voting for this cycle’s alternate board members. Learn more about two of those candidates.",
+   "published": "2026-12-17T16:57:37+00:00"
   },
   {
    "id": "https://www.dcvelocity.com/supply-chain/other-services/reverse-logistics/nrf-holiday-return-rate-to-rise-from-16-8-to-18-6",
@@ -1111,54 +1153,6 @@
    ],
    "excerpt": "In May 2026, the Supreme Court’s decision in Montgomery v. Caribe Transport II raised the stakes for carriers to maintain acceptable safety ratings. A slip-up could lead shippers and freight brokers to shun carriers with “Conditional” status in one of FMCSA’s seven BASIC assessment categories.",
    "published": "2026-12-15T16:40:12+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16581559",
-   "title": "Making fuel economy part of your corporate culture",
-   "url": "https://www.ccjdigital.com/maintenance/components/article/16581559/5-proven-steps-to-improve-fleet-fuel-economy",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Diesel"
-   ],
-   "excerpt": "Regardless of price, fuel represents a significant portion of a fleet’s operating budget. When fuel prices are high, as they are today, controlling how many miles you get from a gallon of fuel takes on even more importance. To get the most miles from a gallon of diesel, fleet managers need to…",
-   "published": "2026-12-15T16:30:45+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588640",
-   "title": "Burq adds Dexa drones to its delivery AI, starting in Dayton",
-   "url": "https://www.freightwaves.com/news/burq-dexa-drone-delivery-dayton",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Tech"
-   ],
-   "excerpt": "Burq named Dexa its first drone delivery provider Tuesday, adding aircraft to a platform whose AI picks a courier for each order from hundreds of ground providers. The partnership begins in Dayton, Ohio, and the companies plan to expand to Columbus after that, according to the release.",
-   "published": "2026-12-15T16:04:43+00:00"
-  },
-  {
-   "id": "https://www.logisticsmgmt.com/article/rising_import_volumes_tight_capacity_push_truckload_spot_rates_higher_in_november_reports_dat_truckload_volume_index",
-   "title": "Rising import volumes, tight capacity push truckload spot rates higher in November, reports DAT Truckload Volume Index",
-   "url": "https://www.logisticsmgmt.com/article/rising_import_volumes_tight_capacity_push_truckload_spot_rates_higher_in_november_reports_dat_truckload_volume_index",
-   "source": "Logistics Management",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Diesel",
-    "Capacity"
-   ],
-   "excerpt": "As diesel prices trended down, spot market rates were mixed in November, with reefer rates coming in at an all-time high, according to the new edition of the DAT Truckload Volume Index, which was released this week by DAT Freight and Analytics. The DAT Truckload Volume Index reflects the change in…",
-   "published": "2026-12-15T16:04:00+00:00"
   }
  ]
 }
