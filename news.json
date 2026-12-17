@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:27:52+00:00",
+ "updated": "2026-12-17T18:57:54+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,50 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://joc.com/article/southern-california-cargo-surge-to-extend-well-into-new-year-6341851",
+   "title": "Southern California cargo surge to extend well into new year",
+   "url": "https://joc.com/article/southern-california-cargo-surge-to-extend-well-into-new-year-6341851",
+   "source": "JOC",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "Overwhelmed by record vessel calls and container volumes, the ports of Los Angeles and Long Beach are experiencing congestion problems on a scale that exceeds the pandemic-era cargo spike.",
+   "published": "2026-12-17T18:53:15+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588955",
+   "title": "Truckers applaud Congress’ passage of foreign connected vehicle ban",
+   "url": "https://www.freightwaves.com/news/truckers-applaud-congress-passage-of-foreign-connected-vehicle-ban",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Regulation",
+    "Tech"
+   ],
+   "excerpt": "The U.S. on Thursday approved restrictions on connected vehicles and related technologies linked to China and three other countries. The new legislation drew praise from trucking advocates who say foreign-sourced technology used in autonomous trucks poses risks to national security and the U.S.…",
+   "published": "2026-12-17T18:26:54+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=588949",
+   "title": "All Nippon Airways bringing freighter operations under one roof",
+   "url": "https://www.freightwaves.com/news/all-nippon-airways-bringing-freighter-operations-under-one-roof",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "Nippon Cargo Airlines is transferring the flying of two Boeing 747-400s under its control from ASL Airlines in Europe to New York-based Atlas Air, bringing the total number of aircraft operated on its behalf by Atlas to seven, according to an executive at one of the companies.",
+   "published": "2026-12-17T18:16:39+00:00"
   },
   {
    "id": "https://landline.media/?p=105244",
@@ -1109,49 +1153,6 @@
    ],
    "excerpt": "DAT just announced a partnership with Xeneta, the AI-driven ocean and air freight intelligence platform behind the world’s biggest shippers. Together, the two companies give shippers a complete benchmarking view of their freight network, from the truck at the dock to the container on the water.",
    "published": "2026-12-15T17:09:46+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588650",
-   "title": "Six weeks of double-digit declines in benchmark diesel price",
-   "url": "https://www.freightwaves.com/news/six-weeks-of-double-digit-declines-in-benchmark-diesel-price",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Diesel"
-   ],
-   "excerpt": "Oil prices have continued their almost relentless decline, though professional analysts are still cautious about whether the lower levels have sticking power. The latest posting for the benchmark price used for most fuel surcharges has taken the Department of Energy/Energy Information…",
-   "published": "2026-12-15T17:08:44+00:00"
-  },
-  {
-   "id": "https://www.truckingdive.com/news/how-3-truck-makers-are-navigating-the-class-8-order-rebound/877195/",
-   "title": "How 3 truck makers are navigating the Class 8 order rebound",
-   "url": "https://www.truckingdive.com/news/how-3-truck-makers-are-navigating-the-class-8-order-rebound/877195/",
-   "source": "Trucking Dive",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "Paccar, Volvo and Daimler Truck North America all saw demand build in Q3, but emissions-rule uncertainty and supplier constraints shaped how each one handled it.",
-   "published": "2026-12-15T17:01:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588646",
-   "title": "SONAR PPI Outlook Rises to 79 on Tightening Truckload Capacity",
-   "url": "https://www.freightwaves.com/news/sonar-ppi-outlook-rises-to-79-on-tightening-truckload-capacity",
-   "source": "FreightWaves SONAR",
-   "audience": [
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Capacity"
-   ],
-   "excerpt": "Spot rates held at $3.78 a mile, within $0.02 of the all-time daily high of $3.80 set on July 5, while the rejection rate climbed to 14.18%—its highest since late September—and the spot-to-contract spread held firmly positive at $0.17 a mile in the weekly series.",
-   "published": "2026-12-15T16:40:55+00:00"
   }
  ]
 }
