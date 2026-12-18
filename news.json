@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:44:19+00:00",
+ "updated": "2026-12-18T18:03:18+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,21 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589050",
+   "title": "CMA CGM in $1 billion Pier 300 Expansion at Port of Los Angeles",
+   "url": "https://www.freightwaves.com/news/cma-cgm-in-1-billion-pier-300-expansion-at-port-of-los-angeles",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Capacity",
+    "Ports/Rail"
+   ],
+   "excerpt": "The CMA CGM Group and Fenix Marine Services have announced plans to modernize the latter’s Pier 300 terminal at the Port of Los Angeles . The project calls for privately-held CMA CGM to invest $500 million, and the Port of Los Angeles another $500 million.",
+   "published": "2026-12-18T17:28:04+00:00"
   },
   {
    "id": "https://www.freightwaves.com/?p=589027",
@@ -1135,18 +1150,6 @@
    ],
    "excerpt": "Authorities near Los Angeles recovered an estimated $200 million in stolen Nvidia computing chips after chasing down a stolen tractor-trailer, investigators said Dec. 15.",
    "published": "2026-12-16T14:32:37+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588792",
-   "title": "US Postal Service rejects trucking safety recommendations after watchdog audit",
-   "url": "https://www.freightwaves.com/news/us-postal-service-rejects-trucking-safety-recommendations-after-watchdog-audit",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "The U.S. Postal Service is allowing some truck drivers with invalid credentials to transport mail and increasingly relying on expedited emergency procedures rather than comprehensive driver vetting, according to a new federal report. The Postal Service’s Office of Inspector General (OIG) released…",
-   "published": "2026-12-16T14:18:56+00:00"
   }
  ]
 }
