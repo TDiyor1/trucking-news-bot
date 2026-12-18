@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:44:29+00:00",
+ "updated": "2026-12-18T19:14:32+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,63 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/epa-final-nox-rule-2027",
+   "title": "EPA finalizes heavy-duty truck NOx emissions rule",
+   "url": "https://www.ttnews.com/articles/epa-final-nox-rule-2027",
+   "source": "Transport Topics",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "The final rule spells out the nonconformance penalties manufacturers must pay for selling engines that exceed the tighter NOx standard.",
+   "published": "2026-12-18T19:10:01+00:00"
+  },
+  {
+   "id": "https://www.ccjdigital.com/16582250",
+   "title": "Start your engines: EPA finalizes truck emissions rules for 2027, ends DEF derates",
+   "url": "https://www.ccjdigital.com/regulations/emissions/article/16582250/epa-finalizes-2027-heavyduty-truck-emissions-rule-ends-def-derates",
+   "source": "CCJ",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Diesel"
+   ],
+   "excerpt": "The Environmental Protection Agency (EPA) on Friday finalized revisions to federal heavy-duty truck emissions compliance requirements for the 2027 model year, rolling back expanded warranty mandates, delaying longer useful-life thresholds and eliminating federally mandated diesel exhaust fluid…",
+   "published": "2026-12-18T19:09:20+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589067",
+   "title": "Moody’s lifts PS Logistics outlook to positive on flatbed rate strength",
+   "url": "https://www.freightwaves.com/news/moodys-lifts-ps-logistics-outlook-to-positive-on-flatbed-rate-strength",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "Flatbed carrier PS Logistics received a positive outlook from Moody’s Ratings on Thursday. Favorable pricing trends due to a crackdown on noncompliant drivers , along with slightly improved demand, were among the factors cited by the ratings agency. Moody’s outlook for PS Logistics’ debt-issuing…",
+   "published": "2026-12-18T18:46:01+00:00"
+  },
+  {
+   "id": "https://www.truckingdive.com/news/mullen-group-projects-ltl-revenue-gain-in-2027/885970/",
+   "title": "Mullen Group projects LTL revenue gain in 2027",
+   "url": "https://www.truckingdive.com/news/mullen-group-projects-ltl-revenue-gain-in-2027/885970/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "The company said modest economic expansion and a continued regulatory pressure will help drive returns for the segment.",
+   "published": "2026-12-18T18:46:00+00:00"
   },
   {
    "id": "https://www.dcvelocity.com/transportation/trucking/parcel-postal-carriers/parcel-shipping-trends-2027",
@@ -1093,63 +1150,6 @@
    ],
    "excerpt": "United States-bound imports remained on the positive growth track in November, for the fourth consecutive month, according to data recently issued by S&P Global Market Intelligence. November imports, at 2.50 million TEU (Twenty-Foot Equivalent Units), posted an 8.3% annual gain, following 14.4% and…",
    "published": "2026-12-16T15:57:00+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16581669",
-   "title": "Unvetted and uninsured truckers are hauling US mail amid lax oversight, watchdog finds",
-   "url": "https://www.ccjdigital.com/regulations/safety-compliance/article/16581669/unvetted-and-uninsured-truckers-are-hauling-us-mail-amid-lax-oversight-watchdog-finds",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "Poor oversight of contracted trucking companies has allowed unvetted drivers, uninsured carriers and banned subcontractors to haul U.S. mail across the country, according to an internal watchdog report released this week. The U.S. Postal Service Office of Inspector General (OIG) found widespread…",
-   "published": "2026-12-16T15:40:00+00:00"
-  },
-  {
-   "id": "https://www.freightcaviar.com/stories/kodiak-hauls-ikea-freight-daily-between-dallas-and-houston-with-no-one-in-the-cab",
-   "title": "Kodiak Hauls IKEA Freight Daily Between Dallas and Houston With No One in the Cab",
-   "url": "https://www.freightcaviar.com/stories/kodiak-hauls-ikea-freight-daily-between-dallas-and-houston-with-no-one-in-the-cab",
-   "source": "Freight Caviar",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Tech"
-   ],
-   "excerpt": "IKEA is Kodiak’s first commercial driverless long-haul customer. The first run for the retailer without a driver took place Dec. 5.",
-   "published": "2026-12-16T15:17:35+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16581681",
-   "title": "Watchdog recommendations and postal service pushback",
-   "url": "https://www.ccjdigital.com/regulations/safety-compliance/article/16581681/watchdog-recommendations-and-postal-service-pushback",
-   "source": "CCJ",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "The U.S. Postal Service Office of Inspector General issued eight recommendations aimed at tightening oversight of contract trucking companies and subcontractors. Postal Service management agreed to implement one recommendation and rejected the remaining seven, sending the disputed items to a formal…",
-   "published": "2026-12-16T15:01:57+00:00"
-  },
-  {
-   "id": "https://www.truckingdive.com/news/estes-express-lines-pilots-renewable-diesel-at-scale-in-texas/876910/",
-   "title": "Estes Express Lines pilots renewable diesel at scale in Texas",
-   "url": "https://www.truckingdive.com/news/estes-express-lines-pilots-renewable-diesel-at-scale-in-texas/876910/",
-   "source": "Trucking Dive",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Diesel"
-   ],
-   "excerpt": "“The case study provided visibility to shippers, 3PLs and our customers of potential book & claim-type opportunities with Estes,” the carrier told Trucking Dive.",
-   "published": "2026-12-16T14:43:00+00:00"
   }
  ]
 }
