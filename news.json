@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:35:23+00:00",
+ "updated": "2026-12-18T23:05:45+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,21 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/epa-nox-exhaust-heater-costs",
+   "title": "Higher exhaust heater costs drive up EPA emissions penalties",
+   "url": "https://www.ttnews.com/articles/epa-nox-exhaust-heater-costs",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "EPA's final 2027 NOx rule raises penalties for noncompliant engines, citing exhaust heater costs, as truck buyers face higher prices.",
+   "published": "2026-12-18T22:37:16+00:00"
   },
   {
    "id": "https://www.ttnews.com/articles/california-wins-foreign-cdls",
@@ -1131,18 +1146,6 @@
    ],
    "excerpt": "Federal and state officials are tightening CDL and English rules. See what is changing and how new laws could affect truck drivers.",
    "published": "2026-12-16T18:50:12+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105211",
-   "title": "Flashing or steady? Another motor carrier seeks brake light exemption",
-   "url": "https://landline.media/flashing-or-steady-another-motor-carrier-seeks-brake-light-exemption/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "Another trucking company is asking for an individual exemption to use flashing brake lights. Is it time to grant Intellistop’s industrywide exemption?",
-   "published": "2026-12-16T18:48:03+00:00"
   }
  ]
 }
