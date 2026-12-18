@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:12:38+00:00",
+ "updated": "2026-12-18T08:44:36+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,46 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://theloadstar.com/?p=330185",
+   "title": "New York wants Amazon to control the parcel, not the driver",
+   "url": "https://theloadstar.com/new-york-wants-amazon-to-control-the-parcel-not-the-driver/",
+   "source": "The Loadstar",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "The Delivery Protection Act would preserve independent delivery businesses, but strip facility operators of the power to manage their subcontracted drivers. For 3PLs, the regulatory question may begin well before the parcel leaves the warehouse. The New York City Council voted 41-8 yesterday,…",
+   "published": "2026-12-18T06:49:44+00:00"
+  },
+  {
+   "id": "https://www.ccjdigital.com/16582231",
+   "title": "Stevens Transport driver, Army vet wins new Kenworth",
+   "url": "https://www.ccjdigital.com/workforce/article/16582231/stevens-transport-driver-army-vet-wins-new-kenworth",
+   "source": "CCJ",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "Trucking news and briefs for Friday, Dec. 18, 2026: Army veteran, Stevens Transport driver wins new Kenworth For the 11th consecutive year, a military veteran new to the trucking industry has been awarded the keys to a new truck as part of the Transition Trucking: Driving for Excellence award…",
+   "published": "2026-12-18T06:30:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589005",
+   "title": "Amazon-directed Delivery Act OK’d in NYC; rocky implementation road",
+   "url": "https://www.freightwaves.com/news/amazon-directed-delivery-act-okd-in-nyc-rocky-implementation-road",
+   "source": "FreightWaves",
+   "audience": [
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "New York–With the Delivery Protection Act (DPA) clearing the New York City Council by a comfortable margin Thursday, a vote that left some Teamsters members sitting in the Council’s upper gallery in tears after a battle that seemed like an uphill climb for many months , the focus will now…",
+   "published": "2026-12-18T02:19:31+00:00"
   },
   {
    "id": "https://www.ttnews.com/articles/nyc-amazon-law-control-workers",
@@ -1110,50 +1150,6 @@
    ],
    "excerpt": "A tractor-trailer hauling oversized logging equipment struck a railroad bridge in New York, a runaway truck wheel hit three vehicles in Canada and police in Oregon sidelined more than 80% of commercial vehicles inspected during a recent enforcement operation .",
    "published": "2026-12-15T21:48:13+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588699",
-   "title": "FMCSA revokes 10 ELDs, gives truckers 60 days to comply",
-   "url": "https://www.freightwaves.com/news/fmcsa-revokes-10-elds-gives-truckers-60-days-to-comply",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "Federal trucking regulators on Tuesday removed 10 electronic logging devices (ELDs) from the agency’s list of registered devices. The Federal Motor Carrier Safety Administration (FMCSA) said the devices were revoked because their providers failed to meet minimum federal requirements governing…",
-   "published": "2026-12-15T20:09:36+00:00"
-  },
-  {
-   "id": "https://www.logisticsmgmt.com/article/november_cass_freight_index_posts_strong_freight_shipments_and_expenditures_gains",
-   "title": "November Cass Freight Index posts strong freight shipments and expenditures gains",
-   "url": "https://www.logisticsmgmt.com/article/november_cass_freight_index_posts_strong_freight_shipments_and_expenditures_gains",
-   "source": "Logistics Management",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "The November edition of the Cass Freight Index, which was issued this week by Cass Freight Systems, saw annual gains, for both freight shipments and expenditures. Many freight transportation and logistics executives and analysts consider the Cass Freight Index, which was established in 1985, to be…",
-   "published": "2026-12-15T20:06:00+00:00"
-  },
-  {
-   "id": "https://theloadstar.com/?p=330031",
-   "title": "Evidence from scaling agents at Anthropic",
-   "url": "https://theloadstar.com/evidence-from-scaling-agents-at-anthropic/",
-   "source": "The Loadstar",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Tech"
-   ],
-   "excerpt": "Anthropic: “What eight months of agents at work tells us about the future of AI in scientific research?” First off: “Agents now substantially outnumber employees at Anthropic. By October 2026, our most-used internal agent platform had about 43,000 agents running at any one time, compared with about…",
-   "published": "2026-12-15T19:27:06+00:00"
   }
  ]
 }
