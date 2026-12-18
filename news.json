@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:14:13+00:00",
+ "updated": "2026-12-18T16:44:17+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,21 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/rheinmetall-shipyard-tampa",
+   "title": "Rheinmetall to build shipyard at Port Tampa Bay",
+   "url": "https://www.ttnews.com/articles/rheinmetall-shipyard-tampa",
+   "source": "Transport Topics",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "The shipyard, which is contingent on the Pentagon buying the firm’s GMF140 warships, would mark Rheinmetall’s entrance into the maritime segment in the U.S.&nbsp;",
+   "published": "2026-12-18T15:56:01+00:00"
   },
   {
    "id": "https://www.supplychaindive.com/news/core-producer-prices-rise-49-spurred-by-tariffs-ai-supply-shocks/886023/",
@@ -1137,20 +1152,6 @@
    ],
    "excerpt": "Federal authorities arrested four men Tuesday in California over an alleged $3.39 million cargo theft conspiracy . An unnamed co-conspirator demanded $10,000 from a logistics company after a shipment of vape products disappeared. The sender threatened to damage merchandise, according to court…",
    "published": "2026-12-16T13:23:45+00:00"
-  },
-  {
-   "id": "https://theloadstar.com/?p=330066",
-   "title": "US cargo giants eye Vietnam’s booming AI exports as local airlines play catch-up",
-   "url": "https://theloadstar.com/us-cargo-giants-eye-vietnams-booming-ai-exports-as-local-airlines-play-catch-up/",
-   "source": "The Loadstar",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Tech"
-   ],
-   "excerpt": "Vietnam’s AI-related airfreight exports to the US more than quadrupled year on year in October, despite its national airline having no long-haul freighters. And two US cargo giants spotted the opportunity – Atlas Air and FedEx have both signed memorandums of understanding with Vietnam Airlines, as…",
-   "published": "2026-12-16T12:34:35+00:00"
   }
  ]
 }
