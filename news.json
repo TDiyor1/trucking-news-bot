@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:14:26+00:00",
+ "updated": "2026-12-18T15:43:17+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,18 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=105277",
+   "title": "IRS keeps fuel break alive",
+   "url": "https://landline.media/irs-keeps-fuel-break-alive/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "Drivers taking advantage of the fuel tax relief granted by the IRS received more good news this holiday season.",
+   "published": "2026-12-18T15:33:52+00:00"
   },
   {
    "id": "https://www.ttnews.com/articles/oil-prices-biggest-2-day-gain",
@@ -1138,21 +1150,6 @@
    ],
    "excerpt": "The Spam and Skippy peanut butter maker faces the greatest risk from higher logistics costs in the first quarter of the current fiscal year, EVP and CFO Ash Bhumbla said.",
    "published": "2026-12-16T12:10:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588736",
-   "title": "UTLX presses antidumping trade case on Mexican rail tank cars",
-   "url": "https://www.freightwaves.com/news/utlx-presses-antidumping-trade-case-on-mexican-rail-tank-cars",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Tariffs",
-    "Ports/Rail"
-   ],
-   "excerpt": "In a rare open letter, Union Tank Car Company President Neil Finn updated customers on the trade remedy petitions that UTLX Manufacturing LLC filed against railway tank car imports from Mexico . The letter comes as a recent preliminary ruling found that Mexican builders likely dumped cars in the…",
-   "published": "2026-12-16T12:00:00+00:00"
   }
  ]
 }
