@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:14:19+00:00",
+ "updated": "2026-12-18T17:44:19+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,18 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589027",
+   "title": "Why trucking fleets keep a TMS their dispatchers bypass",
+   "url": "https://www.freightwaves.com/news/beyondtrucks-galland-fleets-tms-dispatch",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "Most trucking fleets won’t think about a new transportation management system until something forces the question, BeyondTrucks CEO Hans Galland told FreightWaves in an interview on Dec. 9. He estimates that nine in 10 fleets do less than 10% of their actual dispatch work inside the TMS.",
+   "published": "2026-12-18T17:17:47+00:00"
   },
   {
    "id": "https://www.freightwaves.com/?p=589038",
@@ -1135,22 +1147,6 @@
    "tags": [],
    "excerpt": "The U.S. Postal Service is allowing some truck drivers with invalid credentials to transport mail and increasingly relying on expedited emergency procedures rather than comprehensive driver vetting, according to a new federal report. The Postal Service’s Office of Inspector General (OIG) released…",
    "published": "2026-12-16T14:18:56+00:00"
-  },
-  {
-   "id": "https://www.truckingdive.com/news/inflation-recedes-as-declining-energy-costs-offset-broad-price-gains/885912/",
-   "title": "Inflation recedes as declining energy costs offset broad price gains",
-   "url": "https://www.truckingdive.com/news/inflation-recedes-as-declining-energy-costs-offset-broad-price-gains/885912/",
-   "source": "Trucking Dive",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "Price pressures across the economy affirm the Fed’s recent unanimous decision to raise the main rate by a quarter-point for the second time in three months.",
-   "published": "2026-12-16T13:58:00+00:00"
   }
  ]
 }
