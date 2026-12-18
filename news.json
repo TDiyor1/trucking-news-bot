@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:14:32+00:00",
+ "updated": "2026-12-18T19:44:32+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,33 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://joc.com/article/stb-orders-up-to-redo-internal-investigation-into-vena-comments-6342724",
+   "title": "STB orders UP to redo internal investigation into Vena comments",
+   "url": "https://joc.com/article/stb-orders-up-to-redo-internal-investigation-into-vena-comments-6342724",
+   "source": "JOC",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Rates",
+    "Ports/Rail"
+   ],
+   "excerpt": "The regulator said it found the railroad’s initial probe of the CEO’s comments about raising rates on shippers who oppose the merger with Norfolk Southern to be inadequate.",
+   "published": "2026-12-18T19:41:14+00:00"
+  },
+  {
+   "id": "https://www.truckingdive.com/news/epa-finalizes-emissions-requirements-for-heavy-duty-truck-engines/886318/",
+   "title": "EPA finalizes emissions requirements for heavy-duty truck engines",
+   "url": "https://www.truckingdive.com/news/epa-finalizes-emissions-requirements-for-heavy-duty-truck-engines/886318/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "The long-awaited action provides carriers, OEMs with clarity that could generate an estimated $18 billion in savings for the trucking industry.",
+   "published": "2026-12-18T19:19:00+00:00"
   },
   {
    "id": "https://www.ttnews.com/articles/epa-final-nox-rule-2027",
@@ -43,6 +70,21 @@
    ],
    "excerpt": "The Environmental Protection Agency (EPA) on Friday finalized revisions to federal heavy-duty truck emissions compliance requirements for the 2027 model year, rolling back expanded warranty mandates, delaying longer useful-life thresholds and eliminating federally mandated diesel exhaust fluid…",
    "published": "2026-12-18T19:09:20+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589073",
+   "title": "C.H. Robinson request for new trial in Texas nuclear verdict rejected",
+   "url": "https://www.freightwaves.com/news/c-h-robinson-request-for-new-trial-in-texas-nuclear-verdict-rejected",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "The Texas county judge who affirmed the more than $600 million nuclear verdict from July that mostly hit C.H. Robinson has rejected the 3PL giant’s request for a new trial and for the judgment to be modified. In decisions handed down in the past week in the County Court of Dallas County, Judge…",
+   "published": "2026-12-18T18:58:01+00:00"
   },
   {
    "id": "https://www.freightwaves.com/?p=589067",
@@ -1103,53 +1145,6 @@
    ],
    "excerpt": "Dana Inc. will own 51% of a new joint venture with PACCAR Inc. that will make axles and drivelines for Kenworth and Peterbilt trucks at a Dana plant in Escobedo, Mexico, the companies announced Tuesday . PACCAR owns the remaining 49% and is investing in the business.",
    "published": "2026-12-16T16:25:30+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16581605",
-   "title": "AI-enabled freight marketplace eliminates the middlemen",
-   "url": "https://www.ccjdigital.com/technology/load-bidding-and-contracts/article/16581605/direct-shippercarrier-platform-eliminates-brokers",
-   "source": "CCJ",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Tech"
-   ],
-   "excerpt": "A freight industry veteran has launched a new platform that directly connects shippers and carriers, using AI to automate the work in between that has traditionally belonged to brokers. But Freight Company isn’t a broker. It’s a direct shipper-to-carrier marketplace that eliminates the labor, risk…",
-   "published": "2026-12-16T16:13:07+00:00"
-  },
-  {
-   "id": "https://www.truckingdive.com/news/freight-boom-unlikely-in-27-but-no-recession-either/885991/",
-   "title": "Freight boom unlikely in ’27, but no recession either",
-   "url": "https://www.truckingdive.com/news/freight-boom-unlikely-in-27-but-no-recession-either/885991/",
-   "source": "Trucking Dive",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Capacity"
-   ],
-   "excerpt": "The current supply-driven recovery will likely continue as signs point to more capacity contraction, according to ATA’s Bob Costello.",
-   "published": "2026-12-16T16:01:00+00:00"
-  },
-  {
-   "id": "https://www.logisticsmgmt.com/article/u.s_bound_imports_extend_growth_streak_to_four_months_in_november_reports_sp_global_market_intelligence",
-   "title": "U.S.-bound imports extend growth streak to four months in November, reports S&P Global Market Intelligence",
-   "url": "https://www.logisticsmgmt.com/article/u.s_bound_imports_extend_growth_streak_to_four_months_in_november_reports_sp_global_market_intelligence",
-   "source": "Logistics Management",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "United States-bound imports remained on the positive growth track in November, for the fourth consecutive month, according to data recently issued by S&P Global Market Intelligence. November imports, at 2.50 million TEU (Twenty-Foot Equivalent Units), posted an 8.3% annual gain, following 14.4% and…",
-   "published": "2026-12-16T15:57:00+00:00"
   }
  ]
 }
