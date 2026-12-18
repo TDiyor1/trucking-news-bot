@@ -1,4 +1,22 @@
 {
  "last_digest": "2026-12-18",
- "queue": []
+ "queue": [
+  {
+   "id": "https://www.supplychaindive.com/news/core-producer-prices-rise-49-spurred-by-tariffs-ai-supply-shocks/886023/",
+   "title": "Core producer prices rise 4.9%, spurred by tariffs, AI supply shocks",
+   "url": "https://www.supplychaindive.com/news/core-producer-prices-rise-49-spurred-by-tariffs-ai-supply-shocks/886023/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs",
+    "Tech"
+   ],
+   "excerpt": "“Inflation is persistently too high, and its risks are tilted to the upside,” John Williams, president of the Federal Reserve Bank of New York, said in a speech.",
+   "published": "2026-12-18T15:41:33+00:00"
+  }
+ ]
 }

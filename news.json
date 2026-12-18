@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:43:17+00:00",
+ "updated": "2026-12-18T15:44:09+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,23 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.supplychaindive.com/news/core-producer-prices-rise-49-spurred-by-tariffs-ai-supply-shocks/886023/",
+   "title": "Core producer prices rise 4.9%, spurred by tariffs, AI supply shocks",
+   "url": "https://www.supplychaindive.com/news/core-producer-prices-rise-49-spurred-by-tariffs-ai-supply-shocks/886023/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs",
+    "Tech"
+   ],
+   "excerpt": "“Inflation is persistently too high, and its risks are tilted to the upside,” John Williams, president of the Federal Reserve Bank of New York, said in a speech.",
+   "published": "2026-12-18T15:41:33+00:00"
   },
   {
    "id": "https://landline.media/?p=105277",
@@ -1134,22 +1151,6 @@
    ],
    "excerpt": "Vietnam’s AI-related airfreight exports to the US more than quadrupled year on year in October, despite its national airline having no long-haul freighters. And two US cargo giants spotted the opportunity – Atlas Air and FedEx have both signed memorandums of understanding with Vietnam Airlines, as…",
    "published": "2026-12-16T12:34:35+00:00"
-  },
-  {
-   "id": "https://www.supplychaindive.com/news/hormel-renegotiates-freight-rates-taps-productivity-to-curb-costs/885933/",
-   "title": "Hormel renegotiates freight rates, taps productivity to curb costs",
-   "url": "https://www.supplychaindive.com/news/hormel-renegotiates-freight-rates-taps-productivity-to-curb-costs/885933/",
-   "source": "Supply Chain Dive",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "The Spam and Skippy peanut butter maker faces the greatest risk from higher logistics costs in the first quarter of the current fiscal year, EVP and CFO Ash Bhumbla said.",
-   "published": "2026-12-16T12:10:00+00:00"
   }
  ]
 }
