@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:44:32+00:00",
+ "updated": "2026-12-18T20:29:07+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,20 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.ccjdigital.com/16581618",
+   "title": "Diesel prices set to end 2026 near $5 after record-shattering surge",
+   "url": "https://www.ccjdigital.com/business/outlook-and-benchmarking/article/16581618/us-diesel-prices-in-2026-record-highs-weekly-trends-yearend-drop",
+   "source": "CCJ",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Diesel"
+   ],
+   "excerpt": "U.S. retail diesel prices are poised to close out 2026 around $5 a gallon following a volatile year that saw pump prices nearly double from January lows to an all-time record high in September, according to federal data released Tuesday. The national average for on-highway No.",
+   "published": "2026-12-18T19:52:00+00:00"
   },
   {
    "id": "https://joc.com/article/stb-orders-up-to-redo-internal-investigation-into-vena-comments-6342724",
@@ -1131,20 +1145,6 @@
    ],
    "excerpt": "The Association of American Railroads (AAR) reported that total U.S. rail traffic rose 6.3% in the week ending Dec. 12, compared with the same week a year ago. Intermodal volume improved 7%, while carload traffic gained 5.3%. (Chart: AAR) Eight of the 10 carload commodity groups grew from the same…",
    "published": "2026-12-16T18:30:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588819",
-   "title": "Dana, PACCAR form axle joint venture for Kenworth, Peterbilt",
-   "url": "https://www.freightwaves.com/news/dana-paccar-axle-joint-venture",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "Dana Inc. will own 51% of a new joint venture with PACCAR Inc. that will make axles and drivelines for Kenworth and Peterbilt trucks at a Dana plant in Escobedo, Mexico, the companies announced Tuesday . PACCAR owns the remaining 49% and is investing in the business.",
-   "published": "2026-12-16T16:25:30+00:00"
   }
  ]
 }
