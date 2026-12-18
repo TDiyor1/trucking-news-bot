@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:29:07+00:00",
+ "updated": "2026-12-18T22:35:23+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,35 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/california-wins-foreign-cdls",
+   "title": "California wins court battle over foreign truckers’ CDLs",
+   "url": "https://www.ttnews.com/articles/california-wins-foreign-cdls",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "A court ruled that California can resume issuing non-domiciled commercial driver licenses to foreign truckers and is entitled to $31.2 million withheld by FMCSA.",
+   "published": "2026-12-18T21:50:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589077",
+   "title": "Insider fuel theft costs rise for fleets amid record diesel prices , Relay Payments says",
+   "url": "https://www.freightwaves.com/news/relay-payments-pulse-insider-fuel-theft",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Diesel",
+    "Fraud"
+   ],
+   "excerpt": "Relay Payments says fleets signed up for Relay Pulse at a record pace this fall, a tool aimed at fuel theft by a fleet’s own drivers and office staff . This comes as high diesel prices made each stolen fill more expensive. Pulse checks a fuel purchase against data from the truck’s electronic…",
+   "published": "2026-12-18T20:52:02+00:00"
   },
   {
    "id": "https://www.ccjdigital.com/16581618",
@@ -1114,37 +1143,6 @@
    "tags": [],
    "excerpt": "Another trucking company is asking for an individual exemption to use flashing brake lights. Is it time to grant Intellistop’s industrywide exemption?",
    "published": "2026-12-16T18:48:03+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/rush-targets-ai-growth-2027",
-   "title": "Rush Enterprises targets growth through AI, aftermarket",
-   "url": "https://www.ttnews.com/articles/rush-targets-ai-growth-2027",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Tech"
-   ],
-   "excerpt": "Heading into 2027, the company is contending with an uneven freight market and uncertainty over upcoming emissions rules that cloud the outlook for truck sales.",
-   "published": "2026-12-16T18:37:53+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588857",
-   "title": "Weekly rail intermodal volume up 7% as steel, vehicles lead carload growth",
-   "url": "https://www.freightwaves.com/news/weekly-rail-intermodal-volume-up-7-as-steel-vehicles-lead-carload-growth",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "The Association of American Railroads (AAR) reported that total U.S. rail traffic rose 6.3% in the week ending Dec. 12, compared with the same week a year ago. Intermodal volume improved 7%, while carload traffic gained 5.3%. (Chart: AAR) Eight of the 10 carload commodity groups grew from the same…",
-   "published": "2026-12-16T18:30:00+00:00"
   }
  ]
 }
