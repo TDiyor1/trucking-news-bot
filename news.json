@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:05:25+00:00",
+ "updated": "2026-12-19T00:35:29+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,21 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589094",
+   "title": "Changes in EPA ‘27 going through with earlier proposals",
+   "url": "https://www.freightwaves.com/news/changes-in-epa-27-going-through-with-earlier-proposals",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Diesel",
+    "Regulation"
+   ],
+   "excerpt": "The final rule on the regulation of nitrogen oxide (NoX) emissions known as EPA ’27 has adopted all the proposed major changes first rolled out in the summer. The amendments to the rule that targets NoX emissions in diesel engines starting with model year 2027–hence, the EPA ’27 name–had several…",
+   "published": "2026-12-18T23:41:02+00:00"
   },
   {
    "id": "https://www.ttnews.com/articles/epa-nox-exhaust-heater-costs",
@@ -1132,20 +1147,6 @@
    "tags": [],
    "excerpt": "NHTSA released its traffic fatality data for the first nine months of 2026. The agency intends to “combat unacceptable number of deaths.”",
    "published": "2026-12-16T18:52:35+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105215",
-   "title": "No CDL shortcuts: States tighten driver rules",
-   "url": "https://landline.media/no-cdl-shortcuts-states-tighten-driver-rules/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "Federal and state officials are tightening CDL and English rules. See what is changing and how new laws could affect truck drivers.",
-   "published": "2026-12-16T18:50:12+00:00"
   }
  ]
 }
