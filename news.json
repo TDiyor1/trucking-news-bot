@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:32:33+00:00",
+ "updated": "2026-12-19T19:47:24+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,20 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589099",
+   "title": "EPA ’27 Promises Truckers Billions In Savings, But Does The Warranty Rollback Shift The Real Risk To Small Carriers?",
+   "url": "https://www.freightwaves.com/news/epa-27-promises-truckers-billions-in-savings-but-does-the-warranty-rollback-shift-the-real-risk-to-small-carriers",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "When the Environmental Protection Agency finalized its EPA ’27 rule on Friday, the number the administration wanted in every headline was a dollar figure, roughly $18 billion in savings for the trucking industry and as much as $6,000 shaved off the price of a new truck, but the figure that actually…",
+   "published": "2026-12-19T18:33:38+00:00"
   },
   {
    "id": "https://www.ttnews.com/articles/fleet-ai-coaching-tools-2027",
@@ -1132,21 +1146,6 @@
    ],
    "excerpt": "A man who defrauded the U.S. Postal Service of nearly $1 million by billing for no-show trucking assignments was sentenced Wednesday to 33 months in federal prison, the U.S. Department of Justice said. Khayyam Arif Oglu Farajob, 40, an Azerbaijani national, was sentenced in U.S.",
    "published": "2026-12-16T19:10:30+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105223",
-   "title": "Is your ELD still compliant?",
-   "url": "https://landline.media/is-your-eld-still-compliant/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation",
-    "Tech"
-   ],
-   "excerpt": "FMCSA purge of non-compliant electronic logging devices continues. If you’re using one of these 10 ELDs, your device is no longer compliant.",
-   "published": "2026-12-16T18:54:15+00:00"
   }
  ]
 }
