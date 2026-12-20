@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:58:23+00:00",
+ "updated": "2026-12-20T01:51:36+00:00",
  "items": [
   {
    "id": "https://www.ttnews.com/articles/protect-your-business",
@@ -14,6 +14,23 @@
    ],
    "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
    "published": "2026-12-21T05:00:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589034",
+   "title": "Why truckload capacity didn’t recover in 2026",
+   "url": "https://www.freightwaves.com/news/why-truckload-capacity-didnt-recover-in-2026",
+   "source": "FreightWaves SONAR",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Rates",
+    "Capacity"
+   ],
+   "excerpt": "Chart of the Week: SONAR Accepted Volume Index, SONAR Tender Volume Index – USA SONAR : ASTVI.USA, STVI.USA Accepted tender volumes are flat compared with last year, while total tenders (accepted and rejected) are up about 4%. In other words, carriers can’t handle any more freight than they did a…",
+   "published": "2026-12-20T01:30:00+00:00"
   },
   {
    "id": "https://www.freightwaves.com/?p=589099",
@@ -1132,20 +1149,6 @@
    ],
    "excerpt": "Volkswagen's supervisory board approved a $4 billion factory in the U.S. for its Audi brand, part of an effort to reduce exposure to trade tariffs.",
    "published": "2026-12-16T19:25:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588836",
-   "title": "Florida truck broker sentenced to prison for $1M no-show USPS jobs",
-   "url": "https://www.freightwaves.com/news/florida-truck-broker-sentenced-to-prison-for-1m-no-show-usps-jobs",
-   "source": "FreightWaves",
-   "audience": [
-    "Broker"
-   ],
-   "tags": [
-    "Fraud"
-   ],
-   "excerpt": "A man who defrauded the U.S. Postal Service of nearly $1 million by billing for no-show trucking assignments was sentenced Wednesday to 33 months in federal prison, the U.S. Department of Justice said. Khayyam Arif Oglu Farajob, 40, an Azerbaijani national, was sentenced in U.S.",
-   "published": "2026-12-16T19:10:30+00:00"
   }
  ]
 }
