@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-21T15:27:53+00:00",
+ "updated": "2026-12-21T15:57:31+00:00",
  "items": [
+  {
+   "id": "https://www.ccjdigital.com/16582508",
+   "title": "Inside EPA's $29 billion cost shift for small fleets and independent truckers",
+   "url": "https://www.ccjdigital.com/regulations/emissions/article/16582508/2027-emissions-rule-who-really-pays-the-price",
+   "source": "CCJ",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Diesel",
+    "Regulation"
+   ],
+   "excerpt": "Less than two weeks before the Jan. 1 start of the model year 2027 emissions cycle, the U.S. Environmental Protection Agency (EPA) finalized sweeping revisions last week to its heavy-duty truck emissions rule. The headline figure from EPA's Dec. 18 final rule is $18 billion in overall regulatory…",
+   "published": "2026-12-21T15:24:28+00:00"
+  },
   {
    "id": "https://www.truckingdive.com/news/campbells-freight-costs-pushed-higher-by-truck-driver-shortage/886346/",
    "title": "Campbell’s freight costs pushed higher by truck driver shortage",
@@ -1132,20 +1147,6 @@
    ],
    "excerpt": "A bill that would bar states from issuing commercial driver’s licenses to people in the country illegally, revoke the ones already handed out and require that every CDL knowledge and skills test be given only in English ran straight into a wall on the Senate floor yesterday, when Sen.",
    "published": "2026-12-17T12:15:00+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16580432",
-   "title": "Hidden consolidation in ELDs creates industrywide cyber risk",
-   "url": "https://www.ccjdigital.com/technology/cybersecurity/article/16580432/are-whitelabeled-elds-putting-your-fleet-at-risk",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Tech"
-   ],
-   "excerpt": "Beneath the hundreds of electronic logging devices approved for use in U.S. commercial trucks lies a heavily consolidated technology ecosystem that exposes the freight industry to widespread cybersecurity, safety and compliance risks, according to a new report from the National Motor Freight…",
-   "published": "2026-12-17T07:58:00+00:00"
   }
  ]
 }
