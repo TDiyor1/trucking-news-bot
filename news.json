@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-21T21:18:11+00:00",
+ "updated": "2026-12-21T21:37:47+00:00",
  "items": [
+  {
+   "id": "https://www.dcvelocity.com/material-handling/ergonomic-assist-equipment/cranes/port-of-virginia-replaces-fossil-fuel-harbor-cranes-with-battery-powered-units",
+   "title": "Port of Virginia replaces fossil-fuel harbor cranes with battery-powered units",
+   "url": "https://www.dcvelocity.com/material-handling/ergonomic-assist-equipment/cranes/port-of-virginia-replaces-fossil-fuel-harbor-cranes-with-battery-powered-units",
+   "source": "DC Velocity",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "The Port of Virginia has purchased two all-electric mobile harbor cranes to be used in the container handling operation at Richmond Marine Terminal (RMT) , saying the move marks another step forward in its commitment to be the first net-zero emissions port operation in the nation.",
+   "published": "2026-12-21T21:34:37+00:00"
+  },
   {
    "id": "https://joc.com/article/new-us-rule-could-speed-rail-transfers-at-mexican-border-6343606",
    "title": "New US rule could speed rail transfers at Mexican border",
@@ -1141,22 +1155,6 @@
    ],
    "excerpt": "Overwhelmed by record vessel calls and container volumes, the ports of Los Angeles and Long Beach are experiencing congestion problems on a scale that exceeds the pandemic-era cargo spike.",
    "published": "2026-12-17T18:53:15+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588955",
-   "title": "Truckers applaud Congress’ passage of foreign connected vehicle ban",
-   "url": "https://www.freightwaves.com/news/truckers-applaud-congress-passage-of-foreign-connected-vehicle-ban",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Regulation",
-    "Tech"
-   ],
-   "excerpt": "The U.S. on Thursday approved restrictions on connected vehicles and related technologies linked to China and three other countries. The new legislation drew praise from trucking advocates who say foreign-sourced technology used in autonomous trucks poses risks to national security and the U.S.…",
-   "published": "2026-12-17T18:26:54+00:00"
   }
  ]
 }
