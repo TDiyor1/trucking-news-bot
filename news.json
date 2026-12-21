@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-21T22:48:22+00:00",
+ "updated": "2026-12-21T23:18:19+00:00",
  "items": [
+  {
+   "id": "https://www.dat.com/blog/?p=27844",
+   "title": "Reefer Report: California rates to the East Coast jump as much as 27% week over week while Chicago falls",
+   "url": "https://www.dat.com/blog/reefer-report-california-rates-to-the-east-coast-jump-as-much-as-27-week-over-week-while-chicago-falls",
+   "source": "DAT iQ",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Rates",
+    "Diesel"
+   ],
+   "excerpt": "Reefer spot linehaul rates paid to carriers averaged $2.90 per mile last week, minus fuel, up 1.6%, or $0.04 per mile, from the week before. Rates climbed 28.2%, or $0.64 per mile, year over year and held 33.0%, or $0.72 per mile, above the nine-year seasonal average of $2.18 per mile, near the top…",
+   "published": "2026-12-21T23:08:03+00:00"
+  },
+  {
+   "id": "https://www.dat.com/blog/?p=27841",
+   "title": "Flatbed Report: Rates are outrunning freight volume, and capacity is the reason",
+   "url": "https://www.dat.com/blog/flatbed-report-rates-are-outrunning-freight-volume-and-capacity-is-the-reason",
+   "source": "DAT iQ",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Rates",
+    "Diesel",
+    "Capacity"
+   ],
+   "excerpt": "Flatbed spot linehaul rates paid to carriers averaged $2.79 per mile last week, minus fuel, up 3.1%, or $0.09 per mile, from the week before. Rates climbed 32.0%, or $0.68 per mile, year over year and held 33.9%, or $0.71 per mile, above the nine-year seasonal average of $2.08 per mile and finished…",
+   "published": "2026-12-21T23:01:39+00:00"
+  },
   {
    "id": "https://www.dat.com/blog/?p=27838",
    "title": "Dry Van Report: The tariff pull-forward is over, and the West Coast feels it first",
@@ -1123,36 +1156,6 @@
    "tags": [],
    "excerpt": "New York–With the Delivery Protection Act (DPA) clearing the New York City Council by a comfortable margin Thursday, a vote that left some Teamsters members sitting in the Council’s upper gallery in tears after a battle that seemed like an uphill climb for many months , the focus will now…",
    "published": "2026-12-18T02:19:31+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/nyc-amazon-law-control-workers",
-   "title": "NYC Council passes bill to curb Amazon delivery control",
-   "url": "https://www.ttnews.com/articles/nyc-amazon-law-control-workers",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "New York City lawmakers approved legislation backed by Mayor Zohran Mamdani requiring Amazon to give up control over thousands of workers employed by its delivery partners.",
-   "published": "2026-12-17T22:00:00+00:00"
-  },
-  {
-   "id": "https://joc.com/article/cma-cgm-backs-1-billion-expansion-of-pier-300-terminal-in-los-angeles-6341930",
-   "title": "CMA CGM backs $1 billion expansion of Pier 300 terminal in Los Angeles",
-   "url": "https://joc.com/article/cma-cgm-backs-1-billion-expansion-of-pier-300-terminal-in-los-angeles-6341930",
-   "source": "JOC",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Capacity",
-    "Ports/Rail"
-   ],
-   "excerpt": "The shipping conglomerate and the Port of Los Angeles will split the cost of the project to expand the terminal's container capacity by 30%, or 600,000 TEUs, by early 2030.",
-   "published": "2026-12-17T21:52:14+00:00"
   }
  ]
 }
