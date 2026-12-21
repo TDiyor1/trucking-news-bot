@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-21T16:57:35+00:00",
+ "updated": "2026-12-21T17:27:38+00:00",
  "items": [
+  {
+   "id": "https://www.dcvelocity.com/supply-chain/other-services/safety-security/cargo-criminals-are-using-fraudulent-delivery-instructions-verisk-says",
+   "title": "Cargo criminals are using fraudulent delivery instructions, Verisk says",
+   "url": "https://www.dcvelocity.com/supply-chain/other-services/safety-security/cargo-criminals-are-using-fraudulent-delivery-instructions-verisk-says",
+   "source": "DC Velocity",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Fraud"
+   ],
+   "excerpt": "Criminals are using fraudulent delivery instructions to redirect freight already in transit, according to a warning by Verisk CargoNet to shippers, brokers, and carriers. The tactic comes as the holiday shipping season is already well underway, and it adds to longstanding holiday cargo theft risks,…",
+   "published": "2026-12-21T17:23:32+00:00"
+  },
   {
    "id": "https://landline.media/?p=105291",
    "title": "Missouri truckers could get more power to fight bad tow bills",
@@ -1131,20 +1147,6 @@
    "tags": [],
    "excerpt": "United Parcel Service on Thursday announced it has placed a major order with Boeing for 20 widebody freighter aircraft, adding the 777 model to its fleet for the first time to support its growth strategy, especially in premium B2B segments such as healthcare, high tech, manufacturing and automotive…",
    "published": "2026-12-17T15:49:46+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/fmcsa-removes-10-more-elds",
-   "title": "FMCSA removes 10 more ELDs from approved registry",
-   "url": "https://www.ttnews.com/articles/fmcsa-removes-10-more-elds",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "FMCSA removed 10 more ELDs from its registry Dec. 15 as it continued enforcing federal standards for devices that record truck drivers’ hours of service.",
-   "published": "2026-12-17T15:30:00+00:00"
   }
  ]
 }
