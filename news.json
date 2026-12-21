@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-21T19:27:41+00:00",
+ "updated": "2026-12-21T19:57:43+00:00",
  "items": [
+  {
+   "id": "https://www.ttnews.com/articles/port-truckers-rail-backlogs",
+   "title": "Port truckers face rail backlogs despite import decline",
+   "url": "https://www.ttnews.com/articles/port-truckers-rail-backlogs",
+   "source": "Transport Topics",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "Descartes Systems Group reported in its monthly global shipping report that U.S. container import volume fell 10% from October’s all-time high.",
+   "published": "2026-12-21T19:41:53+00:00"
+  },
   {
    "id": "https://www.ccjdigital.com/16582542",
    "title": "Canadian trailer OEMs hammered in final U.S. dumping margins",
@@ -1140,20 +1154,6 @@
    "tags": [],
    "excerpt": "Two states are revisiting highway speed limits. Here’s why the debate over faster cars and truck rules matters.",
    "published": "2026-12-17T17:39:31+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105236",
-   "title": "A joint mistake: trucking company gets surprising delivery",
-   "url": "https://landline.media/a-joint-mistake-trucking-company-gets-surprising-delivery/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "A Florida trucking company got more than they bargained for with a recent load. What they found prompted them to call the cops.",
-   "published": "2026-12-17T16:59:11+00:00"
   }
  ]
 }
