@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-21T18:27:41+00:00",
+ "updated": "2026-12-21T18:57:42+00:00",
  "items": [
+  {
+   "id": "https://www.ccjdigital.com/16582542",
+   "title": "Canadian trailer OEMs hammered in final U.S. dumping margins",
+   "url": "https://www.ccjdigital.com/trucks/trailers/article/16582542/us-sets-final-vantype-trailer-tariffs-on-canada-and-mexico",
+   "source": "CCJ",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "The U.S. Department of Commerce announced final determinations Dec. 18 imposing antidumping duties on certain van-type trailers and subassemblies imported from Canada and Mexico, along with countervailing duties on Mexican imports. Under the final rulings, Canadian exporters face estimated…",
+   "published": "2026-12-21T18:31:16+00:00"
+  },
   {
    "id": "https://www.ttnews.com/articles/freight-november-2026",
    "title": "Refrigerated truckload spot rates hit November record",
@@ -1138,20 +1154,6 @@
    "tags": [],
    "excerpt": "A Florida trucking company got more than they bargained for with a recent load. What they found prompted them to call the cops.",
    "published": "2026-12-17T16:59:11+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105232",
-   "title": "Candidates make their case for OOIDA alternate spot",
-   "url": "https://landline.media/candidates-make-their-case-for-ooida-alternate-spot/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "OOIDA has opened voting for this cycle’s alternate board members. Learn more about two of those candidates.",
-   "published": "2026-12-17T16:57:37+00:00"
   }
  ]
 }
