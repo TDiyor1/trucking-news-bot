@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-21T22:18:10+00:00",
+ "updated": "2026-12-21T22:48:22+00:00",
  "items": [
+  {
+   "id": "https://www.dat.com/blog/?p=27838",
+   "title": "Dry Van Report: The tariff pull-forward is over, and the West Coast feels it first",
+   "url": "https://www.dat.com/blog/dry-van-report-the-tariff-pull-forward-is-over-and-the-west-coast-feels-it-first",
+   "source": "DAT iQ",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Rates",
+    "Diesel",
+    "Tariffs"
+   ],
+   "excerpt": "Dry van spot linehaul rates paid to carriers averaged $2.55 per mile last week, minus fuel, up 2.5%, or $0.06 per mile, from the week before. Rates climbed 31.3%, or $0.61 per mile, year over year and held 34.8%, or $0.66 per mile, above the nine-year seasonal average of $1.89 per mile, near the…",
+   "published": "2026-12-21T22:18:15+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=589143",
    "title": "Tow crew spots package after Illinois truck crash, leading police to 110 pounds of suspected drugs",
@@ -1136,21 +1153,6 @@
    ],
    "excerpt": "The shipping conglomerate and the Port of Los Angeles will split the cost of the project to expand the terminal's container capacity by 30%, or 600,000 TEUs, by early 2030.",
    "published": "2026-12-17T21:52:14+00:00"
-  },
-  {
-   "id": "https://www.supplychaindive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886050/",
-   "title": "New York City passes bill tightening oversight on Amazon delivery model",
-   "url": "https://www.supplychaindive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886050/",
-   "source": "Supply Chain Dive",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "Amazon has threatened to move last-mile operations out of the city if the Delivery Protection Act passed. Now, the bill is a step away from becoming law.",
-   "published": "2026-12-17T21:29:00+00:00"
   }
  ]
 }
