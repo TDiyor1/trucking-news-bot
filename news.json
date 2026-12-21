@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-21T21:37:47+00:00",
+ "updated": "2026-12-21T21:48:11+00:00",
  "items": [
+  {
+   "id": "https://www.dcvelocity.com/logistics/warehousing/colliers-u-s-commercial-real-estate-market-improves-but-ai-is-a-wild-card",
+   "title": "Colliers: U.S. commercial real estate market improves, but AI is a wild card",
+   "url": "https://www.dcvelocity.com/logistics/warehousing/colliers-u-s-commercial-real-estate-market-improves-but-ai-is-a-wild-card",
+   "source": "DC Velocity",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "The U.S. commercial real estate market continued to improve in 2026 despite trade uncertainty, geopolitical turmoil, continued inflation, and elevated borrowing costs, according to a report from real estate firm Colliers. As we head into 2027 and the next phase of the recovery, a healthier…",
+   "published": "2026-12-21T21:39:09+00:00"
+  },
+  {
+   "id": "https://www.dcvelocity.com/technology/artificial-intelligence/manhattan-assocs-fragmented-supply-chains-are-capping-what-ai-can-deliver",
+   "title": "Manhattan Assocs: Fragmented supply chains are capping what AI can deliver",
+   "url": "https://www.dcvelocity.com/technology/artificial-intelligence/manhattan-assocs-fragmented-supply-chains-are-capping-what-ai-can-deliver",
+   "source": "DC Velocity",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "Fragmented supply chains are quietly capping what AI can deliver, due to siloed data and divided decision-making, according to a report from software vendor Manhattan Associates. The firm’s research shows that over the next five years, supply chain leaders expect to be measured on business…",
+   "published": "2026-12-21T21:35:14+00:00"
+  },
   {
    "id": "https://www.dcvelocity.com/material-handling/ergonomic-assist-equipment/cranes/port-of-virginia-replaces-fossil-fuel-harbor-cranes-with-battery-powered-units",
    "title": "Port of Virginia replaces fossil-fuel harbor cranes with battery-powered units",
@@ -14,6 +42,18 @@
    ],
    "excerpt": "The Port of Virginia has purchased two all-electric mobile harbor cranes to be used in the container handling operation at Richmond Marine Terminal (RMT) , saying the move marks another step forward in its commitment to be the first net-zero emissions port operation in the nation.",
    "published": "2026-12-21T21:34:37+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589241",
+   "title": "NLRB complaint, again, says Amazon is joint employer with its DSPs",
+   "url": "https://www.freightwaves.com/news/nlrb-complaint-again-says-amazon-is-joint-employer-with-its-dsps",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "Amazon, for the third time, is facing an effort by an individual region of the National Labor Relations Board that the online retail giant is a joint employer with a Delivery Service Partner (DSP), the individually-owned companies that actually deliver parcels and packages.",
+   "published": "2026-12-21T21:13:14+00:00"
   },
   {
    "id": "https://joc.com/article/new-us-rule-could-speed-rail-transfers-at-mexican-border-6343606",
@@ -1112,49 +1152,6 @@
    "tags": [],
    "excerpt": "Food distributor Sysco Corp. announced it completed the acquisition of cash-and-carry food wholesaler Jetro Restaurant Depot in a deal valued at $29 billion. The cash-and-stock transaction closed following an eight-month investigation by the Federal Trade Commission.",
    "published": "2026-12-17T20:20:06+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588986",
-   "title": "No deal at G20: US-Mexico freight braces for more trade uncertainty",
-   "url": "https://www.freightwaves.com/news/no-deal-at-g20-us-mexico-freight-braces-for-more-trade-uncertainty",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "President Donald Trump and Mexican President Claudia Sheinbaum left the G20 summit in Miami this week without reaching a new trade agreement, extending uncertainty for North American manufacturers , trucking companies and logistics providers heading into 2027.",
-   "published": "2026-12-17T20:19:19+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588974",
-   "title": "US container imports reached 2.41 million TEUs in November, up 10.3% year over year",
-   "url": "https://www.freightwaves.com/news/us-container-imports-reached-2-41-million-teus-in-november-up-10-3-year-over-year",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Tariffs",
-    "Ports/Rail"
-   ],
-   "excerpt": "U.S. container imports in November totaled 2,407,104 twenty-foot equivalent units (TEUs), the second-highest November volume on record, according to Descartes Systems Group’s December Global Shipping Report. Volumes fell 10% from October’s all-time high but rose 10.3% from November 2025.",
-   "published": "2026-12-17T18:54:01+00:00"
-  },
-  {
-   "id": "https://joc.com/article/southern-california-cargo-surge-to-extend-well-into-new-year-6341851",
-   "title": "Southern California cargo surge to extend well into new year",
-   "url": "https://joc.com/article/southern-california-cargo-surge-to-extend-well-into-new-year-6341851",
-   "source": "JOC",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "Overwhelmed by record vessel calls and container volumes, the ports of Los Angeles and Long Beach are experiencing congestion problems on a scale that exceeds the pandemic-era cargo spike.",
-   "published": "2026-12-17T18:53:15+00:00"
   }
  ]
 }
