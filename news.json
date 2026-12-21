@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-21T21:48:11+00:00",
+ "updated": "2026-12-21T22:18:10+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=589143",
+   "title": "Tow crew spots package after Illinois truck crash, leading police to 110 pounds of suspected drugs",
+   "url": "https://www.freightwaves.com/news/tow-crew-spots-package-after-illinois-truck-crash-leading-police-to-110-pounds-of-suspected-drugs",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "A tow crew preparing to move a wrecked tractor-trailer in Joliet, Illinois, spotted something unusual inside. Layers of plastic and tape covered a package near the open trailer’s rear. Towing personnel alerted officers. By night’s end, police had recovered 50 packages containing about 110 pounds of…",
+   "published": "2026-12-21T21:43:12+00:00"
+  },
   {
    "id": "https://www.dcvelocity.com/logistics/warehousing/colliers-u-s-commercial-real-estate-market-improves-but-ai-is-a-wild-card",
    "title": "Colliers: U.S. commercial real estate market improves, but AI is a wild card",
@@ -1139,19 +1151,6 @@
    ],
    "excerpt": "Amazon has threatened to move last-mile operations out of the city if the Delivery Protection Act passed. Now, the bill is a step away from becoming law.",
    "published": "2026-12-17T21:29:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588989",
-   "title": "Sysco closes $29B deal following 8-month FTC probe",
-   "url": "https://www.freightwaves.com/news/sysco-closes-29b-deal-following-8-month-ftc-probe",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [],
-   "excerpt": "Food distributor Sysco Corp. announced it completed the acquisition of cash-and-carry food wholesaler Jetro Restaurant Depot in a deal valued at $29 billion. The cash-and-stock transaction closed following an eight-month investigation by the Federal Trade Commission.",
-   "published": "2026-12-17T20:20:06+00:00"
   }
  ]
 }
