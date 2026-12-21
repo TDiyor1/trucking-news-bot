@@ -1,6 +1,49 @@
 {
- "updated": "2026-12-21T15:57:31+00:00",
+ "updated": "2026-12-21T16:27:36+00:00",
  "items": [
+  {
+   "id": "https://www.truckingdive.com/news/trucking-groups-voice-support-caveats-on-epa-emissions-final-rule/886405/",
+   "title": "Trucking groups voice support, caveats on EPA emissions final rule",
+   "url": "https://www.truckingdive.com/news/trucking-groups-voice-support-caveats-on-epa-emissions-final-rule/886405/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "The Owner-Operator Independent Drivers Association said the agency's action helps large fleets and OEMs but misses the mark for small business truckers.",
+   "published": "2026-12-21T16:24:00+00:00"
+  },
+  {
+   "id": "https://www.supplychaindive.com/news/chipotle-deploys-ai-forecast-tool-creates-ai-exec-role/877358/",
+   "title": "Chipotle deploys AI forecast tool, creates AI exec role",
+   "url": "https://www.supplychaindive.com/news/chipotle-deploys-ai-forecast-tool-creates-ai-exec-role/877358/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "The chain’s new Cook to Needs tool will offer employees predictions for ingredient needs based on sales data and catering orders.",
+   "published": "2026-12-21T16:05:20+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589104",
+   "title": "$110.6 million in cargo thefts and what two cases reveal about carrier vetting",
+   "url": "https://www.freightwaves.com/news/110-6-million-in-cargo-thefts-and-what-two-cases-reveal-about-carrier-vetting",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Fraud"
+   ],
+   "excerpt": "When cargo theft victims call Scott Cornell, some struggle to explain how they lost their freight. One account might sound like double brokering. A closer look can reveal someone also purchased an operating authority and gained access to company emails .",
+   "published": "2026-12-21T15:57:19+00:00"
+  },
   {
    "id": "https://www.ccjdigital.com/16582508",
    "title": "Inside EPA's $29 billion cost shift for small fleets and independent truckers",
@@ -101,6 +144,20 @@
    ],
    "excerpt": "Union Pacific’s proposed merger with Norfolk Southern hit another bump in the road this week, the railroad having to withdraw 12 statements of support following an order from the US Surface Transportation Board (STB). The decision followed a complaint lodged with the STB by two individuals who said…",
    "published": "2026-12-21T12:52:29+00:00"
+  },
+  {
+   "id": "https://www.supplychaindive.com/news/fedex-ups-and-usps-improved-on-time-delivery-rates-during-cyber-week/886330/",
+   "title": "FedEx, UPS and USPS improved on-time delivery rates during Cyber Week",
+   "url": "https://www.supplychaindive.com/news/fedex-ups-and-usps-improved-on-time-delivery-rates-during-cyber-week/886330/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "The top parcel carriers all posted rates of 99% or higher between Nov. 29 and Dec. 5, per ShipMatrix, after a wave of network investments.",
+   "published": "2026-12-21T12:32:00+00:00"
   },
   {
    "id": "https://theloadstar.com/?p=330319",
@@ -1089,64 +1146,6 @@
    ],
    "excerpt": "The proposed pipeline would transport roughly 500,000 barrels of Canadian crude daily from Alberta to Wyoming, connecting to another planned line serving Oklahoma.",
    "published": "2026-12-17T14:31:37+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588906",
-   "title": "8 trucking, logistics firms file for bankruptcy ahead of holidays",
-   "url": "https://www.freightwaves.com/news/8-trucking-logistics-firms-file-for-bankruptcy-ahead-of-holidays",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Capacity"
-   ],
-   "excerpt": "Eight trucking, logistics and transportation-related companies recently filed for bankruptcy, as financial distress continues to ripple across the freight industry heading into the final weeks of 2026 . The bankruptcy filings span eight states, including Texas, California, Colorado, Massachusetts,…",
-   "published": "2026-12-17T14:20:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588928",
-   "title": "EXCLUSIVE: “Conflict of interest” in Panama terminal bidding, says former FMC chief",
-   "url": "https://www.freightwaves.com/news/exclusive-conflict-of-interest-in-panama-terminal-bidding-says-former-fmc-chief",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [],
-   "excerpt": "The former head of the Federal Maritime Commission charged Panama with a blatant conflict of interest after U.S. companies were excluded from final bidding on operations of ocean shipping terminals at the Panama Canal. “Replacing Chinese terminal operators at the Panama Canal with ones owned by…",
-   "published": "2026-12-17T13:31:00+00:00"
-  },
-  {
-   "id": "https://theloadstar.com/?p=330101",
-   "title": "MSC port switch ends its direct UK-US box shipping connection",
-   "url": "https://theloadstar.com/msc-port-switch-ends-its-direct-uk-us-box-shipping-connection/",
-   "source": "The Loadstar",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Tariffs",
-    "Ports/Rail"
-   ],
-   "excerpt": "The world’s largest box shipping line, MSC, appears to be retreating from the oldest container shipping routes – the westbound transatlantic – revealing today that it will no longer offer a direct call for UK exporters to the US. Currently, MSC offers a Felixstowe call on its Mexico Gulf Express…",
-   "published": "2026-12-17T12:25:39+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588913",
-   "title": "Schiff Blocks The Dalilah Law, A Bill To Pull Commercial Licenses From Drivers In The Country Illegally",
-   "url": "https://www.freightwaves.com/news/schiff-blocks-the-dalilah-law-a-bill-to-pull-commercial-licenses-from-drivers-in-the-country-illegally",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation",
-    "Ports/Rail"
-   ],
-   "excerpt": "A bill that would bar states from issuing commercial driver’s licenses to people in the country illegally, revoke the ones already handed out and require that every CDL knowledge and skills test be given only in English ran straight into a wall on the Senate floor yesterday, when Sen.",
-   "published": "2026-12-17T12:15:00+00:00"
   }
  ]
 }
