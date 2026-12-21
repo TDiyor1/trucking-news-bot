@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-21T20:27:50+00:00",
+ "updated": "2026-12-21T21:18:11+00:00",
  "items": [
+  {
+   "id": "https://joc.com/article/new-us-rule-could-speed-rail-transfers-at-mexican-border-6343606",
+   "title": "New US rule could speed rail transfers at Mexican border",
+   "url": "https://joc.com/article/new-us-rule-could-speed-rail-transfers-at-mexican-border-6343606",
+   "source": "JOC",
+   "audience": [
+    "Broker"
+   ],
+   "tags": [
+    "Regulation",
+    "Fraud",
+    "Ports/Rail"
+   ],
+   "excerpt": "The rule from the Federal Railroad Administration would allow railroads to conduct crew changes up to 10 miles inside the US border, reducing congestion and delays at the crossing itself, and cutting the potential risk of cargo theft.",
+   "published": "2026-12-21T20:39:15+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589230",
+   "title": "Freightos 2027 forecast: Ocean rates likely to ease as overcapacity looms, air cargo holds steady",
+   "url": "https://www.freightwaves.com/news/freightos-2027-forecast-ocean-rates-likely-to-ease-as-overcapacity-looms-air-cargo-holds-steady",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Rates",
+    "Capacity"
+   ],
+   "excerpt": "Ocean freight rates may fall in 2027, and air cargo prices are likely to hold near 2026 levels, analyst and SONAR data input contributor Freightos says in its 2027 market forecast. Barcelona-based Freightos (NASDAQ: CRGO ) expects normal seasonality in ocean rates, starting from a still-elevated…",
+   "published": "2026-12-21T20:32:45+00:00"
+  },
   {
    "id": "https://www.ccjdigital.com/16582602",
    "title": "An obligation to safety",
@@ -1125,35 +1157,6 @@
    ],
    "excerpt": "The U.S. on Thursday approved restrictions on connected vehicles and related technologies linked to China and three other countries. The new legislation drew praise from trucking advocates who say foreign-sourced technology used in autonomous trucks poses risks to national security and the U.S.…",
    "published": "2026-12-17T18:26:54+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588949",
-   "title": "All Nippon Airways bringing freighter operations under one roof",
-   "url": "https://www.freightwaves.com/news/all-nippon-airways-bringing-freighter-operations-under-one-roof",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "Nippon Cargo Airlines is transferring the flying of two Boeing 747-400s under its control from ASL Airlines in Europe to New York-based Atlas Air, bringing the total number of aircraft operated on its behalf by Atlas to seven, according to an executive at one of the companies.",
-   "published": "2026-12-17T18:16:39+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105244",
-   "title": "Truckers to FMCSA: There’s no broker transparency with waivers",
-   "url": "https://landline.media/truckers-to-fmcsa-theres-no-broker-transparency-with-waivers/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "OOIDA says FMCSA’s broker transparency proposal is a step in the right direction, but the agency must prohibit waivers.",
-   "published": "2026-12-17T18:16:23+00:00"
   }
  ]
 }
