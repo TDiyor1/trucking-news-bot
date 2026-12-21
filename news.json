@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-21T16:27:36+00:00",
+ "updated": "2026-12-21T16:57:35+00:00",
  "items": [
+  {
+   "id": "https://landline.media/?p=105291",
+   "title": "Missouri truckers could get more power to fight bad tow bills",
+   "url": "https://landline.media/missouri-truckers-could-get-more-power-to-fight-bad-tow-bills/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "Missouri lawmakers are taking aim at predatory towing. See how two bills could help truckers fight costly tow bills and unfair fees.",
+   "published": "2026-12-21T16:40:33+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=105287",
+   "title": "Border officials gives truckers an early bird special",
+   "url": "https://landline.media/border-officials-gives-truckers-an-early-bird-special/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "CBP makes changes to operating hours at Texas border crossing to improve the flow of commercial traffic. Here’s what you need to know.",
+   "published": "2026-12-21T16:38:01+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=105283",
+   "title": "OOIDA alternate board member candidates ready to step up",
+   "url": "https://landline.media/ooida-alternate-board-member-candidates-ready-to-step-up/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "In 2027, the next cycle of OOIDA alternate board members will be announced. The competition for a spot is heating up.",
+   "published": "2026-12-21T16:29:35+00:00"
+  },
   {
    "id": "https://www.truckingdive.com/news/trucking-groups-voice-support-caveats-on-epa-emissions-final-rule/886405/",
    "title": "Trucking groups voice support, caveats on EPA emissions final rule",
@@ -14,6 +56,20 @@
    ],
    "excerpt": "The Owner-Operator Independent Drivers Association said the agency's action helps large fleets and OEMs but misses the mark for small business truckers.",
    "published": "2026-12-21T16:24:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589159",
+   "title": "Trade court extends IEEPA tariff refunds to importers who never sued, opening door to $30 billion",
+   "url": "https://www.freightwaves.com/news/trade-court-extends-ieepa-tariff-refunds-to-importers-who-never-sued-opening-door-to-30-billion",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "Importers could be due as much as $30 billion in refunds from illegal tariffs after a judge’s trade court ruling . Judge Richard Eaton of the U.S. Court of International Trade ruled that importers who paid tariffs the Supreme Court found unlawful can get refunds without filing lawsuits of their…",
+   "published": "2026-12-21T16:16:05+00:00"
   },
   {
    "id": "https://www.supplychaindive.com/news/chipotle-deploys-ai-forecast-tool-creates-ai-exec-role/877358/",
@@ -43,6 +99,21 @@
    ],
    "excerpt": "When cargo theft victims call Scott Cornell, some struggle to explain how they lost their freight. One account might sound like double brokering. A closer look can reveal someone also purchased an operating authority and gained access to company emails .",
    "published": "2026-12-21T15:57:19+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/us-canada-auto-tariff-fight",
+   "title": "U.S.-Canada auto tariff fight could escalate in January",
+   "url": "https://www.ttnews.com/articles/us-canada-auto-tariff-fight",
+   "source": "Transport Topics",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "The White House is largely silent on whether it will proceed with President Trump’s threat to slap 50% tariffs on Canadian cars and trucks.&nbsp;",
+   "published": "2026-12-21T15:43:05+00:00"
   },
   {
    "id": "https://www.ccjdigital.com/16582508",
@@ -1074,78 +1145,6 @@
    ],
    "excerpt": "FMCSA removed 10 more ELDs from its registry Dec. 15 as it continued enforcing federal standards for devices that record truck drivers’ hours of service.",
    "published": "2026-12-17T15:30:00+00:00"
-  },
-  {
-   "id": "https://www.truckingdive.com/news/3-trucking-business-file-year-end-bankruptcies-in-california-illinois-and/877370/",
-   "title": "3 trucking business file year-end bankruptcies in California, Illinois and Pennsylvania",
-   "url": "https://www.truckingdive.com/news/3-trucking-business-file-year-end-bankruptcies-in-california-illinois-and/877370/",
-   "source": "Trucking Dive",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Capacity"
-   ],
-   "excerpt": "Empire Freight Systems, J & L Trucking Service and Tafoya & Sons Transport filed voluntary petitions in court.",
-   "published": "2026-12-17T15:02:00+00:00"
-  },
-  {
-   "id": "https://www.logisticsmgmt.com/article/shipmatrix_data_highlights_major_parcel_carriers_maintaining_high_on_time_delivery_rates_as_holiday_volumes_hit_records",
-   "title": "ShipMatrix data highlights major parcel carriers maintaining high on-time delivery rates as holiday volumes hit records",
-   "url": "https://www.logisticsmgmt.com/article/shipmatrix_data_highlights_major_parcel_carriers_maintaining_high_on_time_delivery_rates_as_holiday_volumes_hit_records",
-   "source": "Logistics Management",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "Data issued this week by ShipMatrix, a subsidiary of Pittsburgh-based SJ Consulting, highlighted how major parcel delivery services providers again posted strong on-time delivery for online orders over Cyber Week, as deliveries of holiday online shopping reached what the firm said were record…",
-   "published": "2026-12-17T14:57:00+00:00"
-  },
-  {
-   "id": "https://www.supplychaindive.com/news/tariffs-arent-going-away-anytime-soon-kpmg-trade-chief/877357/",
-   "title": "Tariffs aren’t going away anytime soon: KPMG trade chief",
-   "url": "https://www.supplychaindive.com/news/tariffs-arent-going-away-anytime-soon-kpmg-trade-chief/877357/",
-   "source": "Supply Chain Dive",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "“There’s a lot of revenue being collected from these tariffs that would have to be replaced so I don’t think they’re just going to go away,” KPMG’s Andrew Siciliano said.",
-   "published": "2026-12-17T14:41:41+00:00"
-  },
-  {
-   "id": "https://www.truckingdive.com/news/waabi-autonomous-trucks-delivering-cement-for-crusoe-data-center-project/877168/",
-   "title": "Waabi autonomous trucks delivering cement for Crusoe data center project",
-   "url": "https://www.truckingdive.com/news/waabi-autonomous-trucks-delivering-cement-for-crusoe-data-center-project/877168/",
-   "source": "Trucking Dive",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Tech"
-   ],
-   "excerpt": "The developer of self-driving technology is collaborating with Detmar Logistics to haul materials to a construction site in West Texas.",
-   "published": "2026-12-17T14:38:00+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/oil-pipeline-keystone-delays",
-   "title": "Oil pipeline like Keystone XL faces regulatory delays in U.S.",
-   "url": "https://www.ttnews.com/articles/oil-pipeline-keystone-delays",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Diesel"
-   ],
-   "excerpt": "The proposed pipeline would transport roughly 500,000 barrels of Canadian crude daily from Alberta to Wyoming, connecting to another planned line serving Oklahoma.",
-   "published": "2026-12-17T14:31:37+00:00"
   }
  ]
 }
