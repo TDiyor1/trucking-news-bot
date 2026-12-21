@@ -1,6 +1,151 @@
 {
- "updated": "2026-12-21T07:52:02+00:00",
+ "updated": "2026-12-21T15:27:53+00:00",
  "items": [
+  {
+   "id": "https://www.truckingdive.com/news/campbells-freight-costs-pushed-higher-by-truck-driver-shortage/886346/",
+   "title": "Campbell’s freight costs pushed higher by truck driver shortage",
+   "url": "https://www.truckingdive.com/news/campbells-freight-costs-pushed-higher-by-truck-driver-shortage/886346/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "The food maker’s transportation costs exceeded the double-digit increase expected in the first quarter, EVP and CFO Todd Cunfer said.",
+   "published": "2026-12-21T15:12:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589119",
+   "title": "UniUni on brink of full US shutdown, Christmas parcel deliveries stranded",
+   "url": "https://www.freightwaves.com/news/uniuni-on-brink-of-full-us-shutdown-christmas-parcel-deliveries-stranded",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Capacity"
+   ],
+   "excerpt": "Retailers are racing to retrieve tens of thousands of parcels stranded in UniUni distribution centers and reroute shipments to anxious customers in time for Christmas with the parcel carrier on the edge of shutting down U.S. operations at any moment after suspending pick ups last Wednesday.",
+   "published": "2026-12-21T14:42:10+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589120",
+   "title": "STB orders Union Pacific to complete probe into CEO’s retaliation threats",
+   "url": "https://www.freightwaves.com/news/stb-orders-union-pacific-to-complete-probe-into-ceos-retaliation-threats",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "The Surface Transportation Board has ordered Union Pacific to complete its probe into comments by its chief executive threatening retaliation against shippers who didn’t support its $85 billion rail merger with Norfolk Southern (NYSE: NSC ). The regulator in a Dec.",
+   "published": "2026-12-21T14:33:33+00:00"
+  },
+  {
+   "id": "https://www.freightcaviar.com/stories/david-spencer-2027-freight-outlook",
+   "title": "🎣 Cheap Freight Is History (Kinda)",
+   "url": "https://www.freightcaviar.com/stories/david-spencer-2027-freight-outlook",
+   "source": "Freight Caviar",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "Arrive's David Spencer shares his 2027 predictions and explains why he doesn't expect freight rates to return to their previous lows.",
+   "published": "2026-12-21T13:55:00+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/oil-prices-attacks-supply",
+   "title": "Oil prices on the rise as Mideast attacks threaten supply",
+   "url": "https://www.ttnews.com/articles/oil-prices-attacks-supply",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Diesel"
+   ],
+   "excerpt": "Brent crude rose&nbsp;0.2%&nbsp;to $90.24&nbsp;a barrel after rallying more than 6% last week. Producers have largely maintained flows near prewar levels despite mounting threats to supplies.&nbsp;",
+   "published": "2026-12-21T13:47:10+00:00"
+  },
+  {
+   "id": "https://theloadstar.com/?p=330332",
+   "title": "Setback for UP-NS rail merger as support statements are withdrawn",
+   "url": "https://theloadstar.com/setback-for-up-ns-rail-merger-as-support-statements-are-withdrawn/",
+   "source": "The Loadstar",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "Union Pacific’s proposed merger with Norfolk Southern hit another bump in the road this week, the railroad having to withdraw 12 statements of support following an order from the US Surface Transportation Board (STB). The decision followed a complaint lodged with the STB by two individuals who said…",
+   "published": "2026-12-21T12:52:29+00:00"
+  },
+  {
+   "id": "https://theloadstar.com/?p=330319",
+   "title": "After Forto: did venture capital get freight forwarding wrong?",
+   "url": "https://theloadstar.com/after-forto-did-venture-capital-get-freight-forwarding-wrong/",
+   "source": "The Loadstar",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Capacity"
+   ],
+   "excerpt": "Part two of a Loadstar investigation into the economics of digital freight forwarding. Would Forto have survived had it been an American company? The Berlin-based digital forwarder’s insolvency raises uncomfortable questions, not only about the suitability of freight forwarding as a venture capital…",
+   "published": "2026-12-21T12:17:53+00:00"
+  },
+  {
+   "id": "https://theloadstar.com/?p=330308",
+   "title": "Cargo theft alert to shippers over double-whammy holiday weekends",
+   "url": "https://theloadstar.com/cargo-theft-alert-to-shippers-over-double-whammy-holiday-weekends/",
+   "source": "The Loadstar",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Fraud"
+   ],
+   "excerpt": "US shippers are being warned of a heightened risk of cargo theft over the festive period, with two consecutive long holiday weekends giving criminals an extended window of opportunity. Supply chain security specialist Overhaul has urged shippers to check receiving facility opening hours before…",
+   "published": "2026-12-21T11:47:32+00:00"
+  },
+  {
+   "id": "https://theloadstar.com/?p=330272",
+   "title": "Canada’s UniUni: the trouble with yesterday’s parcels",
+   "url": "https://theloadstar.com/canadas-uniuni-the-trouble-with-yesterdays-parcels/",
+   "source": "The Loadstar",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "When UniUni suspended US pickups, one 3PL had to authorize last-mile delivery carrier GOFO to deliver parcels GOFO already had. In October 2025, I warned you that Canada’s UniUni was coming for their last-mile business. Last week, UniUni asked its US customers to stop bringing it any parcels.",
+   "published": "2026-12-21T11:25:29+00:00"
+  },
+  {
+   "id": "https://www.logisticsmgmt.com/article/feds_continue_crackdown_on_non_domiciled_cdl_holders_exacerbate_driver_shortage",
+   "title": "Feds continue crackdown on non-domiciled CDL holders, exacerbate driver shortage",
+   "url": "https://www.logisticsmgmt.com/article/feds_continue_crackdown_on_non_domiciled_cdl_holders_exacerbate_driver_shortage",
+   "source": "Logistics Management",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "The federal government is continuing its crackdown on non-domiciled truck drivers and some driver schools that it said were unqualified, exacerbating the driver shortage in the trucking industry. Two more states, Louisiana and Wyoming, have decided to stop issuing Commercial Driver’s Licenses…",
+   "published": "2026-12-21T07:30:00+00:00"
+  },
   {
    "id": "https://www.ccjdigital.com/16582391",
    "title": "USPS contactor gets prison time for fraud",
@@ -1001,153 +1146,6 @@
    ],
    "excerpt": "Beneath the hundreds of electronic logging devices approved for use in U.S. commercial trucks lies a heavily consolidated technology ecosystem that exposes the freight industry to widespread cybersecurity, safety and compliance risks, according to a new report from the National Motor Freight…",
    "published": "2026-12-17T07:58:00+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16581984",
-   "title": "FMCSA fielding comments on proposal to require passenger-authorization docs in-cab",
-   "url": "https://www.ccjdigital.com/regulations/article/16581984/fmcsa-fielding-comments-on-proposal-to-require-passengerauthorization-docs-incab",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "Trucking news and briefs for Thursday, Dec. 17, 2026: FMCSA fielding comments on proposal to require documentation of passenger authorization Following a petition for rulemaking filed earlier this year by the Commercial Vehicle Safety Alliance (CVSA), the Federal Motor Carrier Safety Administration…",
-   "published": "2026-12-17T06:38:00+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/fmcsa-pushback-broker-transparency",
-   "title": "FMCSA faces pushback over broker transparency rule",
-   "url": "https://www.ttnews.com/articles/fmcsa-pushback-broker-transparency",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "Federal regulators are facing pushback from freight intermediaries who view a proposed rule to increase broker transparency as misdirected and overly expansive.",
-   "published": "2026-12-16T22:40:00+00:00"
-  },
-  {
-   "id": "https://joc.com/article/dat-xeneta-partner-to-provide-end-to-end-pricing-options-6341339",
-   "title": "DAT, Xeneta partner to provide end-to-end pricing options",
-   "url": "https://joc.com/article/dat-xeneta-partner-to-provide-end-to-end-pricing-options-6341339",
-   "source": "JOC",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "While the two platforms will remain separate, the partnership could help shippers identify where they are paying above-market rates across their transportation network to determine which contracts to renegotiate.",
-   "published": "2026-12-16T21:53:14+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588880",
-   "title": "Amazon showdown in NYC: online retailer sticks to exit threat",
-   "url": "https://www.freightwaves.com/news/amazon-showdown-in-nyc-online-retailer-sticks-to-exit-threat",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "As the New York City Council heads toward a Thursday vote on the Delivery Protection Act (DPA), a government regulation of the parcel delivery sector more sweeping than anything that has come before it anywhere in the U.S., the primary target of the legislation is not backing down from earlier…",
-   "published": "2026-12-16T21:32:18+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16581835",
-   "title": "Senator's effort to push Dalilah Law forward rejected",
-   "url": "https://www.ccjdigital.com/regulations/safety-compliance/article/16581835/senators-effort-to-push-dalilah-law-forward-rejected",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation",
-    "Ports/Rail"
-   ],
-   "excerpt": "U.S. Senator Jim Banks (R-Indiana) said on Wednesday that his attempt to expedite Congressional procedures for his Dalilah Law legislation targeting illegal immigrant truck drivers was shot down. Banks sought unanimous consent on the Senate floor for the Dalilah Law, which would have allowed a full…",
-   "published": "2026-12-16T21:32:03+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588877",
-   "title": "UniUni halts US parcel pickups as Christmas delivery deadline looms",
-   "url": "https://www.freightwaves.com/news/uniuni-halts-us-parcel-pickups-as-christmas-delivery-deadline-looms",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [],
-   "excerpt": "Canadian startup parcel carrier UniUni has placed an embargo on inbound shipments in the United States as it works to resolve chronic backlogs across its network in the midst of peak shipping season, the company said in a notice sent to customers on Wednesday.",
-   "published": "2026-12-16T21:26:18+00:00"
-  },
-  {
-   "id": "https://www.dat.com/blog/?p=27833",
-   "title": "Reefer Produce Report: California rates to the East Coast jump up to 27% as Chicago falls, and rates hold 5% to 48% above last year",
-   "url": "https://www.dat.com/blog/reefer-produce-report-california-rates-to-the-east-coast-jump-up-to-27-as-chicago-falls-and-rates-hold-5-to-48-above-last-year",
-   "source": "DAT iQ",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "Destination decided who won the produce rate board this week. California lanes to the Northeast jumped as much as 27% week over week, led by Oxnard to Baltimore, while Chicago-bound loads fell 9% to 21% from four California origins. Washington took the softest week, with all ten Yakima Valley and…",
-   "published": "2026-12-16T20:58:40+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/trump-tariff-refund-disputes",
-   "title": "Trump tariff refunds spark disputes over court authority",
-   "url": "https://www.ttnews.com/articles/trump-tariff-refund-disputes",
-   "source": "Transport Topics",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "There are tens of thousands of companies that haven’t gotten refunds yet, according to an October ruling from the U.S. Court of International Trade.",
-   "published": "2026-12-16T20:57:55+00:00"
-  },
-  {
-   "id": "https://www.supplychaindive.com/news/air-cargo-spot-rates-spike-32-yoy-in-november/885939/",
-   "title": "Air cargo spot rates spike 32% YoY in November",
-   "url": "https://www.supplychaindive.com/news/air-cargo-spot-rates-spike-32-yoy-in-november/885939/",
-   "source": "Supply Chain Dive",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "Although Xeneta reported cooling volumes might signal a weakening market, shippers may be in a stronger negotiating position heading into 2027.",
-   "published": "2026-12-16T20:49:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588518",
-   "title": "Shipper flags Ohio-bound load veering to LA, triggering $1M computer parts cargo theft bust",
-   "url": "https://www.freightwaves.com/news/shipper-flags-ohio-bound-load-veering-to-la-triggering-1m-computer-parts-cargo-theft-bust",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Fraud"
-   ],
-   "excerpt": "A shipper spotted its $1 million load of computer parts heading toward Los Angeles. The delivery address was in Ohio. Investigators traced that shipment to Sun Valley, California. The Los Angeles Police Department (LAPD) reported recovering the shipment from Shahid Mahmood’s trailer in its Dec.",
-   "published": "2026-12-16T19:55:33+00:00"
   }
  ]
 }
