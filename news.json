@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-21T17:57:32+00:00",
+ "updated": "2026-12-21T18:27:41+00:00",
  "items": [
+  {
+   "id": "https://www.ttnews.com/articles/freight-november-2026",
+   "title": "Refrigerated truckload spot rates hit November record",
+   "url": "https://www.ttnews.com/articles/freight-november-2026",
+   "source": "Transport Topics",
+   "audience": [
+    "Broker"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "DAT Freight &amp; Analytics reported that the average spot rate for refrigerated truckload freight rose to a record $3.64 per mile in November.",
+   "published": "2026-12-21T18:15:57+00:00"
+  },
+  {
+   "id": "https://theloadstar.com/?p=330349",
+   "title": "Union Pacific’s transcontinental railroad is being picked apart before it exists",
+   "url": "https://theloadstar.com/union-pacifics-transcontinental-railroad-is-being-picked-apart-before-it-exists/",
+   "source": "The Loadstar",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "A dozen withdrawn letters of support are the least of Union Pacific’s problems. The real battle – over 54 applications that could decide who gets to run trains on whose tracks – has just started. The vetting was clumsy. Indeed As you may know well by now, Union Pacific (UP) and Norfolk Southern…",
+   "published": "2026-12-21T18:12:19+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=105295",
+   "title": "EPA’s truck emission rule fix favors engine makers, OOIDA says",
+   "url": "https://landline.media/epas-truck-emission-rule-fix-favors-engine-makers-ooida-says/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "Engine makers say EPA's final truck emission rule keeps costs down. OOIDA says small-business truckers are left holding the bag.",
+   "published": "2026-12-21T18:05:05+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=589179",
    "title": "Bank seeks to foreclose on R&R trucking CEO’s $8.5M Florida estate",
@@ -1108,48 +1152,6 @@
    "tags": [],
    "excerpt": "OOIDA has opened voting for this cycle’s alternate board members. Learn more about two of those candidates.",
    "published": "2026-12-17T16:57:37+00:00"
-  },
-  {
-   "id": "https://www.dcvelocity.com/supply-chain/other-services/reverse-logistics/nrf-holiday-return-rate-to-rise-from-16-8-to-18-6",
-   "title": "NRF: holiday return rate to rise from 16.8% to 18.6%",
-   "url": "https://www.dcvelocity.com/supply-chain/other-services/reverse-logistics/nrf-holiday-return-rate-to-rise-from-16-8-to-18-6",
-   "source": "DC Velocity",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "Retailers estimate that an average of 18.6% of their holiday sales will be returned in 2026, an increase from last year’s holiday return rate of 16.8%, according to preliminary findings released today by the National Retail Federation (NRF) and ReturnPro.",
-   "published": "2026-12-17T16:25:08+00:00"
-  },
-  {
-   "id": "https://www.dcvelocity.com/finance-strategy/mhi-and-deloitte-ai-will-be-the-top-supply-chain-trend-of-2027",
-   "title": "MHI and Deloitte: AI will be the top supply chain trend of 2027",
-   "url": "https://www.dcvelocity.com/finance-strategy/mhi-and-deloitte-ai-will-be-the-top-supply-chain-trend-of-2027",
-   "source": "DC Velocity",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Tech"
-   ],
-   "excerpt": "AI will be the top supply chain trend of 2027, finishing just ahead of workforce, talent shortage and reskilling at No. 2 and inflation and the rising cost of capital at No. 3, according to a survey from MHI and Deloitte. After those top three, cybersecurity, risk management and data security…",
-   "published": "2026-12-17T16:22:32+00:00"
-  },
-  {
-   "id": "https://www.dcvelocity.com/transportation/air/air-cargo/ups-to-add-20-boeing-aircraft-to-its-cargo-fleet",
-   "title": "UPS to add 20 Boeing aircraft to its cargo fleet",
-   "url": "https://www.dcvelocity.com/transportation/air/air-cargo/ups-to-add-20-boeing-aircraft-to-its-cargo-fleet",
-   "source": "DC Velocity",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Capacity"
-   ],
-   "excerpt": "Parcel and logistics giant UPS will add 20 Boeing 777 aircraft to its fleet , saying the move strengthens its global network by expanding capacity and reach for customers in healthcare, high tech, manufacturing, and automotive to move time-sensitive shipments and expand into new markets.",
-   "published": "2026-12-17T16:19:23+00:00"
   }
  ]
 }
