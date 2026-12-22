@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-22T17:57:31+00:00",
+ "updated": "2026-12-22T18:27:33+00:00",
  "items": [
+  {
+   "id": "https://www.dcvelocity.com/transportation/maritime-ocean/ports/port-of-los-angeles-logs-busiest-november-in-its-history",
+   "title": "Port of Los Angeles logs busiest November in its history",
+   "url": "https://www.dcvelocity.com/transportation/maritime-ocean/ports/port-of-los-angeles-logs-busiest-november-in-its-history",
+   "source": "DC Velocity",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Tariffs",
+    "Ports/Rail"
+   ],
+   "excerpt": "The Port of Los Angeles handled 974,089 twenty-foot equivalent units (TEUs) in November, 25% more than a year ago and the busiest November in the Port’s history, the group said Thursday. “The American consumer and strong demand from U.S. manufacturers continue to drive our cargo volume,” said Port…",
+   "published": "2026-12-22T18:15:28+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/trucking-bills-119-congress",
+   "title": "Trucking bills see wins, setbacks as Congress adjourns",
+   "url": "https://www.ttnews.com/articles/trucking-bills-119-congress",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "Many bills will have to be reintroduced next year in a very different political environment, with Democratic majorities in the House and Senate.",
+   "published": "2026-12-22T18:15:07+00:00"
+  },
+  {
+   "id": "https://www.dcvelocity.com/logistics/manufacturing/ge-aerospace-to-build-350-million-engine-factory-in-ohio",
+   "title": "GE Aerospace to build $350 million engine factory in Ohio",
+   "url": "https://www.dcvelocity.com/logistics/manufacturing/ge-aerospace-to-build-350-million-engine-factory-in-ohio",
+   "source": "DC Velocity",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Capacity"
+   ],
+   "excerpt": "Defense contractor GE Aerospace has announced plans to invest nearly $350 million to build and equip a new manufacturing facility in southwest Ohio , expanding capacity to support advanced engine production for the U.S. military. The new facility, which will be operated by GE Aerospace's Edison…",
+   "published": "2026-12-22T18:14:58+00:00"
+  },
   {
    "id": "https://landline.media/?p=105307",
    "title": "Industry insiders warn this one factor could create ideal conditions for cargo thieves",
@@ -1111,50 +1156,6 @@
    ],
    "excerpt": "Flatbed carrier PS Logistics received a positive outlook from Moody’s Ratings on Thursday. Favorable pricing trends due to a crackdown on noncompliant drivers , along with slightly improved demand, were among the factors cited by the ratings agency. Moody’s outlook for PS Logistics’ debt-issuing…",
    "published": "2026-12-18T18:46:01+00:00"
-  },
-  {
-   "id": "https://www.truckingdive.com/news/mullen-group-projects-ltl-revenue-gain-in-2027/885970/",
-   "title": "Mullen Group projects LTL revenue gain in 2027",
-   "url": "https://www.truckingdive.com/news/mullen-group-projects-ltl-revenue-gain-in-2027/885970/",
-   "source": "Trucking Dive",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "The company said modest economic expansion and a continued regulatory pressure will help drive returns for the segment.",
-   "published": "2026-12-18T18:46:00+00:00"
-  },
-  {
-   "id": "https://www.dcvelocity.com/transportation/trucking/parcel-postal-carriers/parcel-shipping-trends-2027",
-   "title": "Five parcel shipping trends to watch in 2027",
-   "url": "https://www.dcvelocity.com/transportation/trucking/parcel-postal-carriers/parcel-shipping-trends-2027",
-   "source": "DC Velocity",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Diesel"
-   ],
-   "excerpt": "As parcel pricing becomes more complex and less predictable, shippers are under pressure to keep abreast of new developments in the market. LJM, a logistics consulting and parcel spend management firm, has identified five trends it expects to shape parcel shipping in the coming year: Fuel…",
-   "published": "2026-12-18T18:28:41+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589059",
-   "title": "Support statements withdrawn in $85B Union Pacific-Norfolk Southern merger after STB review",
-   "url": "https://www.freightwaves.com/news/support-statements-withdrawn-in-85b-union-pacific-norfolk-southern-merger-after-stb-review",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "Union Pacific and Norfolk Southern said they are withdrawing three support statements from their proposed transcontinental merger proceeding . It comes after an order by the Surface Transportation Board after two individuals said their names appeared on letters they didn’t write.",
-   "published": "2026-12-18T18:21:10+00:00"
   }
  ]
 }
