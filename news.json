@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-22T16:57:23+00:00",
+ "updated": "2026-12-22T17:27:23+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=589292",
+   "title": "Bulk hauler Heniff lands additional investor",
+   "url": "https://www.freightwaves.com/news/bulk-hauler-heniff-lands-additional-investor",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "Bulk hauler Heniff Transportation Systems has a new investor. Davidson Kempner Capital Management announced Tuesday its investment as part of a broader balance sheet recapitalization. The transaction included existing Heniff shareholder Olympus Partners .",
+   "published": "2026-12-22T17:10:30+00:00"
+  },
   {
    "id": "https://www.supplychaindive.com/news/cma-cgm-wants-to-up-los-angeles-port-capacity-by-30/886445/",
    "title": "CMA CGM wants to up Los Angeles port capacity by 30%",
@@ -1142,20 +1154,6 @@
    "tags": [],
    "excerpt": "Most trucking fleets won’t think about a new transportation management system until something forces the question, BeyondTrucks CEO Hans Galland told FreightWaves in an interview on Dec. 9. He estimates that nine in 10 fleets do less than 10% of their actual dispatch work inside the TMS.",
    "published": "2026-12-18T17:17:47+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589038",
-   "title": "CloudTrucks turmoil leaves owner-operators facing uncertain future",
-   "url": "https://www.freightwaves.com/news/cloudtrucks-turmoil-leaves-owner-operators-facing-uncertain-future",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "Uncertainty is mounting at CloudTrucks , as federal records show its motor carrier registration has gone inactive and truck drivers report being transitioned to another carrier. The Dallas-registered trucking operation, which most recently reported 350 power units and 350 drivers, is now listed as…",
-   "published": "2026-12-18T16:47:04+00:00"
   }
  ]
 }
