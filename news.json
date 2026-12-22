@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-22T17:27:23+00:00",
+ "updated": "2026-12-22T17:57:31+00:00",
  "items": [
+  {
+   "id": "https://landline.media/?p=105307",
+   "title": "Industry insiders warn this one factor could create ideal conditions for cargo thieves",
+   "url": "https://landline.media/industry-insiders-warn-this-one-factor-could-create-ideal-conditions-for-cargo-thieves/",
+   "source": "Land Line",
+   "audience": [
+    "Broker"
+   ],
+   "tags": [
+    "Fraud"
+   ],
+   "excerpt": "Cargo theft typically spikes around holidays, but this year could be particularly bad. This one factor could create a perfect storm for thieves.",
+   "published": "2026-12-22T17:32:24+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=105303",
+   "title": "International trucks recalled over loose axle parts",
+   "url": "https://landline.media/international-trucks-recalled-over-loose-axle-parts/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "Thousands of International trucks are under recall, but two other familiar truck brands received the same potentially defective parts.",
+   "published": "2026-12-22T17:30:36+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=589292",
    "title": "Bulk hauler Heniff lands additional investor",
@@ -1127,33 +1155,6 @@
    ],
    "excerpt": "Union Pacific and Norfolk Southern said they are withdrawing three support statements from their proposed transcontinental merger proceeding . It comes after an order by the Surface Transportation Board after two individuals said their names appeared on letters they didn’t write.",
    "published": "2026-12-18T18:21:10+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589050",
-   "title": "CMA CGM in $1 billion Pier 300 Expansion at Port of Los Angeles",
-   "url": "https://www.freightwaves.com/news/cma-cgm-in-1-billion-pier-300-expansion-at-port-of-los-angeles",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Capacity",
-    "Ports/Rail"
-   ],
-   "excerpt": "The CMA CGM Group and Fenix Marine Services have announced plans to modernize the latter’s Pier 300 terminal at the Port of Los Angeles . The project calls for privately-held CMA CGM to invest $500 million, and the Port of Los Angeles another $500 million.",
-   "published": "2026-12-18T17:28:04+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589027",
-   "title": "Why trucking fleets keep a TMS their dispatchers bypass",
-   "url": "https://www.freightwaves.com/news/beyondtrucks-galland-fleets-tms-dispatch",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "Most trucking fleets won’t think about a new transportation management system until something forces the question, BeyondTrucks CEO Hans Galland told FreightWaves in an interview on Dec. 9. He estimates that nine in 10 fleets do less than 10% of their actual dispatch work inside the TMS.",
-   "published": "2026-12-18T17:17:47+00:00"
   }
  ]
 }
