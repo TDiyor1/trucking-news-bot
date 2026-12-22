@@ -1,4 +1,94 @@
 {
  "last_digest": "2026-12-22",
- "queue": []
+ "queue": [
+  {
+   "id": "https://www.ttnews.com/articles/caterpillar-set-weak-year-ai",
+   "title": "Caterpillar heads for weakest year since '18 on AI bust fears",
+   "url": "https://www.ttnews.com/articles/caterpillar-set-weak-year-ai",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "Volatility rips through power equipment manufacturers, chipmakers and other companies involved in data center construction.&nbsp;",
+   "published": "2026-12-22T14:54:06+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589258",
+   "title": "The Year In Freight, Told Through The Stories You Couldn’t Stop Reading",
+   "url": "https://www.freightwaves.com/news/the-year-in-freight-told-through-the-stories-you-couldnt-stop-reading",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Rates",
+    "Capacity",
+    "Fraud"
+   ],
+   "excerpt": "If you want to understand what actually happened in freight in 2026, the rate charts will not tell you, because the numbers that moved markets were not the ones that moved readers, and across twelve months the stories our audience spent the most time with were not about contract pricing or capacity…",
+   "published": "2026-12-22T14:56:12+00:00"
+  },
+  {
+   "id": "https://www.supplychaindive.com/news/port-of-los-angeles-cargo-momentum-expected-through-february/886475/",
+   "title": "Port of Los Angeles: Cargo momentum expected through February",
+   "url": "https://www.supplychaindive.com/news/port-of-los-angeles-cargo-momentum-expected-through-february/886475/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Capacity",
+    "Ports/Rail"
+   ],
+   "excerpt": "Importers have already locked in factory time and vessel capacity ahead of Lunar New Year closures, Executive Director Gene Seroka said.",
+   "published": "2026-12-22T15:12:00+00:00"
+  },
+  {
+   "id": "https://www.supplychaindive.com/news/senator-calls-on-retailers-to-keep-tariff-refunds-out-of-executive-pay-pack/886190/",
+   "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
+   "url": "https://www.supplychaindive.com/news/senator-calls-on-retailers-to-keep-tariff-refunds-out-of-executive-pay-pack/886190/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "Edward Markey of Massachusetts sent letters to the leadership at companies with the biggest reimbursements, including Amazon, Walmart and Target.",
+   "published": "2026-12-22T15:20:00+00:00"
+  },
+  {
+   "id": "https://www.truckingdive.com/news/xpo-sees-gains-from-small-business-strategy-industry-veteran-says/886122/",
+   "title": "XPO sees gains from small business strategy, industry veteran says",
+   "url": "https://www.truckingdive.com/news/xpo-sees-gains-from-small-business-strategy-industry-veteran-says/886122/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Diesel"
+   ],
+   "excerpt": "Fuel prices, meanwhile, were a major driver of recent price increases for carriers, with PPI data measures surpassing COVID-19-level peaks.",
+   "published": "2026-12-22T15:38:00+00:00"
+  },
+  {
+   "id": "https://www.supplychaindive.com/news/cma-cgm-wants-to-up-los-angeles-port-capacity-by-30/886445/",
+   "title": "CMA CGM wants to up Los Angeles port capacity by 30%",
+   "url": "https://www.supplychaindive.com/news/cma-cgm-wants-to-up-los-angeles-port-capacity-by-30/886445/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Capacity",
+    "Ports/Rail"
+   ],
+   "excerpt": "The proposal with Fenix Marine Services would increase annual container capacity by 600,000 TEUs at the Port of Los Angeles if approved.",
+   "published": "2026-12-22T15:49:37+00:00"
+  }
+ ]
 }
