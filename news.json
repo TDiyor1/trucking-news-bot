@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-22T20:57:42+00:00",
+ "updated": "2026-12-22T21:28:02+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=589332",
+   "title": "Eight weeks of diesel price declines may be coming to an end",
+   "url": "https://www.freightwaves.com/news/eight-weeks-of-diesel-price-declines-may-be-coming-to-an-end",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Diesel"
+   ],
+   "excerpt": "It’s now eight straight weeks where the benchmark price used for most fuel surcharges has declined. The latest average weekly retail diesel price posted Tuesday by the Department of Energy/Energy Information Agency, effective Monday, is down 22.9 cents/gallon to $4.786/g.",
+   "published": "2026-12-22T21:09:52+00:00"
+  },
   {
    "id": "https://www.supplychaindive.com/news/perry-ellis-revamps-sourcing-compliance-risk-management-through-ai/877268/",
    "title": "Perry Ellis revamps sourcing compliance, risk management through AI",
@@ -1142,20 +1156,6 @@
    ],
    "excerpt": "Relay Payments says fleets signed up for Relay Pulse at a record pace this fall, a tool aimed at fuel theft by a fleet’s own drivers and office staff . This comes as high diesel prices made each stolen fill more expensive. Pulse checks a fuel purchase against data from the truck’s electronic…",
    "published": "2026-12-18T20:52:02+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16581618",
-   "title": "Diesel prices set to end 2026 near $5 after record-shattering surge",
-   "url": "https://www.ccjdigital.com/business/outlook-and-benchmarking/article/16581618/us-diesel-prices-in-2026-record-highs-weekly-trends-yearend-drop",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Diesel"
-   ],
-   "excerpt": "U.S. retail diesel prices are poised to close out 2026 around $5 a gallon following a volatile year that saw pump prices nearly double from January lows to an all-time record high in September, according to federal data released Tuesday. The national average for on-highway No.",
-   "published": "2026-12-18T19:52:00+00:00"
   }
  ]
 }
