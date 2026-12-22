@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-22T07:01:41+00:00",
+ "updated": "2026-12-22T14:56:58+00:00",
  "items": [
+  {
+   "id": "https://www.ttnews.com/articles/oil-prices-ship-attacks",
+   "title": "Oil prices jump on ship attacks in Middle East",
+   "url": "https://www.ttnews.com/articles/oil-prices-ship-attacks",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Diesel"
+   ],
+   "excerpt": "Brent crude climbed&nbsp;3.2%&nbsp;to $93.48&nbsp;a barrel, bringing gains over the past five sessions to over 12%, while West Texas Intermediate was above $84.",
+   "published": "2026-12-22T13:45:03+00:00"
+  },
+  {
+   "id": "https://theloadstar.com/?p=330346",
+   "title": "China exporting cheaper goods to the US as more tariffs loom",
+   "url": "https://theloadstar.com/china-exporting-cheaper-goods-to-the-us-as-more-tariffs-loom/",
+   "source": "The Loadstar",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "Washington’s introduction of new trade measures against Beijing has resulted in a substantive downward shift in the value of goods from China since April 2025, according to economist and logistics consultant Walter Kemmsies. Mr Kemmsies told The Loadstar the value of those imports had fallen almost…",
+   "published": "2026-12-22T12:08:41+00:00"
+  },
   {
    "id": "https://www.ccjdigital.com/16582628",
    "title": "Federal dyed-diesel relief extended by IRS",
@@ -120,6 +149,20 @@
    "published": "2026-12-21T21:34:37+00:00"
   },
   {
+   "id": "https://www.ccjdigital.com/16582534",
+   "title": "Trucking companies using EB-3 immigrant visas to bring on non-citizen drivers and avoid non-domiciled CDLs",
+   "url": "https://www.ccjdigital.com/regulations/equipment/article/16582534/motor-carriers-using-eb3-visas-to-hire-noncitizen-drivers",
+   "source": "CCJ",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "While the Federal Motor Carrier Safety Administration cracks down on non-domiciled CDLs , one immigration lawyer is pitching trucking companies on a new way to recruit non-citizen drivers and get them full-fledged CDLs. Mikhail Arsentiev of the Skylex Immigration Lawyer company said he's helped…",
+   "published": "2026-12-21T21:26:16+00:00"
+  },
+  {
    "id": "https://www.freightwaves.com/?p=589241",
    "title": "NLRB complaint, again, says Amazon is joint employer with its DSPs",
    "url": "https://www.freightwaves.com/news/nlrb-complaint-again-says-amazon-is-joint-employer-with-its-dsps",
@@ -162,6 +205,21 @@
    ],
    "excerpt": "Ocean freight rates may fall in 2027, and air cargo prices are likely to hold near 2026 levels, analyst and SONAR data input contributor Freightos says in its 2027 market forecast. Barcelona-based Freightos (NASDAQ: CRGO ) expects normal seasonality in ocean rates, starting from a still-elevated…",
    "published": "2026-12-21T20:32:45+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/us-trailer-dumping-duties",
+   "title": "U.S. increases van trailer dumping duties on Canada, Utility",
+   "url": "https://www.ttnews.com/articles/us-trailer-dumping-duties",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "The focus now switches to the International Trade Commission, which will examine whether U.S. manufacturers were injured as a result of dumped or subsidized imports.",
+   "published": "2026-12-21T20:32:21+00:00"
   },
   {
    "id": "https://www.ccjdigital.com/16582602",
@@ -1100,64 +1158,6 @@
    "tags": [],
    "excerpt": "Trailer orders eased in November but remained above last year’s intake, according to FTR and ACT Research. FTR reported that U.S. heavy-duty trailer orders came to 29,072 units in November, a 24% drop from October but a 126% jump from a year earlier. Year-to-date orders totaled 260,878 units, up…",
    "published": "2026-12-18T11:39:42+00:00"
-  },
-  {
-   "id": "https://www.logisticsmgmt.com/article/ftr_shippers_conditions_index_shows_some_gains_but_growth_rate_remains_negative",
-   "title": "FTR Shippers Conditions Index shows some gains but growth rate remains negative",
-   "url": "https://www.logisticsmgmt.com/article/ftr_shippers_conditions_index_shows_some_gains_but_growth_rate_remains_negative",
-   "source": "Logistics Management",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Rates",
-    "Capacity"
-   ],
-   "excerpt": "The new edition of the Shippers Conditions Index (SCI), which was recently released by freight transportation consultancy FTR, saw further declines, as has been the case in recent months, while posting some sequential improvement. The SCI is a key logistics metric showing freight market health for…",
-   "published": "2026-12-18T07:20:00+00:00"
-  },
-  {
-   "id": "https://www.logisticsmgmt.com/article/u.s_rail_carload_and_intermodal_volumes_post_annual_gain_for_week_ending_december_12_reports_aar",
-   "title": "U.S. rail carload and intermodal volumes post annual gain, for week ending December 12, reports AAR",
-   "url": "https://www.logisticsmgmt.com/article/u.s_rail_carload_and_intermodal_volumes_post_annual_gain_for_week_ending_december_12_reports_aar",
-   "source": "Logistics Management",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "United States rail carload and intermodal volumes saw annual gains, for the week ending December 12, according to data issued this week by the Association of American Railroads (AAR). Rail carloads, at 236,452, posted a 5.3% annual gain, trailing the week ending December 5, at 236,655, and topping…",
-   "published": "2026-12-18T07:03:00+00:00"
-  },
-  {
-   "id": "https://theloadstar.com/?p=330185",
-   "title": "New York wants Amazon to control the parcel, not the driver",
-   "url": "https://theloadstar.com/new-york-wants-amazon-to-control-the-parcel-not-the-driver/",
-   "source": "The Loadstar",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "The Delivery Protection Act would preserve independent delivery businesses, but strip facility operators of the power to manage their subcontracted drivers. For 3PLs, the regulatory question may begin well before the parcel leaves the warehouse. The New York City Council voted 41-8 yesterday,…",
-   "published": "2026-12-18T06:49:44+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16582231",
-   "title": "Stevens Transport driver, Army vet wins new Kenworth",
-   "url": "https://www.ccjdigital.com/workforce/article/16582231/stevens-transport-driver-army-vet-wins-new-kenworth",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "Trucking news and briefs for Friday, Dec. 18, 2026: Army veteran, Stevens Transport driver wins new Kenworth For the 11th consecutive year, a military veteran new to the trucking industry has been awarded the keys to a new truck as part of the Transition Trucking: Driving for Excellence award…",
-   "published": "2026-12-18T06:30:00+00:00"
   }
  ]
 }
