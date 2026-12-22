@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-22T20:49:15+00:00",
+ "updated": "2026-12-22T20:57:42+00:00",
  "items": [
+  {
+   "id": "https://www.supplychaindive.com/news/perry-ellis-revamps-sourcing-compliance-risk-management-through-ai/877268/",
+   "title": "Perry Ellis revamps sourcing compliance, risk management through AI",
+   "url": "https://www.supplychaindive.com/news/perry-ellis-revamps-sourcing-compliance-risk-management-through-ai/877268/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "The apparel brand tapped Inspectorio to centralize data on environmental sustainability, regulatory compliance and product traceability.",
+   "published": "2026-12-22T20:52:00+00:00"
+  },
   {
    "id": "https://joc.com/article/norfolk-southern-reshapes-intermodal-network-ahead-of-schneider-move-6344166",
    "title": "Norfolk Southern reshapes intermodal network ahead of Schneider move",
@@ -1142,21 +1156,6 @@
    ],
    "excerpt": "U.S. retail diesel prices are poised to close out 2026 around $5 a gallon following a volatile year that saw pump prices nearly double from January lows to an all-time record high in September, according to federal data released Tuesday. The national average for on-highway No.",
    "published": "2026-12-18T19:52:00+00:00"
-  },
-  {
-   "id": "https://joc.com/article/stb-orders-up-to-redo-internal-investigation-into-vena-comments-6342724",
-   "title": "STB orders UP to redo internal investigation into Vena comments",
-   "url": "https://joc.com/article/stb-orders-up-to-redo-internal-investigation-into-vena-comments-6342724",
-   "source": "JOC",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Rates",
-    "Ports/Rail"
-   ],
-   "excerpt": "The regulator said it found the railroad’s initial probe of the CEO’s comments about raising rates on shippers who oppose the merger with Norfolk Southern to be inadequate.",
-   "published": "2026-12-18T19:41:14+00:00"
   }
  ]
 }
