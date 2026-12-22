@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-22T19:27:38+00:00",
+ "updated": "2026-12-22T19:52:47+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=589319",
+   "title": "Texas port sets November container record as imports surge 28%",
+   "url": "https://www.freightwaves.com/news/texas-port-sets-november-container-record-as-imports-surge-28",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Tariffs",
+    "Ports/Rail"
+   ],
+   "excerpt": "Port Houston recorded its busiest November ever for container traffic, handling 379,407 twenty-foot equivalent units (TEUs), a 13% year-over-year increase fueled by strong consumer demand and inventory replenishment. Loaded imports surged 28% year over year to 183,817 TEUs, while loaded exports…",
+   "published": "2026-12-22T19:33:04+00:00"
+  },
   {
    "id": "https://landline.media/?p=105315",
    "title": "C.H. Robinson’s verdict tab: $711M and climbing",
@@ -1140,20 +1155,6 @@
    "tags": [],
    "excerpt": "The long-awaited action provides carriers, OEMs with clarity that could generate an estimated $18 billion in savings for the trucking industry.",
    "published": "2026-12-18T19:19:00+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/epa-final-nox-rule-2027",
-   "title": "EPA finalizes heavy-duty truck NOx emissions rule",
-   "url": "https://www.ttnews.com/articles/epa-final-nox-rule-2027",
-   "source": "Transport Topics",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "The final rule spells out the nonconformance penalties manufacturers must pay for selling engines that exceed the tighter NOx standard.",
-   "published": "2026-12-18T19:10:01+00:00"
   }
  ]
 }
