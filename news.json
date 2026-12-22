@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-22T18:27:33+00:00",
+ "updated": "2026-12-22T18:57:48+00:00",
  "items": [
+  {
+   "id": "https://joc.com/article/record-houston-volumes-powering-gulf-coast-port-growth-6344146",
+   "title": "Record Houston volumes powering Gulf Coast port growth",
+   "url": "https://joc.com/article/record-houston-volumes-powering-gulf-coast-port-growth-6344146",
+   "source": "JOC",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "Port Houston Authority is planning $2.1 billion in new investments over the next five years, including an order for 10 new ship-to-shore cranes, the largest-ever crane order by a US port, in 2027.",
+   "published": "2026-12-22T18:40:14+00:00"
+  },
   {
    "id": "https://www.dcvelocity.com/transportation/maritime-ocean/ports/port-of-los-angeles-logs-busiest-november-in-its-history",
    "title": "Port of Los Angeles logs busiest November in its history",
@@ -1142,20 +1157,6 @@
    ],
    "excerpt": "The Texas county judge who affirmed the more than $600 million nuclear verdict from July that mostly hit C.H. Robinson has rejected the 3PL giant’s request for a new trial and for the judgment to be modified. In decisions handed down in the past week in the County Court of Dallas County, Judge…",
    "published": "2026-12-18T18:58:01+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589067",
-   "title": "Moody’s lifts PS Logistics outlook to positive on flatbed rate strength",
-   "url": "https://www.freightwaves.com/news/moodys-lifts-ps-logistics-outlook-to-positive-on-flatbed-rate-strength",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "Flatbed carrier PS Logistics received a positive outlook from Moody’s Ratings on Thursday. Favorable pricing trends due to a crackdown on noncompliant drivers , along with slightly improved demand, were among the factors cited by the ratings agency. Moody’s outlook for PS Logistics’ debt-issuing…",
-   "published": "2026-12-18T18:46:01+00:00"
   }
  ]
 }
