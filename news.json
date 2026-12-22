@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:51:38+00:00",
+ "updated": "2026-12-22T16:27:46+00:00",
  "items": [
   {
    "id": "https://www.supplychaindive.com/news/cma-cgm-wants-to-up-los-angeles-port-capacity-by-30/886445/",
@@ -17,6 +17,34 @@
    "published": "2026-12-22T15:49:37+00:00"
   },
   {
+   "id": "https://www.freightwaves.com/?p=589274",
+   "title": "Truckload Spot Rates Hit Record $3.81 as Rejections Surge",
+   "url": "https://www.freightwaves.com/news/truckload-spot-rates-hit-record-3-81-as-rejections-surge",
+   "source": "FreightWaves SONAR",
+   "audience": [
+    "Broker"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "Spot rates rose to $3.81 a mile, their highest reading in the five-year PPI data series, while the rejection rate climbed to 16.47%—its highest since July—and accepted truckload volume dropped to the 7th percentile as the Christmas holiday shutdown begins.",
+   "published": "2026-12-22T15:46:58+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589273",
+   "title": "‘Captive meetings’ during unionization push OKd by NLRB in reversal",
+   "url": "https://www.freightwaves.com/news/captive-meetings-during-unionization-push-okd-by-nlrb-in-reversal",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "The National Labor Relations Board delivered a blow to the Teamsters and other unions last week in a decision overturning the so-called Captive Meetings doctrine handed down by a Biden-era board just two years ago. In a split decision, the board overruled the 2024 precedent known as Amazon Services…",
+   "published": "2026-12-22T15:46:10+00:00"
+  },
+  {
    "id": "https://www.truckingdive.com/news/xpo-sees-gains-from-small-business-strategy-industry-veteran-says/886122/",
    "title": "XPO sees gains from small business strategy, industry veteran says",
    "url": "https://www.truckingdive.com/news/xpo-sees-gains-from-small-business-strategy-industry-veteran-says/886122/",
@@ -29,6 +57,18 @@
    ],
    "excerpt": "Fuel prices, meanwhile, were a major driver of recent price increases for carriers, with PPI data measures surpassing COVID-19-level peaks.",
    "published": "2026-12-22T15:38:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589270",
+   "title": "myMechanic Tire routes roadside tire calls by fleet rules",
+   "url": "https://www.freightwaves.com/news/mymechanic-tire-fleet-roadside-calls",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "myMechanic on Monday announced a product that routes roadside tire calls by each fleet’s own rules. The company says fleets using it have cut the time between a breakdown call and a dealer committing to the job by 80%. With myMechanic Tire, a fleet enters its tire preferences once, and calls go to…",
+   "published": "2026-12-22T15:36:07+00:00"
   },
   {
    "id": "https://www.truckingdive.com/news/wabashs-2027-dry-van-backlog-tops-26000-units-as-orders-accelerate/877166/",
@@ -1116,53 +1156,6 @@
    ],
    "excerpt": "Uncertainty is mounting at CloudTrucks , as federal records show its motor carrier registration has gone inactive and truck drivers report being transitioned to another carrier. The Dallas-registered trucking operation, which most recently reported 350 power units and 350 drivers, is now listed as…",
    "published": "2026-12-18T16:47:04+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/senate-passes-farm-bill",
-   "title": "Senate passes long-delayed farm bill in win for biofuels",
-   "url": "https://www.ttnews.com/articles/senate-passes-farm-bill",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "The major agriculture policy package passed 88-9 in a vote on Dec. 18. The bill still needs support from President Donald Trump.",
-   "published": "2026-12-18T16:32:40+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/rheinmetall-shipyard-tampa",
-   "title": "Rheinmetall to build shipyard at Port Tampa Bay",
-   "url": "https://www.ttnews.com/articles/rheinmetall-shipyard-tampa",
-   "source": "Transport Topics",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "The shipyard, which is contingent on the Pentagon buying the firm’s GMF140 warships, would mark Rheinmetall’s entrance into the maritime segment in the U.S.&nbsp;",
-   "published": "2026-12-18T15:56:01+00:00"
-  },
-  {
-   "id": "https://www.supplychaindive.com/news/core-producer-prices-rise-49-spurred-by-tariffs-ai-supply-shocks/886023/",
-   "title": "Core producer prices rise 4.9%, spurred by tariffs, AI supply shocks",
-   "url": "https://www.supplychaindive.com/news/core-producer-prices-rise-49-spurred-by-tariffs-ai-supply-shocks/886023/",
-   "source": "Supply Chain Dive",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs",
-    "Tech"
-   ],
-   "excerpt": "“Inflation is persistently too high, and its risks are tilted to the upside,” John Williams, president of the Federal Reserve Bank of New York, said in a speech.",
-   "published": "2026-12-18T15:41:33+00:00"
   }
  ]
 }
