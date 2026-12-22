@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-22T18:57:48+00:00",
+ "updated": "2026-12-22T19:27:38+00:00",
  "items": [
+  {
+   "id": "https://landline.media/?p=105315",
+   "title": "C.H. Robinson’s verdict tab: $711M and climbing",
+   "url": "https://landline.media/c-h-robinsons-verdict-tab-711m-and-climbing/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "A Texas judge denied C.H. Robinson a new trial. Buried in the court filings are troubling signs for small carriers and owner-operators.",
+   "published": "2026-12-22T18:54:31+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=105311",
+   "title": "Millions of dollars allegedly stolen in Texas fuel fraud scheme",
+   "url": "https://landline.media/millions-of-dollars-allegedly-stolen-in-texas-fuel-fraud-scheme/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Fraud"
+   ],
+   "excerpt": "If the price of fuel hasn’t been bad enough, a multimillion-dollar fuel fraud scheme in Texas has come to light.",
+   "published": "2026-12-22T18:49:16+00:00"
+  },
   {
    "id": "https://joc.com/article/record-houston-volumes-powering-gulf-coast-port-growth-6344146",
    "title": "Record Houston volumes powering Gulf Coast port growth",
@@ -1127,36 +1154,6 @@
    ],
    "excerpt": "The final rule spells out the nonconformance penalties manufacturers must pay for selling engines that exceed the tighter NOx standard.",
    "published": "2026-12-18T19:10:01+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16582250",
-   "title": "Start your engines: EPA finalizes truck emissions rules for 2027, ends DEF derates",
-   "url": "https://www.ccjdigital.com/regulations/emissions/article/16582250/epa-finalizes-2027-heavyduty-truck-emissions-rule-ends-def-derates",
-   "source": "CCJ",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Diesel"
-   ],
-   "excerpt": "The Environmental Protection Agency (EPA) on Friday finalized revisions to federal heavy-duty truck emissions compliance requirements for the 2027 model year, rolling back expanded warranty mandates, delaying longer useful-life thresholds and eliminating federally mandated diesel exhaust fluid…",
-   "published": "2026-12-18T19:09:20+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589073",
-   "title": "C.H. Robinson request for new trial in Texas nuclear verdict rejected",
-   "url": "https://www.freightwaves.com/news/c-h-robinson-request-for-new-trial-in-texas-nuclear-verdict-rejected",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "The Texas county judge who affirmed the more than $600 million nuclear verdict from July that mostly hit C.H. Robinson has rejected the 3PL giant’s request for a new trial and for the judgment to be modified. In decisions handed down in the past week in the County Court of Dallas County, Judge…",
-   "published": "2026-12-18T18:58:01+00:00"
   }
  ]
 }
