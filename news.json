@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-23T19:34:02+00:00",
+ "updated": "2026-12-23T20:04:07+00:00",
  "items": [
+  {
+   "id": "https://landline.media/?p=105342",
+   "title": "2 dead, 1 critically injured in head-on crash during cargo theft investigation",
+   "url": "https://landline.media/2-dead-1-critically-injured-in-head-on-crash-during-cargo-theft-investigation/",
+   "source": "Land Line",
+   "audience": [
+    "Broker"
+   ],
+   "tags": [
+    "Fraud"
+   ],
+   "excerpt": "A cargo theft investigation in Pennsylvania turned deadly after a police chase ended in a head-on crash. Here’s what we know.",
+   "published": "2026-12-23T19:48:35+00:00"
+  },
   {
    "id": "https://www.ttnews.com/articles/trucker-toll-hikes-2027",
    "title": "Truckers face toll increases of up to 30% in 2027",
@@ -14,6 +28,21 @@
    ],
    "excerpt": "Truckers will face toll increases of up to 30% on some highways beginning in January, with higher rates taking effect on freight corridors in several states.",
    "published": "2026-12-23T18:50:17+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589386",
+   "title": "Weekly US rail traffic jumps 11.3% as coal and metals surge",
+   "url": "https://www.freightwaves.com/news/weekly-us-rail-traffic-jumps-11-3-as-coal-and-metals-surge",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "Traffic on U.S. railroads increased 11.3% from a year earlier for the week ending Dec. 19, as Association of American Railroads’ data showed strong gains in both carloads and intermodal. Total carloads rose 13.3% from the same week in 2025. Intermodal containers and trailers were higher by 9.8%.…",
+   "published": "2026-12-23T18:33:00+00:00"
   },
   {
    "id": "https://www.supplychaindive.com/news/union-pacific-fumbles-latest-stb-directives-for-norfolk-southern-merger/886639/",
@@ -1129,34 +1158,6 @@
    "tags": [],
    "excerpt": "Amazon has tapped Zipline to deliver goods by drone starting in 2027 and augment its own drone delivery service, which has fallen behind the company’s target rollout schedule to communities nationwide. Zipline, the largest drone delivery provider by miles flown, will serve Amazon’s smaller…",
    "published": "2026-12-21T17:18:32+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105291",
-   "title": "Missouri truckers could get more power to fight bad tow bills",
-   "url": "https://landline.media/missouri-truckers-could-get-more-power-to-fight-bad-tow-bills/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "Missouri lawmakers are taking aim at predatory towing. See how two bills could help truckers fight costly tow bills and unfair fees.",
-   "published": "2026-12-21T16:40:33+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105287",
-   "title": "Border officials gives truckers an early bird special",
-   "url": "https://landline.media/border-officials-gives-truckers-an-early-bird-special/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "CBP makes changes to operating hours at Texas border crossing to improve the flow of commercial traffic. Here’s what you need to know.",
-   "published": "2026-12-21T16:38:01+00:00"
   }
  ]
 }
