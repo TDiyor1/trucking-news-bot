@@ -1,6 +1,79 @@
 {
- "updated": "2026-12-23T16:33:51+00:00",
+ "updated": "2026-12-23T17:04:00+00:00",
  "items": [
+  {
+   "id": "https://landline.media/?p=105338",
+   "title": "Broker transparency: Another line of defense against cargo theft",
+   "url": "https://landline.media/broker-transparency-another-line-of-defense-against-cargo-theft/",
+   "source": "Land Line",
+   "audience": [
+    "Broker"
+   ],
+   "tags": [
+    "Rates",
+    "Fraud"
+   ],
+   "excerpt": "For truckers, broker transparency is about more than just knowing the rates. It can also help defend against cargo theft and freight fraud.",
+   "published": "2026-12-23T17:03:30+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=105334",
+   "title": "No English, no CDL? Ohio targets truck driver testing",
+   "url": "https://landline.media/no-english-no-cdl-ohio-targets-truck-driver-testing/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "Ohio lawmakers want English-only driver tests, tougher CDL rules and new penalties for cheating. Here’s what could change for truck drivers.",
+   "published": "2026-12-23T17:01:54+00:00"
+  },
+  {
+   "id": "https://joc.com/article/booking-boost-sparks-carrier-rate-hike-moves-on-indian-westbound-trade-6344680",
+   "title": "Booking boost sparks carrier rate hike moves on Indian westbound trade",
+   "url": "https://joc.com/article/booking-boost-sparks-carrier-rate-hike-moves-on-indian-westbound-trade-6344680",
+   "source": "JOC",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Rates",
+    "Ports/Rail"
+   ],
+   "excerpt": "Forwarders believe the latest demand indicators present an opportunity for carriers to push rates at least $1,000 per container higher for bookings to North America and North Europe.",
+   "published": "2026-12-23T16:36:15+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589285",
+   "title": "Freightos shareholders reject founder’s board challenge, though each proposal drew 30%-plus support",
+   "url": "https://www.freightwaves.com/news/freightos-shareholders-reject-founders-board-challenge-though-each-proposal-drew-30-plus-support",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "Freightos shareholders rejected a series of proposals from company founder and former CEO Zvi Schreiber to change the company’s board and redirect its business strategy , leaving Chairman Udo Lange and the company’s current leadership in place. At its annual general meeting on Dec.",
+   "published": "2026-12-23T16:22:18+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589359",
+   "title": "Hub Group stock sinks 20% as auditor EY exits amid accounting turmoil",
+   "url": "https://www.freightwaves.com/news/hub-group-stock-sinks-20-as-auditor-ey-exits-amid-accounting-turmoil",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "Hub Group was notified last week that accounting firm Ernst & Young (EY) will not stand for reappointment as the company’s independent auditor of its 2026 financial statements, according to a Tuesday evening filing with the Securities and Exchange Commission.",
+   "published": "2026-12-23T16:09:02+00:00"
+  },
   {
    "id": "https://www.truckingdive.com/news/hub-group-accounting-firm-ernst-young-to-step-down/886679/",
    "title": "Hub Group accounting firm Ernst & Young to step down",
@@ -131,6 +204,21 @@
    ],
    "excerpt": "Container shipping rates rose again on all four major trans-Pacific export lanes, SONAR data contributor Freightos said, as pre-Lunar New Year demand, tariff worries and port congestion lifted prices. Asia-U.S. West Coast prices rose 3% to $6,811 per forty-foot container while Asia-U.S.East Coast…",
    "published": "2026-12-23T14:34:29+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589360",
+   "title": "WiseTech says Asia-North America ocean schedule reliability forecast plunges on capacity cuts",
+   "url": "https://www.freightwaves.com/news/wisetech-says-asia-north-america-ocean-schedule-reliability-forecast-plunges-on-capacity-cuts",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Capacity"
+   ],
+   "excerpt": "The Asia–North America trade lane has reached high risk in all three categories in the December ocean freight outlook from WiseTech Global. The rating covers capacity, on-time performance and transit time, so the overall risk is high. Carriers are planning less capacity, and the outlook says demand…",
+   "published": "2026-12-23T14:25:00+00:00"
   },
   {
    "id": "https://www.freightcaviar.com/stories/8-2-million-cargo-theft-investigation",
@@ -1068,92 +1156,6 @@
    ],
    "excerpt": "Importers could be due as much as $30 billion in refunds from illegal tariffs after a judge’s trade court ruling . Judge Richard Eaton of the U.S. Court of International Trade ruled that importers who paid tariffs the Supreme Court found unlawful can get refunds without filing lawsuits of their…",
    "published": "2026-12-21T16:16:05+00:00"
-  },
-  {
-   "id": "https://www.supplychaindive.com/news/chipotle-deploys-ai-forecast-tool-creates-ai-exec-role/877358/",
-   "title": "Chipotle deploys AI forecast tool, creates AI exec role",
-   "url": "https://www.supplychaindive.com/news/chipotle-deploys-ai-forecast-tool-creates-ai-exec-role/877358/",
-   "source": "Supply Chain Dive",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Tech"
-   ],
-   "excerpt": "The chain’s new Cook to Needs tool will offer employees predictions for ingredient needs based on sales data and catering orders.",
-   "published": "2026-12-21T16:05:20+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589104",
-   "title": "$110.6 million in cargo thefts and what two cases reveal about carrier vetting",
-   "url": "https://www.freightwaves.com/news/110-6-million-in-cargo-thefts-and-what-two-cases-reveal-about-carrier-vetting",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Fraud"
-   ],
-   "excerpt": "When cargo theft victims call Scott Cornell, some struggle to explain how they lost their freight. One account might sound like double brokering. A closer look can reveal someone also purchased an operating authority and gained access to company emails .",
-   "published": "2026-12-21T15:57:19+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/us-canada-auto-tariff-fight",
-   "title": "U.S.-Canada auto tariff fight could escalate in January",
-   "url": "https://www.ttnews.com/articles/us-canada-auto-tariff-fight",
-   "source": "Transport Topics",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "The White House is largely silent on whether it will proceed with President Trump’s threat to slap 50% tariffs on Canadian cars and trucks.&nbsp;",
-   "published": "2026-12-21T15:43:05+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16582508",
-   "title": "Inside EPA's $29 billion cost shift for small fleets and independent truckers",
-   "url": "https://www.ccjdigital.com/regulations/emissions/article/16582508/2027-emissions-rule-who-really-pays-the-price",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Diesel",
-    "Regulation"
-   ],
-   "excerpt": "Less than two weeks before the Jan. 1 start of the model year 2027 emissions cycle, the U.S. Environmental Protection Agency (EPA) finalized sweeping revisions last week to its heavy-duty truck emissions rule. The headline figure from EPA's Dec. 18 final rule is $18 billion in overall regulatory…",
-   "published": "2026-12-21T15:24:28+00:00"
-  },
-  {
-   "id": "https://www.truckingdive.com/news/campbells-freight-costs-pushed-higher-by-truck-driver-shortage/886346/",
-   "title": "Campbell’s freight costs pushed higher by truck driver shortage",
-   "url": "https://www.truckingdive.com/news/campbells-freight-costs-pushed-higher-by-truck-driver-shortage/886346/",
-   "source": "Trucking Dive",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "The food maker’s transportation costs exceeded the double-digit increase expected in the first quarter, EVP and CFO Todd Cunfer said.",
-   "published": "2026-12-21T15:12:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589119",
-   "title": "UniUni on brink of full US shutdown, Christmas parcel deliveries stranded",
-   "url": "https://www.freightwaves.com/news/uniuni-on-brink-of-full-us-shutdown-christmas-parcel-deliveries-stranded",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Capacity"
-   ],
-   "excerpt": "Retailers are racing to retrieve tens of thousands of parcels stranded in UniUni distribution centers and reroute shipments to anxious customers in time for Christmas with the parcel carrier on the edge of shutting down U.S. operations at any moment after suspending pick ups last Wednesday.",
-   "published": "2026-12-21T14:42:10+00:00"
   }
  ]
 }
