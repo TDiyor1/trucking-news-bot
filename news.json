@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-23T01:18:26+00:00",
+ "updated": "2026-12-23T07:49:24+00:00",
  "items": [
+  {
+   "id": "https://www.ccjdigital.com/16582747",
+   "title": "Hazmat fleet petitions FMCSA to allow flashing brake-light module",
+   "url": "https://www.ccjdigital.com/regulations/article/16582747/hazmat-fleet-petitions-fmcsa-to-allow-flashing-brakelight-module",
+   "source": "CCJ",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "Trucking news and briefs for Wednesday, Dec. 23, 2026: Fleet seeks waiver to use flashing brake light module A 155-truck hazmat tanker fleet has petitioned the Federal Motor Carrier Safety Administration for an exemption to allow the company to operate vehicles equipped with the Intellistop…",
+   "published": "2026-12-23T06:02:00+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=589332",
    "title": "Eight weeks of diesel price declines may be coming to an end",
@@ -1141,21 +1155,6 @@
    ],
    "excerpt": "A court ruled that California can resume issuing non-domiciled commercial driver licenses to foreign truckers and is entitled to $31.2 million withheld by FMCSA.",
    "published": "2026-12-18T21:50:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589077",
-   "title": "Insider fuel theft costs rise for fleets amid record diesel prices , Relay Payments says",
-   "url": "https://www.freightwaves.com/news/relay-payments-pulse-insider-fuel-theft",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Diesel",
-    "Fraud"
-   ],
-   "excerpt": "Relay Payments says fleets signed up for Relay Pulse at a record pace this fall, a tool aimed at fuel theft by a fleet’s own drivers and office staff . This comes as high diesel prices made each stolen fill more expensive. Pulse checks a fuel purchase against data from the truck’s electronic…",
-   "published": "2026-12-18T20:52:02+00:00"
   }
  ]
 }
