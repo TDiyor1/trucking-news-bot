@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-23T18:33:59+00:00",
+ "updated": "2026-12-23T19:04:01+00:00",
  "items": [
+  {
+   "id": "https://www.ttnews.com/articles/trucker-toll-hikes-2027",
+   "title": "Truckers face toll increases of up to 30% in 2027",
+   "url": "https://www.ttnews.com/articles/trucker-toll-hikes-2027",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "Truckers will face toll increases of up to 30% on some highways beginning in January, with higher rates taking effect on freight corridors in several states.",
+   "published": "2026-12-23T18:50:17+00:00"
+  },
   {
    "id": "https://www.supplychaindive.com/news/union-pacific-fumbles-latest-stb-directives-for-norfolk-southern-merger/886639/",
    "title": "Union Pacific fumbles latest STB directives for Norfolk Southern merger",
@@ -1143,20 +1157,6 @@
    "tags": [],
    "excerpt": "CBP makes changes to operating hours at Texas border crossing to improve the flow of commercial traffic. Here’s what you need to know.",
    "published": "2026-12-21T16:38:01+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105283",
-   "title": "OOIDA alternate board member candidates ready to step up",
-   "url": "https://landline.media/ooida-alternate-board-member-candidates-ready-to-step-up/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "In 2027, the next cycle of OOIDA alternate board members will be announced. The competition for a spot is heating up.",
-   "published": "2026-12-21T16:29:35+00:00"
   }
  ]
 }
