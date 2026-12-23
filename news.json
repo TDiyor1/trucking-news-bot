@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-23T17:33:58+00:00",
+ "updated": "2026-12-23T18:03:54+00:00",
  "items": [
+  {
+   "id": "https://www.supplychaindive.com/news/union-pacific-fumbles-latest-stb-directives-for-norfolk-southern-merger/886639/",
+   "title": "Union Pacific fumbles latest STB directives for Norfolk Southern merger",
+   "url": "https://www.supplychaindive.com/news/union-pacific-fumbles-latest-stb-directives-for-norfolk-southern-merger/886639/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Rates",
+    "Ports/Rail"
+   ],
+   "excerpt": "Union Pacific did not fully abide by an order to look into comments made by its CEO regarding rate increases, according to the Surface Transportation Board.",
+   "published": "2026-12-23T18:02:00+00:00"
+  },
   {
    "id": "https://www.truckingdive.com/news/st-christopher-truckers-relief-fund-names-2-board-members/886474/",
    "title": "St. Christopher Truckers Relief Fund names 2 board members",
@@ -1140,20 +1157,6 @@
    "tags": [],
    "excerpt": "In 2027, the next cycle of OOIDA alternate board members will be announced. The competition for a spot is heating up.",
    "published": "2026-12-21T16:29:35+00:00"
-  },
-  {
-   "id": "https://www.truckingdive.com/news/trucking-groups-voice-support-caveats-on-epa-emissions-final-rule/886405/",
-   "title": "Trucking groups voice support, caveats on EPA emissions final rule",
-   "url": "https://www.truckingdive.com/news/trucking-groups-voice-support-caveats-on-epa-emissions-final-rule/886405/",
-   "source": "Trucking Dive",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "The Owner-Operator Independent Drivers Association said the agency's action helps large fleets and OEMs but misses the mark for small business truckers.",
-   "published": "2026-12-21T16:24:00+00:00"
   }
  ]
 }
