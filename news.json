@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-23T21:17:25+00:00",
+ "updated": "2026-12-23T22:27:44+00:00",
  "items": [
+  {
+   "id": "https://www.ccjdigital.com/16582842",
+   "title": "A steel distributor's tech journey to private fleet",
+   "url": "https://www.ccjdigital.com/technology/asset-tracking-management/article/16582842/steel-pipe-supply-builds-private-fleet-with-help-from-tech",
+   "source": "CCJ",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "Kansas-based Steel & Pipe Supply Company used a 3PL for years to distribute its carbon steel products, but that model didn’t give the company the control it needed to perform as well as it would’ve liked. The company found that the 3PLs’ equipment was often not optimized for its freight and offered…",
+   "published": "2026-12-23T21:50:09+00:00"
+  },
   {
    "id": "https://landline.media/?p=105342",
    "title": "2 dead, 1 critically injured in head-on crash during cargo theft investigation",
@@ -14,6 +27,20 @@
    ],
    "excerpt": "A cargo theft investigation in Pennsylvania turned deadly after a police chase ended in a head-on crash. Here’s what we know.",
    "published": "2026-12-23T19:48:35+00:00"
+  },
+  {
+   "id": "https://www.supplychaindive.com/news/tariffs-war-and-automation-a-visual-look-at-2026-supply-chains/886613/",
+   "title": "Tariffs, war and automation: A visual look at 2026 supply chains",
+   "url": "https://www.supplychaindive.com/news/tariffs-war-and-automation-a-visual-look-at-2026-supply-chains/886613/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "Fuel volatility, changes to U.S. trade policy and inventory management tactics were among the topics dominating headlines this year.",
+   "published": "2026-12-23T18:56:00+00:00"
   },
   {
    "id": "https://www.ttnews.com/articles/trucker-toll-hikes-2027",
@@ -1128,36 +1155,6 @@
    ],
    "excerpt": "Huntington National Bank is seeking permission to foreclose on trucking executive Richard “Rich” Francis’ $8.5 million waterfront estate in Marco Island, Florida, escalating a legal battle over the assets of the former R&R Family of Companies CEO . In a Dec. 4 filing in the U.S.",
    "published": "2026-12-21T17:24:21+00:00"
-  },
-  {
-   "id": "https://www.dcvelocity.com/supply-chain/other-services/safety-security/cargo-criminals-are-using-fraudulent-delivery-instructions-verisk-says",
-   "title": "Cargo criminals are using fraudulent delivery instructions, Verisk says",
-   "url": "https://www.dcvelocity.com/supply-chain/other-services/safety-security/cargo-criminals-are-using-fraudulent-delivery-instructions-verisk-says",
-   "source": "DC Velocity",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Fraud"
-   ],
-   "excerpt": "Criminals are using fraudulent delivery instructions to redirect freight already in transit, according to a warning by Verisk CargoNet to shippers, brokers, and carriers. The tactic comes as the holiday shipping season is already well underway, and it adds to longstanding holiday cargo theft risks,…",
-   "published": "2026-12-21T17:23:32+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589177",
-   "title": "Amazon enlists Zipline for drone delivery amid slow Prime Air rollout",
-   "url": "https://www.freightwaves.com/news/amazon-enlists-zipline-for-drone-delivery-amid-slow-prime-air-rollout",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "Amazon has tapped Zipline to deliver goods by drone starting in 2027 and augment its own drone delivery service, which has fallen behind the company’s target rollout schedule to communities nationwide. Zipline, the largest drone delivery provider by miles flown, will serve Amazon’s smaller…",
-   "published": "2026-12-21T17:18:32+00:00"
   }
  ]
 }
