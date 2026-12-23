@@ -1,4 +1,35 @@
 {
  "last_digest": "2026-12-23",
- "queue": []
+ "queue": [
+  {
+   "id": "https://www.supplychaindive.com/news/court-paves-path-for-30b-of-additional-tariff-refunds/886607/",
+   "title": "Court paves path for $30B of additional tariff refunds",
+   "url": "https://www.supplychaindive.com/news/court-paves-path-for-30b-of-additional-tariff-refunds/886607/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "The Court of International Trade tasked Customs and Border Protection with instituting capabilities to return funds paid for unlawful tariffs to importers covered under a class-action lawsuit.",
+   "published": "2026-12-23T15:29:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589265",
+   "title": "Carriers Are Pulling Trucks Away From Los Angeles, and Shippers Moving Freight East Are Paying for It",
+   "url": "https://www.freightwaves.com/news/carriers-are-pulling-trucks-away-from-los-angeles-and-shippers-moving-freight-east-are-paying-for-it",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "Carriers in Los Angeles are turning down contracted van freight at a much higher rate than they were a year ago, and the timing of the pickup in the fall, along with spot rates on long eastbound lanes running hundreds or thousands of dollars over contract, points to a market that carriers have been…",
+   "published": "2026-12-23T15:32:37+00:00"
+  }
+ ]
 }
