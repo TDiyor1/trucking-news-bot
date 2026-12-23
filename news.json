@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-23T16:04:08+00:00",
+ "updated": "2026-12-23T16:33:51+00:00",
  "items": [
+  {
+   "id": "https://www.truckingdive.com/news/hub-group-accounting-firm-ernst-young-to-step-down/886679/",
+   "title": "Hub Group accounting firm Ernst & Young to step down",
+   "url": "https://www.truckingdive.com/news/hub-group-accounting-firm-ernst-young-to-step-down/886679/",
+   "source": "Trucking Dive",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "Matters related to the transportation and logistics firm’s investigation into accounting missteps factored into its decision to end a longstanding relationship as the company’s auditor, per a filing a securities filing.",
+   "published": "2026-12-23T16:03:00+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=105329",
+   "title": "New year, new permits: Carriers need to get moving on UCR, IFTA and more",
+   "url": "https://landline.media/new-year-new-permits-carriers-need-to-get-moving-on-ucr-ifta-and-more/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "Time is running out for carriers to get their paperwork and permits in order for 2027. Here’s what you need to know to stay compliant.",
+   "published": "2026-12-23T15:55:13+00:00"
+  },
   {
    "id": "https://landline.media/?p=105325",
    "title": "MATS 2027: Register and win",
@@ -1128,36 +1154,6 @@
    ],
    "excerpt": "Retailers are racing to retrieve tens of thousands of parcels stranded in UniUni distribution centers and reroute shipments to anxious customers in time for Christmas with the parcel carrier on the edge of shutting down U.S. operations at any moment after suspending pick ups last Wednesday.",
    "published": "2026-12-21T14:42:10+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589120",
-   "title": "STB orders Union Pacific to complete probe into CEO’s retaliation threats",
-   "url": "https://www.freightwaves.com/news/stb-orders-union-pacific-to-complete-probe-into-ceos-retaliation-threats",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "The Surface Transportation Board has ordered Union Pacific to complete its probe into comments by its chief executive threatening retaliation against shippers who didn’t support its $85 billion rail merger with Norfolk Southern (NYSE: NSC ). The regulator in a Dec.",
-   "published": "2026-12-21T14:33:33+00:00"
-  },
-  {
-   "id": "https://www.freightcaviar.com/stories/david-spencer-2027-freight-outlook",
-   "title": "🎣 Cheap Freight Is History (Kinda)",
-   "url": "https://www.freightcaviar.com/stories/david-spencer-2027-freight-outlook",
-   "source": "Freight Caviar",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "Arrive's David Spencer shares his 2027 predictions and explains why he doesn't expect freight rates to return to their previous lows.",
-   "published": "2026-12-21T13:55:00+00:00"
   }
  ]
 }
