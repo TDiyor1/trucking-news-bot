@@ -1,6 +1,172 @@
 {
- "updated": "2026-12-23T07:49:24+00:00",
+ "updated": "2026-12-23T15:28:39+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=589266",
+   "title": "LOAD BOARDS AS BROKERS",
+   "url": "https://www.freightwaves.com/news/load-boards-as-brokers",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation",
+    "Fraud"
+   ],
+   "excerpt": "What FMCSA’s revised broker transparency proposal means for shippers, carriers, brokers and freight tech EXECUTIVE SUMMARY On December 10, 2026, FMCSA published a supplemental proposal (SNPRM) that rewrites its 2024 broker transparency plan. The focus has moved from broker margins to…",
+   "published": "2026-12-23T15:20:39+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589343",
+   "title": "Demand and tariff fears push Asia-US ocean container spot rates up 3% to $6,811",
+   "url": "https://www.freightwaves.com/news/demand-and-tariff-fears-push-asia-us-ocean-container-spot-rates-up-3-to-6811",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Rates",
+    "Tariffs",
+    "Ports/Rail"
+   ],
+   "excerpt": "Container shipping rates rose again on all four major trans-Pacific export lanes, SONAR data contributor Freightos said, as pre-Lunar New Year demand, tariff worries and port congestion lifted prices. Asia-U.S. West Coast prices rose 3% to $6,811 per forty-foot container while Asia-U.S.East Coast…",
+   "published": "2026-12-23T14:34:29+00:00"
+  },
+  {
+   "id": "https://www.freightcaviar.com/stories/8-2-million-cargo-theft-investigation",
+   "title": "🎣 Gone in Six Minutes",
+   "url": "https://www.freightcaviar.com/stories/8-2-million-cargo-theft-investigation",
+   "source": "Freight Caviar",
+   "audience": [
+    "Broker"
+   ],
+   "tags": [
+    "Fraud"
+   ],
+   "excerpt": "Inside the FBI’s investigation into a multistate cargo theft operation targeting millions of dollars’ worth of electronics.",
+   "published": "2026-12-23T13:55:00+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/oil-prices-trump-strike-iran",
+   "title": "Oil prices fall after Trump says no near plan to strike Iran",
+   "url": "https://www.ttnews.com/articles/oil-prices-trump-strike-iran",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Diesel"
+   ],
+   "excerpt": "Brent crude fell 2.6% to $91.45 a barrel. Brent has surged about 50% this year, with prices on track for the biggest annual gain since at least 2021.",
+   "published": "2026-12-23T13:21:45+00:00"
+  },
+  {
+   "id": "https://theloadstar.com/?p=330475",
+   "title": "Transpacific space squeeze persists despite surge in fleet capacity",
+   "url": "https://theloadstar.com/transpacific-space-squeeze-persists-despite-surge-in-fleet-capacity/",
+   "source": "The Loadstar",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Capacity"
+   ],
+   "excerpt": "While transpacific freight forwarder and North America importers continue to struggle to find space on eastbound voyages out of Asia, new data from Alphaliner today shows the trade experienced one of the largest capacity increases over the course of this year.",
+   "published": "2026-12-23T13:17:52+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589336",
+   "title": "UPS and FedEx win additional Hong Kong air traffic rights",
+   "url": "https://www.freightwaves.com/news/ups-and-fedex-win-additional-hong-kong-air-traffic-rights",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "The U.S. Department of Transportation has granted United Parcel Service and FedEx extra traffic rights to operate all-cargo aircraft from Hong Kong to designated destinations in Asia, allowing the carriers to optimize their networks in response to customer demand.",
+   "published": "2026-12-23T13:17:09+00:00"
+  },
+  {
+   "id": "https://www.ccjdigital.com/16582769",
+   "title": "Higher rates, tighter capacity and rising risk could make 2027 a pivotal year for dedicated contract carriage",
+   "url": "https://www.ccjdigital.com/economic-trends/freight-demand/article/16582769/dedicated-contract-carriage-2027-outlook-rates-capacity-risk",
+   "source": "CCJ",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Rates",
+    "Capacity",
+    "Ports/Rail"
+   ],
+   "excerpt": "As the U.S. trucking industry closes the books on 2026, the dedicated contract carriage marketplace finds itself at an important crossroads. After years of soft freight demand, excess truckload capacity and cutthroat rate competition, market conditions have shifted.",
+   "published": "2026-12-23T12:08:19+00:00"
+  },
+  {
+   "id": "https://www.ccjdigital.com/16582372",
+   "title": "Falling diesel prices create fuel surcharge timing gap",
+   "url": "https://www.ccjdigital.com/business/finance/article/16582372/fuel-surcharge-timing-gap-hits-carriers-as-diesel-falls",
+   "source": "CCJ",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Diesel"
+   ],
+   "excerpt": "Falling diesel prices in November created a new fuel surcharge concern. Depending on how often their surcharges reset, carriers hauling the same freight in November could have been billing customers based on significantly different fuel prices, according to a new report.",
+   "published": "2026-12-23T11:47:45+00:00"
+  },
+  {
+   "id": "https://www.ccjdigital.com/16582648",
+   "title": "Truckload spot rates climb into Christmas week as capacity stays tight",
+   "url": "https://www.ccjdigital.com/economic-trends/article/16582648/tight-capacity-lifts-truckload-spot-rates",
+   "source": "CCJ",
+   "audience": [
+    "Broker"
+   ],
+   "tags": [
+    "Rates",
+    "Diesel",
+    "Capacity"
+   ],
+   "excerpt": "Truckload spot rates moved higher heading into Christmas week, with van and reefer linehaul rates hitting 2026 highs as truck posts fell and gains outpaced lower fuel surcharges, according to data from Truckstop, FTR Transportation Intelligence, and DAT Freight & Analytics.",
+   "published": "2026-12-23T11:47:19+00:00"
+  },
+  {
+   "id": "https://www.ccjdigital.com/16582768",
+   "title": "Heniff takes on new investor",
+   "url": "https://www.ccjdigital.com/business/mergers-acquisitions/article/16582768/heniff-transportation-refinances-debt-with-new-backing",
+   "source": "CCJ",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "Davidson Kempner Capital Management has made a strategic investment in Heniff Transportation Systems ( CCJ Top 250 , No. 62) as part of a comprehensive recapitalization, the companies announced Tuesday. The global investment management firm will invest alongside existing shareholder Olympus…",
+   "published": "2026-12-23T11:46:20+00:00"
+  },
+  {
+   "id": "https://www.logisticsmgmt.com/article/november_intermodal_volumes_post_strong_annual_gains_reports_iana",
+   "title": "November intermodal volumes post strong annual gains, reports IANA",
+   "url": "https://www.logisticsmgmt.com/article/november_intermodal_volumes_post_strong_annual_gains_reports_iana",
+   "source": "Logistics Management",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "November intermodal volumes maintained strong sustained growth, according to data provided to LM by the Intermodal Association of North America (IANA). Total November volume, at 1,609,038 units, posted a 10.5% annual gain, topping October’s and September’s respective 6.4% and 6.1% increases, as…",
+   "published": "2026-12-23T11:40:00+00:00"
+  },
   {
    "id": "https://www.ccjdigital.com/16582747",
    "title": "Hazmat fleet petitions FMCSA to allow flashing brake-light module",
@@ -994,167 +1160,6 @@
    ],
    "excerpt": "US shippers are being warned of a heightened risk of cargo theft over the festive period, with two consecutive long holiday weekends giving criminals an extended window of opportunity. Supply chain security specialist Overhaul has urged shippers to check receiving facility opening hours before…",
    "published": "2026-12-21T11:47:32+00:00"
-  },
-  {
-   "id": "https://theloadstar.com/?p=330272",
-   "title": "Canada’s UniUni: the trouble with yesterday’s parcels",
-   "url": "https://theloadstar.com/canadas-uniuni-the-trouble-with-yesterdays-parcels/",
-   "source": "The Loadstar",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "When UniUni suspended US pickups, one 3PL had to authorize last-mile delivery carrier GOFO to deliver parcels GOFO already had. In October 2025, I warned you that Canada’s UniUni was coming for their last-mile business. Last week, UniUni asked its US customers to stop bringing it any parcels.",
-   "published": "2026-12-21T11:25:29+00:00"
-  },
-  {
-   "id": "https://www.logisticsmgmt.com/article/feds_continue_crackdown_on_non_domiciled_cdl_holders_exacerbate_driver_shortage",
-   "title": "Feds continue crackdown on non-domiciled CDL holders, exacerbate driver shortage",
-   "url": "https://www.logisticsmgmt.com/article/feds_continue_crackdown_on_non_domiciled_cdl_holders_exacerbate_driver_shortage",
-   "source": "Logistics Management",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "The federal government is continuing its crackdown on non-domiciled truck drivers and some driver schools that it said were unqualified, exacerbating the driver shortage in the trucking industry. Two more states, Louisiana and Wyoming, have decided to stop issuing Commercial Driver’s Licenses…",
-   "published": "2026-12-21T07:30:00+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16582391",
-   "title": "USPS contactor gets prison time for fraud",
-   "url": "https://www.ccjdigital.com/regulations/article/16582391/usps-contactor-gets-prison-time-for-fraud",
-   "source": "CCJ",
-   "audience": [
-    "Broker"
-   ],
-   "tags": [
-    "Fraud"
-   ],
-   "excerpt": "Trucking news and briefs for Monday, Dec. 21, 2026: USPS trucking contractor sentenced to prison, big fine for fraud A United States Postal Service contractor has been sentenced to 33 months in federal prison in connection with a scheme to fraudulently obtain payments from the USPS.",
-   "published": "2026-12-21T06:01:00+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/protect-your-business",
-   "title": "Protect your business",
-   "url": "https://www.ttnews.com/articles/protect-your-business",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "CMV safety or compliance concern? Know where to report it. The FMCSA Complaint Center provides an official channel for reporting concerns. Learn more about the reporting process.",
-   "published": "2026-12-21T05:00:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589081",
-   "title": "Borderlands Mexico: Cargo theft falls 27.6%, but violent attacks persist",
-   "url": "https://www.freightwaves.com/news/borderlands-mexico-cargo-theft-falls-27-6-but-violent-attacks-persist",
-   "source": "FreightWaves",
-   "audience": [
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs",
-    "Fraud"
-   ],
-   "excerpt": "Borderlands Mexico is a weekly rundown of developments in the world of United States-Mexico cross-border trucking and trade. This week in Borderlands Mexico: Cargo theft falls 27.6%, but violent attacks persist; Mexico exempts truckers from electronic work-hour tracking; and Colombia-Laredo bridge…",
-   "published": "2026-12-20T12:00:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589034",
-   "title": "Why truckload capacity didn’t recover in 2026",
-   "url": "https://www.freightwaves.com/news/why-truckload-capacity-didnt-recover-in-2026",
-   "source": "FreightWaves SONAR",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Capacity"
-   ],
-   "excerpt": "Chart of the Week: SONAR Accepted Volume Index, SONAR Tender Volume Index – USA SONAR : ASTVI.USA, STVI.USA Accepted tender volumes are flat compared with last year, while total tenders (accepted and rejected) are up about 4%. In other words, carriers can’t handle any more freight than they did a…",
-   "published": "2026-12-20T01:30:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589099",
-   "title": "EPA ’27 Promises Truckers Billions In Savings, But Does The Warranty Rollback Shift The Real Risk To Small Carriers?",
-   "url": "https://www.freightwaves.com/news/epa-27-promises-truckers-billions-in-savings-but-does-the-warranty-rollback-shift-the-real-risk-to-small-carriers",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "When the Environmental Protection Agency finalized its EPA ’27 rule on Friday, the number the administration wanted in every headline was a dollar figure, roughly $18 billion in savings for the trucking industry and as much as $6,000 shaved off the price of a new truck, but the figure that actually…",
-   "published": "2026-12-19T18:33:38+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/fleet-ai-coaching-tools-2027",
-   "title": "Trucking fleets use AI to sharpen driver coaching",
-   "url": "https://www.ttnews.com/articles/fleet-ai-coaching-tools-2027",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Tech"
-   ],
-   "excerpt": "Trucking fleets are using AI to expand driver coaching, identify unsafe behaviors and help safety managers focus on higher-risk drivers and events.",
-   "published": "2026-12-19T12:00:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589094",
-   "title": "Changes in EPA ‘27 going through with earlier proposals",
-   "url": "https://www.freightwaves.com/news/changes-in-epa-27-going-through-with-earlier-proposals",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Diesel",
-    "Regulation"
-   ],
-   "excerpt": "The final rule on the regulation of nitrogen oxide (NoX) emissions known as EPA ’27 has adopted all the proposed major changes first rolled out in the summer. The amendments to the rule that targets NoX emissions in diesel engines starting with model year 2027–hence, the EPA ’27 name–had several…",
-   "published": "2026-12-18T23:41:02+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/epa-nox-exhaust-heater-costs",
-   "title": "Higher exhaust heater costs drive up EPA emissions penalties",
-   "url": "https://www.ttnews.com/articles/epa-nox-exhaust-heater-costs",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "EPA's final 2027 NOx rule raises penalties for noncompliant engines, citing exhaust heater costs, as truck buyers face higher prices.",
-   "published": "2026-12-18T22:37:16+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/california-wins-foreign-cdls",
-   "title": "California wins court battle over foreign truckers’ CDLs",
-   "url": "https://www.ttnews.com/articles/california-wins-foreign-cdls",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "A court ruled that California can resume issuing non-domiciled commercial driver licenses to foreign truckers and is entitled to $31.2 million withheld by FMCSA.",
-   "published": "2026-12-18T21:50:00+00:00"
   }
  ]
 }
