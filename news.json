@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-24T08:45:27+00:00",
+ "updated": "2026-12-24T15:45:01+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=589377",
+   "title": "Anti-trafficking push by CVSA on passengers open for FMCSA comments",
+   "url": "https://www.freightwaves.com/news/anti-trafficking-push-by-cvsa-on-passengers-open-for-fmcsa-comments",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "An initiative by the Commercial Vehicle Safety Alliance to require proof of authorization to ride as a passenger in a commercial motor vehicle has led the Federal Motor Carrier Safety Administration to open the issue for comments. At the heart of the request is the issue of trafficking.",
+   "published": "2026-12-24T12:00:00+00:00"
+  },
+  {
+   "id": "https://www.ccjdigital.com/16582500",
+   "title": "A tool built for one carrier's bids is now open for business",
+   "url": "https://www.ccjdigital.com/business/article/16582500/bidright-helps-carriers-speed-up-freight-bid-pricing",
+   "source": "CCJ",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "What began as an application in an Excel spreadsheet is now a standalone platform that helps carriers price bids faster. Nussbaum Technology officially launched BidRight, ending a year of early access in which carriers put the bid automation and pricing intelligence platform through its paces.",
+   "published": "2026-12-24T11:51:43+00:00"
+  },
   {
    "id": "https://www.ccjdigital.com/16582815",
    "title": "Truck tonnage on pace for best year-over-year gain since 2022",
@@ -1124,35 +1150,6 @@
    ],
    "excerpt": "The U.S. Department of Commerce announced final determinations Dec. 18 imposing antidumping duties on certain van-type trailers and subassemblies imported from Canada and Mexico, along with countervailing duties on Mexican imports. Under the final rulings, Canadian exporters face estimated…",
    "published": "2026-12-21T18:31:16+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/freight-november-2026",
-   "title": "Refrigerated truckload spot rates hit November record",
-   "url": "https://www.ttnews.com/articles/freight-november-2026",
-   "source": "Transport Topics",
-   "audience": [
-    "Broker"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "DAT Freight &amp; Analytics reported that the average spot rate for refrigerated truckload freight rose to a record $3.64 per mile in November.",
-   "published": "2026-12-21T18:15:57+00:00"
-  },
-  {
-   "id": "https://theloadstar.com/?p=330349",
-   "title": "Union Pacific’s transcontinental railroad is being picked apart before it exists",
-   "url": "https://theloadstar.com/union-pacifics-transcontinental-railroad-is-being-picked-apart-before-it-exists/",
-   "source": "The Loadstar",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "A dozen withdrawn letters of support are the least of Union Pacific’s problems. The real battle – over 54 applications that could decide who gets to run trains on whose tracks – has just started. The vetting was clumsy. Indeed As you may know well by now, Union Pacific (UP) and Norfolk Southern…",
-   "published": "2026-12-21T18:12:19+00:00"
   }
  ]
 }
