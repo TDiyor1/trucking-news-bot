@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-24T03:27:01+00:00",
+ "updated": "2026-12-24T08:45:27+00:00",
  "items": [
+  {
+   "id": "https://www.ccjdigital.com/16582815",
+   "title": "Truck tonnage on pace for best year-over-year gain since 2022",
+   "url": "https://www.ccjdigital.com/economic-trends/article/16582815/truck-tonnage-on-pace-for-best-yearoveryear-gain-since-2022",
+   "source": "CCJ",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "Trucking news and briefs for Thursday, Dec. 24, 2026: Truck tonnage on pace for best year-over-year performance since ‘22 The amount of freight hauled by trucks in November increased 1.1% in November after falling 1.7% in October, according to the American Trucking Associations’ monthly For-Hire…",
+   "published": "2026-12-24T06:22:00+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=589417",
    "title": "CloudTrucks shifts to software as ex-drivers face uncertainty",
@@ -1139,21 +1153,6 @@
    ],
    "excerpt": "A dozen withdrawn letters of support are the least of Union Pacific’s problems. The real battle – over 54 applications that could decide who gets to run trains on whose tracks – has just started. The vetting was clumsy. Indeed As you may know well by now, Union Pacific (UP) and Norfolk Southern…",
    "published": "2026-12-21T18:12:19+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105295",
-   "title": "EPA’s truck emission rule fix favors engine makers, OOIDA says",
-   "url": "https://landline.media/epas-truck-emission-rule-fix-favors-engine-makers-ooida-says/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "Engine makers say EPA's final truck emission rule keeps costs down. OOIDA says small-business truckers are left holding the bag.",
-   "published": "2026-12-21T18:05:05+00:00"
   }
  ]
 }
