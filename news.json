@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-24T00:57:53+00:00",
+ "updated": "2026-12-24T01:52:53+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=589417",
+   "title": "CloudTrucks shifts to software as ex-drivers face uncertainty",
+   "url": "https://www.freightwaves.com/news/cloudtrucks-shifts-to-software-as-ex-drivers-face-uncertainty",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "CloudTrucks is repositioning itself as a trucking software provider, unveiling an AI-powered fleet management platform Wednesday amid continued uncertainty surrounding its motor carrier operations and owner-operator network. The venture capital-backed FreightTech company announced the launch of the…",
+   "published": "2026-12-24T00:42:44+00:00"
+  },
   {
    "id": "https://www.ccjdigital.com/16582842",
    "title": "A steel distributor's tech journey to private fleet",
@@ -1140,21 +1154,6 @@
    ],
    "excerpt": "Engine makers say EPA's final truck emission rule keeps costs down. OOIDA says small-business truckers are left holding the bag.",
    "published": "2026-12-21T18:05:05+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589179",
-   "title": "Bank seeks to foreclose on R&R trucking CEO’s $8.5M Florida estate",
-   "url": "https://www.freightwaves.com/news/bank-seeks-to-foreclose-on-rr-trucking-ceos-8-5m-florida-estate",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Capacity"
-   ],
-   "excerpt": "Huntington National Bank is seeking permission to foreclose on trucking executive Richard “Rich” Francis’ $8.5 million waterfront estate in Marco Island, Florida, escalating a legal battle over the assets of the former R&R Family of Companies CEO . In a Dec. 4 filing in the U.S.",
-   "published": "2026-12-21T17:24:21+00:00"
   }
  ]
 }
