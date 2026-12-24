@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:45:01+00:00",
+ "updated": "2026-12-24T16:15:02+00:00",
  "items": [
   {
    "id": "https://www.freightwaves.com/?p=589377",
@@ -182,6 +182,21 @@
    ],
    "excerpt": "Ohio lawmakers want English-only driver tests, tougher CDL rules and new penalties for cheating. Here’s what could change for truck drivers.",
    "published": "2026-12-23T17:01:54+00:00"
+  },
+  {
+   "id": "https://www.dcvelocity.com/transportation/trucking/truckload-profit-margins-fell-24-from-2023-to-2025",
+   "title": "Truckload profit margins fell 24% from 2023 to 2025",
+   "url": "https://www.dcvelocity.com/transportation/trucking/truckload-profit-margins-fell-24-from-2023-to-2025",
+   "source": "DC Velocity",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "Gross profit margins among truckload carriers declined approximately 24% between 2023 and 2025, underscoring the importance of identifying performance gaps and controlling operating costs, according to an analysis from the Truckload Carriers Association (TCA).",
+   "published": "2026-12-23T16:48:10+00:00"
   },
   {
    "id": "https://joc.com/article/booking-boost-sparks-carrier-rate-hike-moves-on-indian-westbound-trade-6344680",
@@ -1134,22 +1149,6 @@
    ],
    "excerpt": "Descartes Systems Group reported in its monthly global shipping report that U.S. container import volume fell 10% from October’s all-time high.",
    "published": "2026-12-21T19:41:53+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16582542",
-   "title": "Canadian trailer OEMs hammered in final U.S. dumping margins",
-   "url": "https://www.ccjdigital.com/trucks/trailers/article/16582542/us-sets-final-vantype-trailer-tariffs-on-canada-and-mexico",
-   "source": "CCJ",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "The U.S. Department of Commerce announced final determinations Dec. 18 imposing antidumping duties on certain van-type trailers and subassemblies imported from Canada and Mexico, along with countervailing duties on Mexican imports. Under the final rulings, Canadian exporters face estimated…",
-   "published": "2026-12-21T18:31:16+00:00"
   }
  ]
 }
