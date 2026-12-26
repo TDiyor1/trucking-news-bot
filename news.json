@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-26T17:59:51+00:00",
+ "updated": "2026-12-26T19:41:36+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=589428",
+   "title": "Parcel carrier UniUni ceases Canada operations, completing collapse",
+   "url": "https://www.freightwaves.com/news/parcel-carrier-uniuni-ceases-canada-operations-completing-collapse",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Tariffs",
+    "Capacity"
+   ],
+   "excerpt": "UniUni, by all indications, has shut down parcel delivery operations in Canada one week after exiting the U.S. market. Despite plans to focus on its mature Canadian network, the company quickly ran out of money when it was unable to secure additional financing amid shrinking demand for its service.…",
+   "published": "2026-12-26T18:37:53+00:00"
+  },
   {
    "id": "https://www.ccjdigital.com/16542104",
    "title": "Are purpose-built trailers the next frontier for electric freight?",
@@ -1136,21 +1152,6 @@
    ],
    "excerpt": "Ocean freight rates may fall in 2027, and air cargo prices are likely to hold near 2026 levels, analyst and SONAR data input contributor Freightos says in its 2027 market forecast. Barcelona-based Freightos (NASDAQ: CRGO ) expects normal seasonality in ocean rates, starting from a still-elevated…",
    "published": "2026-12-21T20:32:45+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/us-trailer-dumping-duties",
-   "title": "U.S. increases van trailer dumping duties on Canada, Utility",
-   "url": "https://www.ttnews.com/articles/us-trailer-dumping-duties",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "The focus now switches to the International Trade Commission, which will examine whether U.S. manufacturers were injured as a result of dumped or subsidized imports.",
-   "published": "2026-12-21T20:32:21+00:00"
   }
  ]
 }
