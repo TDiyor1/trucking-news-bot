@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-27T10:07:58+00:00",
+ "updated": "2026-12-27T16:32:55+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=589434",
+   "title": "Borderlands Mexico: US risks alienating key trade partners",
+   "url": "https://www.freightwaves.com/news/borderlands-mexico-us-risks-alienating-key-trade-partners",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "Borderlands Mexico is a weekly rundown of developments in the world of United States-Mexico cross-border trucking and trade. This week in Borderlands Mexico: US risks alienating key trade partners; Vehicle traffic at Mexican ports falls 7.9% in November; and Mexico’s export manufacturing employment…",
+   "published": "2026-12-27T12:00:00+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=589428",
    "title": "Parcel carrier UniUni ceases Canada operations, completing collapse",
@@ -1136,22 +1151,6 @@
    ],
    "excerpt": "The rule from the Federal Railroad Administration would allow railroads to conduct crew changes up to 10 miles inside the US border, reducing congestion and delays at the crossing itself, and cutting the potential risk of cargo theft.",
    "published": "2026-12-21T20:39:15+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589230",
-   "title": "Freightos 2027 forecast: Ocean rates likely to ease as overcapacity looms, air cargo holds steady",
-   "url": "https://www.freightwaves.com/news/freightos-2027-forecast-ocean-rates-likely-to-ease-as-overcapacity-looms-air-cargo-holds-steady",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Rates",
-    "Capacity"
-   ],
-   "excerpt": "Ocean freight rates may fall in 2027, and air cargo prices are likely to hold near 2026 levels, analyst and SONAR data input contributor Freightos says in its 2027 market forecast. Barcelona-based Freightos (NASDAQ: CRGO ) expects normal seasonality in ocean rates, starting from a still-elevated…",
-   "published": "2026-12-21T20:32:45+00:00"
   }
  ]
 }
