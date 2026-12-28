@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-28T20:00:46+00:00",
+ "updated": "2026-12-28T20:30:56+00:00",
  "items": [
+  {
+   "id": "https://www.ccjdigital.com/16614364",
+   "title": "Tight supply keeps used equipment values strong",
+   "url": "https://www.ccjdigital.com/trucks/used-trucks/article/16614364/used-truck-trailer-values-stay-strong-in-november",
+   "source": "CCJ",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [],
+   "excerpt": "Tight supply continued to support used truck and trailer values in November, according to data from Sandhills Global, J.D. Power and Price Digests . Sandhills reported that inventory of used heavy-duty trucks remained far tighter than a year ago, down 35.21% year over year, despite a 4.26%…",
+   "published": "2026-12-28T20:05:43+00:00"
+  },
+  {
+   "id": "https://joc.com/article/us-warehousing-vacancies-shrinking-as-demand-for-new-facilities-rises-6345975",
+   "title": "US warehousing vacancies shrinking as demand for new facilities rises",
+   "url": "https://joc.com/article/us-warehousing-vacancies-shrinking-as-demand-for-new-facilities-rises-6345975",
+   "source": "JOC",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "With demand outstripping new supply, albeit unevenly, the fastest-growing markets are heading toward even higher construction activity, though that acceleration will depend on lower interest rates.",
+   "published": "2026-12-28T20:00:00+00:00"
+  },
   {
    "id": "https://landline.media/?p=105369",
    "title": "Truckers seek to bypass non-domiciled CDL rule through exemptions",
@@ -29,6 +56,36 @@
    ],
    "excerpt": "The electronic logging device that was on the Federal Motor Carrier Safety Administration’s registered list the day you bought it may not be on it today. On Nov. 12, 2026, the FMCSA pulled 121 ELDs off its registered devices list. Carriers using those devices should stop using them and switch to…",
    "published": "2026-12-28T19:49:45+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589458",
+   "title": "Police link truck driver to $1.27M in cargo theft reports across six states",
+   "url": "https://www.freightwaves.com/news/police-link-truck-driver-to-1-27m-in-cargo-theft-reports-across-six-states",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Fraud"
+   ],
+   "excerpt": "An Indianapolis scrap dealer released $268,153 worth of copper after a truck driver presented his California commercial driver’s license. The shipment never reached Iowa. Indiana State Police later linked Anmoljeet Singh Bhullar, 28, to cargo theft reports involving more than $1.27 million.",
+   "published": "2026-12-28T19:42:04+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589512",
+   "title": "Freight costs are now a top margin threat, CFOs plan to raise prices by 4% in 2027",
+   "url": "https://www.freightwaves.com/news/freight-costs-are-now-a-top-margin-threat-cfos-plan-to-raise-prices-by-4-in-2027",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "Finance chiefs at U.S. companies are entering 2027 expecting freight and logistics to be among their biggest cost problems. Surveys from late 2026 show tariff worries easing while shipping , fuel and energy costs take their place. The Manufacturers Alliance’s November 2026 outlook polled 24 CFOs at…",
+   "published": "2026-12-28T19:37:27+00:00"
   },
   {
    "id": "https://www.ccjdigital.com/16614382",
@@ -1088,66 +1145,6 @@
    ],
    "excerpt": "Edward Markey of Massachusetts sent letters to the leadership at companies with the biggest reimbursements, including Amazon, Walmart and Target.",
    "published": "2026-12-22T15:20:00+00:00"
-  },
-  {
-   "id": "https://www.supplychaindive.com/news/port-of-los-angeles-cargo-momentum-expected-through-february/886475/",
-   "title": "Port of Los Angeles: Cargo momentum expected through February",
-   "url": "https://www.supplychaindive.com/news/port-of-los-angeles-cargo-momentum-expected-through-february/886475/",
-   "source": "Supply Chain Dive",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Capacity",
-    "Ports/Rail"
-   ],
-   "excerpt": "Importers have already locked in factory time and vessel capacity ahead of Lunar New Year closures, Executive Director Gene Seroka said.",
-   "published": "2026-12-22T15:12:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589258",
-   "title": "The Year In Freight, Told Through The Stories You Couldn’t Stop Reading",
-   "url": "https://www.freightwaves.com/news/the-year-in-freight-told-through-the-stories-you-couldnt-stop-reading",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Rates",
-    "Capacity",
-    "Fraud"
-   ],
-   "excerpt": "If you want to understand what actually happened in freight in 2026, the rate charts will not tell you, because the numbers that moved markets were not the ones that moved readers, and across twelve months the stories our audience spent the most time with were not about contract pricing or capacity…",
-   "published": "2026-12-22T14:56:12+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/caterpillar-set-weak-year-ai",
-   "title": "Caterpillar heads for weakest year since '18 on AI bust fears",
-   "url": "https://www.ttnews.com/articles/caterpillar-set-weak-year-ai",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Tech"
-   ],
-   "excerpt": "Volatility rips through power equipment manufacturers, chipmakers and other companies involved in data center construction.&nbsp;",
-   "published": "2026-12-22T14:54:06+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589256",
-   "title": "US Postal Service reports 15.6% revenue growth to start fiscal year",
-   "url": "https://www.freightwaves.com/news/us-postal-service-reports-15-6-revenue-growth-to-start-fiscal-year",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "The U.S. Postal Service is showing green shoots of positive financial performance to start fiscal year 2027 on the heels of reducing its controllable loss last year by 12.5% , according to preliminary financial information for the first two months of the quarter.",
-   "published": "2026-12-22T14:38:53+00:00"
   }
  ]
 }
