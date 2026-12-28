@@ -1,4 +1,35 @@
 {
  "last_digest": "2026-12-28",
- "queue": []
+ "queue": [
+  {
+   "id": "https://www.freightwaves.com/?p=589479",
+   "title": "Port of New York and New Jersey awards $126M contract for bulk cargo rebuild project",
+   "url": "https://www.freightwaves.com/news/port-of-new-york-and-new-jersey-awards-126m-contract-for-bulk-cargo-rebuild-project",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Capacity",
+    "Ports/Rail"
+   ],
+   "excerpt": "The Port Authority of New York and New Jersey has awarded a $126 million design-build contract to replace a disused wharf with a modern structure to handle the heaviest bulk cargo loads. Construction of the renovated Berth 10/12 by Walsh Construction Company II LLC will restore the wharf — shut…",
+   "published": "2026-12-28T12:27:00+00:00"
+  },
+  {
+   "id": "https://www.dcvelocity.com/supply-chain/other-services/training-professional-development-labor-issues/delivery-driver-ranks-no-1-in-monsters-top-jobs-to-watch-in-2027-list",
+   "title": "Delivery driver ranks No. 1 in Monster’s \"Top Jobs to Watch in 2027\" list",
+   "url": "https://www.dcvelocity.com/supply-chain/other-services/training-professional-development-labor-issues/delivery-driver-ranks-no-1-in-monsters-top-jobs-to-watch-in-2027-list",
+   "source": "DC Velocity",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "The most in-demand job heading into 2027 is delivery driver, according to the online employment and career-technology company Monster. Other logistics and warehouse jobs that claimed spots in Monster’s top 20 high-growth jobs to watch in 2027 included: Class A commercial driver’s license (CDL)…",
+   "published": "2026-12-28T17:44:36+00:00"
+  }
+ ]
 }

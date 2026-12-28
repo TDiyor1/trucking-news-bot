@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-28T17:30:39+00:00",
+ "updated": "2026-12-28T18:00:44+00:00",
  "items": [
+  {
+   "id": "https://www.dcvelocity.com/supply-chain/other-services/training-professional-development-labor-issues/delivery-driver-ranks-no-1-in-monsters-top-jobs-to-watch-in-2027-list",
+   "title": "Delivery driver ranks No. 1 in Monster’s \"Top Jobs to Watch in 2027\" list",
+   "url": "https://www.dcvelocity.com/supply-chain/other-services/training-professional-development-labor-issues/delivery-driver-ranks-no-1-in-monsters-top-jobs-to-watch-in-2027-list",
+   "source": "DC Velocity",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "The most in-demand job heading into 2027 is delivery driver, according to the online employment and career-technology company Monster. Other logistics and warehouse jobs that claimed spots in Monster’s top 20 high-growth jobs to watch in 2027 included: Class A commercial driver’s license (CDL)…",
+   "published": "2026-12-28T17:44:36+00:00"
+  },
   {
    "id": "https://landline.media/?p=105364",
    "title": "Truck traffic in the crosshairs of a Connecticut city",
@@ -68,6 +83,21 @@
    ],
    "excerpt": "Federal prosecutors accuse 15 people of participating in cargo theft conspiracies involving more than $13 million in stolen and targeted merchandise. Actual losses exceeded $8.2 million, while attempted thefts involved at least another $5.2 million. Crews allegedly targeted warehouses,…",
    "published": "2026-12-28T14:12:55+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589479",
+   "title": "Port of New York and New Jersey awards $126M contract for bulk cargo rebuild project",
+   "url": "https://www.freightwaves.com/news/port-of-new-york-and-new-jersey-awards-126m-contract-for-bulk-cargo-rebuild-project",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Capacity",
+    "Ports/Rail"
+   ],
+   "excerpt": "The Port Authority of New York and New Jersey has awarded a $126 million design-build contract to replace a disused wharf with a modern structure to handle the heaviest bulk cargo loads. Construction of the renovated Berth 10/12 by Walsh Construction Company II LLC will restore the wharf — shut…",
+   "published": "2026-12-28T12:27:00+00:00"
   },
   {
    "id": "https://www.freightwaves.com/?p=589453",
@@ -1116,40 +1146,6 @@
    ],
    "excerpt": "Reefer spot linehaul rates paid to carriers averaged $2.90 per mile last week, minus fuel, up 1.6%, or $0.04 per mile, from the week before. Rates climbed 28.2%, or $0.64 per mile, year over year and held 33.0%, or $0.72 per mile, above the nine-year seasonal average of $2.18 per mile, near the top…",
    "published": "2026-12-21T23:08:03+00:00"
-  },
-  {
-   "id": "https://www.dat.com/blog/?p=27841",
-   "title": "Flatbed Report: Rates are outrunning freight volume, and capacity is the reason",
-   "url": "https://www.dat.com/blog/flatbed-report-rates-are-outrunning-freight-volume-and-capacity-is-the-reason",
-   "source": "DAT iQ",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Diesel",
-    "Capacity"
-   ],
-   "excerpt": "Flatbed spot linehaul rates paid to carriers averaged $2.79 per mile last week, minus fuel, up 3.1%, or $0.09 per mile, from the week before. Rates climbed 32.0%, or $0.68 per mile, year over year and held 33.9%, or $0.71 per mile, above the nine-year seasonal average of $2.08 per mile and finished…",
-   "published": "2026-12-21T23:01:39+00:00"
-  },
-  {
-   "id": "https://www.dat.com/blog/?p=27838",
-   "title": "Dry Van Report: The tariff pull-forward is over, and the West Coast feels it first",
-   "url": "https://www.dat.com/blog/dry-van-report-the-tariff-pull-forward-is-over-and-the-west-coast-feels-it-first",
-   "source": "DAT iQ",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Diesel",
-    "Tariffs"
-   ],
-   "excerpt": "Dry van spot linehaul rates paid to carriers averaged $2.55 per mile last week, minus fuel, up 2.5%, or $0.06 per mile, from the week before. Rates climbed 31.3%, or $0.61 per mile, year over year and held 34.8%, or $0.66 per mile, above the nine-year seasonal average of $1.89 per mile, near the…",
-   "published": "2026-12-21T22:18:15+00:00"
   }
  ]
 }
