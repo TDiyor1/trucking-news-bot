@@ -1,6 +1,47 @@
 {
- "updated": "2026-12-28T08:52:11+00:00",
+ "updated": "2026-12-28T16:00:50+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=589464",
+   "title": "Failed parcel carrier UniUni schemed with Gofo to curb competition, suit claims",
+   "url": "https://www.freightwaves.com/news/failed-parcel-carrier-uniuni-schemed-with-gofo-to-curb-competition-suit-claims",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "Parcel carrier UniUni’s collapse 10 days before Christmas was not simply due to financial pressures, but the result of a conspiracy with rival Gofo to divide the U.S. and Canadian markets, eliminate competition and grab market power, an UniUni investor has alleged in a new lawsuit.",
+   "published": "2026-12-28T15:07:14+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589443",
+   "title": "$13M cargo theft case reveals how crews targeted trucks with drivers behind the wheel",
+   "url": "https://www.freightwaves.com/news/13m-cargo-theft-case-reveals-how-crews-targeted-trucks-with-drivers-behind-the-wheel",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Fraud"
+   ],
+   "excerpt": "Federal prosecutors accuse 15 people of participating in cargo theft conspiracies involving more than $13 million in stolen and targeted merchandise. Actual losses exceeded $8.2 million, while attempted thefts involved at least another $5.2 million. Crews allegedly targeted warehouses,…",
+   "published": "2026-12-28T14:12:55+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589453",
+   "title": "Denmark forwarder gets regulatory OK to acquire OIA Global of US in its largest-ever deal",
+   "url": "https://www.freightwaves.com/news/denmark-forwarder-gets-regulatory-ok-to-acquire-oia-global-of-us-in-its-largest-ever-deal",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "Freight forwarder Scan Global Logistics of Denmark announced it has secured regulatory approvals for its agreement to acquire OIA Global, a Portland, Ore.-based provider of end-to-end supply chain and logistics solutions. SGL called it the largest investment in its history, and said the deal would…",
+   "published": "2026-12-28T11:00:00+00:00"
+  },
   {
    "id": "https://www.ccjdigital.com/16542352",
    "title": "Survey: 94% see AI taking over traffic signal timing as cybersecurity concerns rise",
@@ -1109,46 +1150,6 @@
    ],
    "excerpt": "Fragmented supply chains are quietly capping what AI can deliver, due to siloed data and divided decision-making, according to a report from software vendor Manhattan Associates. The firm’s research shows that over the next five years, supply chain leaders expect to be measured on business…",
    "published": "2026-12-21T21:35:14+00:00"
-  },
-  {
-   "id": "https://www.dcvelocity.com/material-handling/ergonomic-assist-equipment/cranes/port-of-virginia-replaces-fossil-fuel-harbor-cranes-with-battery-powered-units",
-   "title": "Port of Virginia replaces fossil-fuel harbor cranes with battery-powered units",
-   "url": "https://www.dcvelocity.com/material-handling/ergonomic-assist-equipment/cranes/port-of-virginia-replaces-fossil-fuel-harbor-cranes-with-battery-powered-units",
-   "source": "DC Velocity",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "The Port of Virginia has purchased two all-electric mobile harbor cranes to be used in the container handling operation at Richmond Marine Terminal (RMT) , saying the move marks another step forward in its commitment to be the first net-zero emissions port operation in the nation.",
-   "published": "2026-12-21T21:34:37+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16582534",
-   "title": "Trucking companies using EB-3 immigrant visas to bring on non-citizen drivers and avoid non-domiciled CDLs",
-   "url": "https://www.ccjdigital.com/regulations/equipment/article/16582534/motor-carriers-using-eb3-visas-to-hire-noncitizen-drivers",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "While the Federal Motor Carrier Safety Administration cracks down on non-domiciled CDLs , one immigration lawyer is pitching trucking companies on a new way to recruit non-citizen drivers and get them full-fledged CDLs. Mikhail Arsentiev of the Skylex Immigration Lawyer company said he's helped…",
-   "published": "2026-12-21T21:26:16+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589241",
-   "title": "NLRB complaint, again, says Amazon is joint employer with its DSPs",
-   "url": "https://www.freightwaves.com/news/nlrb-complaint-again-says-amazon-is-joint-employer-with-its-dsps",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "Amazon, for the third time, is facing an effort by an individual region of the National Labor Relations Board that the online retail giant is a joint employer with a Delivery Service Partner (DSP), the individually-owned companies that actually deliver parcels and packages.",
-   "published": "2026-12-21T21:13:14+00:00"
   }
  ]
 }
