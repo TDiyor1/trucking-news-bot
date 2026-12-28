@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:58:20+00:00",
+ "updated": "2026-12-28T20:00:46+00:00",
  "items": [
   {
    "id": "https://landline.media/?p=105369",
@@ -14,6 +14,21 @@
    ],
    "excerpt": "FMCSA issued a rule to remove nearly 200,000 non-domiciled CDL holders. Should exemptions allow some of them to keep their CDLs?",
    "published": "2026-12-28T19:57:29+00:00"
+  },
+  {
+   "id": "https://www.ccjdigital.com/16614383",
+   "title": "The record exists. Can you find it when it matters?",
+   "url": "https://www.ccjdigital.com/regulations/safety-compliance/article/16614383/trucking-record-keeping-why-scattered-records-cost-small-carriers",
+   "source": "CCJ",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation",
+    "Tech"
+   ],
+   "excerpt": "The electronic logging device that was on the Federal Motor Carrier Safety Administration’s registered list the day you bought it may not be on it today. On Nov. 12, 2026, the FMCSA pulled 121 ELDs off its registered devices list. Carriers using those devices should stop using them and switch to…",
+   "published": "2026-12-28T19:49:45+00:00"
   },
   {
    "id": "https://www.ccjdigital.com/16614382",
@@ -1133,18 +1148,6 @@
    "tags": [],
    "excerpt": "The U.S. Postal Service is showing green shoots of positive financial performance to start fiscal year 2027 on the heels of reducing its controllable loss last year by 12.5% , according to preliminary financial information for the first two months of the quarter.",
    "published": "2026-12-22T14:38:53+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=588765",
-   "title": "Highway Hustlin’ Christmas Party Brings More Than 250 Trucking Professionals Together in Villa Rica",
-   "url": "https://www.freightwaves.com/news/highway-hustlin-christmas-party-brings-more-than-250-trucking-professionals-together-in-villa-rica",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "More than 250 truck drivers, dispatchers, owner-operators, fleet owners and transportation entrepreneurs gathered at Peach State Truck Centers in Villa Rica, Georgia, on Saturday, December 12, for the 2026 Highway Hustlin’ Christmas Party, an evening built by trucking content creator and industry…",
-   "published": "2026-12-22T14:34:20+00:00"
   }
  ]
 }
