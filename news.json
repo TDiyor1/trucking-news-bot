@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-28T01:41:01+00:00",
+ "updated": "2026-12-28T08:52:11+00:00",
  "items": [
+  {
+   "id": "https://www.ccjdigital.com/16542352",
+   "title": "Survey: 94% see AI taking over traffic signal timing as cybersecurity concerns rise",
+   "url": "https://www.ccjdigital.com/technology/artificial-intelligence/article/16542352/ai-traffic-signals-cybersecurity-2026-survey-results",
+   "source": "CCJ",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "Transportation professionals expect artificial intelligence to play a prominent role in managing traffic signals within the next few years, even as agencies weigh cybersecurity risks, funding constraints and coordination challenges, according to the 2026 Transportation Professional Survey released…",
+   "published": "2026-12-28T07:13:00+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=589434",
    "title": "Borderlands Mexico: US risks alienating key trade partners",
@@ -1135,22 +1149,6 @@
    "tags": [],
    "excerpt": "Amazon, for the third time, is facing an effort by an individual region of the National Labor Relations Board that the online retail giant is a joint employer with a Delivery Service Partner (DSP), the individually-owned companies that actually deliver parcels and packages.",
    "published": "2026-12-21T21:13:14+00:00"
-  },
-  {
-   "id": "https://joc.com/article/new-us-rule-could-speed-rail-transfers-at-mexican-border-6343606",
-   "title": "New US rule could speed rail transfers at Mexican border",
-   "url": "https://joc.com/article/new-us-rule-could-speed-rail-transfers-at-mexican-border-6343606",
-   "source": "JOC",
-   "audience": [
-    "Broker"
-   ],
-   "tags": [
-    "Regulation",
-    "Fraud",
-    "Ports/Rail"
-   ],
-   "excerpt": "The rule from the Federal Railroad Administration would allow railroads to conduct crew changes up to 10 miles inside the US border, reducing congestion and delays at the crossing itself, and cutting the potential risk of cargo theft.",
-   "published": "2026-12-21T20:39:15+00:00"
   }
  ]
 }

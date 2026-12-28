@@ -1,4 +1,19 @@
 {
  "last_digest": "2026-12-27",
- "queue": []
+ "queue": [
+  {
+   "id": "https://www.ccjdigital.com/16542352",
+   "title": "Survey: 94% see AI taking over traffic signal timing as cybersecurity concerns rise",
+   "url": "https://www.ccjdigital.com/technology/artificial-intelligence/article/16542352/ai-traffic-signals-cybersecurity-2026-survey-results",
+   "source": "CCJ",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "Transportation professionals expect artificial intelligence to play a prominent role in managing traffic signals within the next few years, even as agencies weigh cybersecurity risks, funding constraints and coordination challenges, according to the 2026 Transportation Professional Survey released…",
+   "published": "2026-12-28T07:13:00+00:00"
+  }
+ ]
 }
