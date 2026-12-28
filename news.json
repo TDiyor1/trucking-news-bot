@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-28T19:30:48+00:00",
+ "updated": "2026-12-28T19:58:20+00:00",
  "items": [
+  {
+   "id": "https://landline.media/?p=105369",
+   "title": "Truckers seek to bypass non-domiciled CDL rule through exemptions",
+   "url": "https://landline.media/truckers-seek-to-bypass-non-domiciled-cdl-rule-through-exemptions/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "FMCSA issued a rule to remove nearly 200,000 non-domiciled CDL holders. Should exemptions allow some of them to keep their CDLs?",
+   "published": "2026-12-28T19:57:29+00:00"
+  },
   {
    "id": "https://www.ccjdigital.com/16614382",
    "title": "Fleet safety: Changing the game with AI-powered driver risk identification",
@@ -17,6 +31,21 @@
    "published": "2026-12-28T19:22:27+00:00"
   },
   {
+   "id": "https://www.freightwaves.com/?p=589502",
+   "title": "Wisconsin 3PL’s Mexico revenue surges 837% on manufacturing boom",
+   "url": "https://www.freightwaves.com/news/wisconsin-3pls-mexico-revenue-surges-837-on-manufacturing-boom",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "Less than three years after launching its Mexico logistics division , third-party logistics provider Evans Transportation is expanding its footprint south of the border as manufacturers continue to invest in regional supply chains despite U.S. tariff uncertainty.",
+   "published": "2026-12-28T19:00:51+00:00"
+  },
+  {
    "id": "https://joc.com/article/us-china-again-agree-to-extend-tariff-port-fee-truce-to-july-2027-6345982",
    "title": "US, China again agree to extend tariff, port fee truce to July 2027",
    "url": "https://joc.com/article/us-china-again-agree-to-extend-tariff-port-fee-truce-to-july-2027-6345982",
@@ -30,6 +59,21 @@
     "Ports/Rail"
    ],
    "excerpt": "It's the second time the two countries have extended the suspension of tariffs and port fees since presidents Donald Trump and Xi Jinping agreed to a trade truce in Busan in October 2025.",
+   "published": "2026-12-28T18:23:14+00:00"
+  },
+  {
+   "id": "https://joc.com/article/us-china-agree-to-extend-tariff-truce-to-july-2027-6345982",
+   "title": "US, China agree to extend tariff truce to July 2027",
+   "url": "https://joc.com/article/us-china-agree-to-extend-tariff-truce-to-july-2027-6345982",
+   "source": "JOC",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "It's the second time the two countries have extended the suspension of tariffs since presidents Donald Trump and Xi Jinping agreed to a trade truce in Busan in October 2025.",
    "published": "2026-12-28T18:23:14+00:00"
   },
   {
@@ -1101,52 +1145,6 @@
    "tags": [],
    "excerpt": "More than 250 truck drivers, dispatchers, owner-operators, fleet owners and transportation entrepreneurs gathered at Peach State Truck Centers in Villa Rica, Georgia, on Saturday, December 12, for the 2026 Highway Hustlin’ Christmas Party, an evening built by trucking content creator and industry…",
    "published": "2026-12-22T14:34:20+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589249",
-   "title": "FRA finalizes crew rule targeting Mexico border rail delays, cargo theft",
-   "url": "https://www.freightwaves.com/news/fra-finalizes-crew-rule-targeting-mexico-border-rail-delays-cargo-theft",
-   "source": "FreightWaves",
-   "audience": [
-    "Broker"
-   ],
-   "tags": [
-    "Regulation",
-    "Tariffs",
-    "Fraud",
-    "Ports/Rail"
-   ],
-   "excerpt": "The Federal Railroad Administration has finalized a rule that lets railroads conduct crew changes up to 10 miles inside the U.S. border with Mexico. The change is meant to reduce congestion and delays at crossings and to lower the risk of cargo theft. The FRA filed the rule on Dec.",
-   "published": "2026-12-22T14:29:34+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/oil-prices-ship-attacks",
-   "title": "Oil prices jump on ship attacks in Middle East",
-   "url": "https://www.ttnews.com/articles/oil-prices-ship-attacks",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Diesel"
-   ],
-   "excerpt": "Brent crude climbed&nbsp;3.2%&nbsp;to $93.48&nbsp;a barrel, bringing gains over the past five sessions to over 12%, while West Texas Intermediate was above $84.",
-   "published": "2026-12-22T13:45:03+00:00"
-  },
-  {
-   "id": "https://theloadstar.com/?p=330346",
-   "title": "China exporting cheaper goods to the US as more tariffs loom",
-   "url": "https://theloadstar.com/china-exporting-cheaper-goods-to-the-us-as-more-tariffs-loom/",
-   "source": "The Loadstar",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "Washington’s introduction of new trade measures against Beijing has resulted in a substantive downward shift in the value of goods from China since April 2025, according to economist and logistics consultant Walter Kemmsies. Mr Kemmsies told The Loadstar the value of those imports had fallen almost…",
-   "published": "2026-12-22T12:08:41+00:00"
   }
  ]
 }
