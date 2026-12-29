@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-29T16:38:45+00:00",
+ "updated": "2026-12-29T17:08:40+00:00",
  "items": [
+  {
+   "id": "https://landline.media/?p=105385",
+   "title": "Truckers want transparency. Brokers are fighting back.",
+   "url": "https://landline.media/truckers-want-transparency-brokers-are-fighting-back/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "FMCSA unveiled its latest broker transparency proposal. Now, truckers and brokers have until Feb. 8 to voice their side.",
+   "published": "2026-12-29T16:54:43+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=105382",
+   "title": "NYC to Amazon: Hands off contractors’ drivers",
+   "url": "https://landline.media/nyc-to-amazon-hands-off-contractors-drivers/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "Who’s really in charge of the driver? It’s a familiar fight in trucking, and now New York City is taking it to Amazon’s doorstep.",
+   "published": "2026-12-29T16:51:57+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=589577",
    "title": "Eighteen Months In, English Out-Of-Service Orders Have Parked More Than 38,000 Drivers And A State-By-State Patchwork Decides Who Gets Stopped",
@@ -144,6 +171,23 @@
    ],
    "excerpt": "Recent commercial vehicle enforcement officers across the U.S. and Canada have uncovered numerous safety and regulatory violations . The enforcement operations sidelined trucks and drivers for deficiencies ranging from improper licensing and overweight loads to mechanical defects and a lack of…",
    "published": "2026-12-29T14:00:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589595",
+   "title": "Asia-US West Coast container rates climb for second week on pre-Lunar New Year demand, tariff fears",
+   "url": "https://www.freightwaves.com/news/asia-us-west-coast-container-rates-climb-for-second-week-on-pre-lunar-new-year-demand-tariff-fears",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Rates",
+    "Tariffs",
+    "Ports/Rail"
+   ],
+   "excerpt": "Container shipping rates rose on all four major Asia trade lanes in the latest Freightos Baltic Index weekly reading. Shippers are rushing cargo ahead of Lunar New Year and a likely round of U.S. tariff increases. Trans-Pacific rates rose for a second straight week, adding about $800 per FEU on…",
+   "published": "2026-12-29T13:00:00+00:00"
   },
   {
    "id": "https://www.freightwaves.com/?p=589524",
@@ -1119,48 +1163,6 @@
    ],
    "excerpt": "November intermodal volumes maintained strong sustained growth, according to data provided to LM by the Intermodal Association of North America (IANA). Total November volume, at 1,609,038 units, posted a 10.5% annual gain, topping October’s and September’s respective 6.4% and 6.1% increases, as…",
    "published": "2026-12-23T11:40:00+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16582747",
-   "title": "Hazmat fleet petitions FMCSA to allow flashing brake-light module",
-   "url": "https://www.ccjdigital.com/regulations/article/16582747/hazmat-fleet-petitions-fmcsa-to-allow-flashing-brakelight-module",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "Trucking news and briefs for Wednesday, Dec. 23, 2026: Fleet seeks waiver to use flashing brake light module A 155-truck hazmat tanker fleet has petitioned the Federal Motor Carrier Safety Administration for an exemption to allow the company to operate vehicles equipped with the Intellistop…",
-   "published": "2026-12-23T06:02:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589332",
-   "title": "Eight weeks of diesel price declines may be coming to an end",
-   "url": "https://www.freightwaves.com/news/eight-weeks-of-diesel-price-declines-may-be-coming-to-an-end",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Diesel"
-   ],
-   "excerpt": "It’s now eight straight weeks where the benchmark price used for most fuel surcharges has declined. The latest average weekly retail diesel price posted Tuesday by the Department of Energy/Energy Information Agency, effective Monday, is down 22.9 cents/gallon to $4.786/g.",
-   "published": "2026-12-22T21:09:52+00:00"
-  },
-  {
-   "id": "https://www.supplychaindive.com/news/perry-ellis-revamps-sourcing-compliance-risk-management-through-ai/877268/",
-   "title": "Perry Ellis revamps sourcing compliance, risk management through AI",
-   "url": "https://www.supplychaindive.com/news/perry-ellis-revamps-sourcing-compliance-risk-management-through-ai/877268/",
-   "source": "Supply Chain Dive",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Tech"
-   ],
-   "excerpt": "The apparel brand tapped Inspectorio to centralize data on environmental sustainability, regulatory compliance and product traceability.",
-   "published": "2026-12-22T20:52:00+00:00"
   }
  ]
 }
