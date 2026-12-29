@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-29T16:08:55+00:00",
+ "updated": "2026-12-29T16:38:45+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=589577",
+   "title": "Eighteen Months In, English Out-Of-Service Orders Have Parked More Than 38,000 Drivers And A State-By-State Patchwork Decides Who Gets Stopped",
+   "url": "https://www.freightwaves.com/news/eighteen-months-in-english-out-of-service-orders-have-parked-more-than-38000-drivers-and-a-state-by-state-patchwork-decides-who-gets-stopped",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [],
+   "excerpt": "A roadside failure of an English language check used to mean a citation and a reminder, a piece of paper that went in a file and changed almost nothing about the rest of the trip, but for the last year and a half it has meant something far heavier, an out-of-service order that strands the truck and…",
+   "published": "2026-12-29T16:04:14+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589581",
+   "title": "UPS seeks court order to recover 170K stranded parcels from UniUni",
+   "url": "https://www.freightwaves.com/news/ups-seeks-court-order-to-recover-170k-stranded-parcels-from-uniuni",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Capacity"
+   ],
+   "excerpt": "United Parcel Service has asked a federal court to order bankrupt last-mile delivery company UniUni to hand over 170,000 e-commerce shipments held in shuttered sortation facilities since the company’s mid-December shutdown or permit access to recover the packages so they can be delivered by other…",
+   "published": "2026-12-29T15:57:20+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=589570",
    "title": "FMC opens investigation Into truck appointments, gate fees at Los Angeles and Long Beach ports",
@@ -1135,35 +1161,6 @@
    ],
    "excerpt": "The apparel brand tapped Inspectorio to centralize data on environmental sustainability, regulatory compliance and product traceability.",
    "published": "2026-12-22T20:52:00+00:00"
-  },
-  {
-   "id": "https://joc.com/article/norfolk-southern-reshapes-intermodal-network-ahead-of-schneider-move-6344166",
-   "title": "Norfolk Southern reshapes intermodal network ahead of Schneider move",
-   "url": "https://joc.com/article/norfolk-southern-reshapes-intermodal-network-ahead-of-schneider-move-6344166",
-   "source": "JOC",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "The railroad did not say what role Schneider National, which will join NS' network in January, played in developing the new services or whether any of the lanes would be used for Schneider’s \"Fast Track\" premium intermodal product.",
-   "published": "2026-12-22T20:19:14+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589319",
-   "title": "Texas port sets November container record as imports surge 28%",
-   "url": "https://www.freightwaves.com/news/texas-port-sets-november-container-record-as-imports-surge-28",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Tariffs",
-    "Ports/Rail"
-   ],
-   "excerpt": "Port Houston recorded its busiest November ever for container traffic, handling 379,407 twenty-foot equivalent units (TEUs), a 13% year-over-year increase fueled by strong consumer demand and inventory replenishment. Loaded imports surged 28% year over year to 183,817 TEUs, while loaded exports…",
-   "published": "2026-12-22T19:33:04+00:00"
   }
  ]
 }

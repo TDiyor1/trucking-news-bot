@@ -1,4 +1,19 @@
 {
  "last_digest": "2026-12-29",
- "queue": []
+ "queue": [
+  {
+   "id": "https://www.freightwaves.com/?p=589581",
+   "title": "UPS seeks court order to recover 170K stranded parcels from UniUni",
+   "url": "https://www.freightwaves.com/news/ups-seeks-court-order-to-recover-170k-stranded-parcels-from-uniuni",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Capacity"
+   ],
+   "excerpt": "United Parcel Service has asked a federal court to order bankrupt last-mile delivery company UniUni to hand over 170,000 e-commerce shipments held in shuttered sortation facilities since the company’s mid-December shutdown or permit access to recover the packages so they can be delivered by other…",
+   "published": "2026-12-29T15:57:20+00:00"
+  }
+ ]
 }
