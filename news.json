@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:39:05+00:00",
+ "updated": "2026-12-29T20:08:53+00:00",
  "items": [
   {
    "id": "https://landline.media/?p=105378",
@@ -111,6 +111,22 @@
    "published": "2026-12-29T15:57:20+00:00"
   },
   {
+   "id": "https://joc.com/article/heavy-imports-straining-southern-california-ports-inland-rail-assets-6346361",
+   "title": "Heavy imports straining Southern California ports, inland rail assets",
+   "url": "https://joc.com/article/heavy-imports-straining-southern-california-ports-inland-rail-assets-6346361",
+   "source": "JOC",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs",
+    "Ports/Rail"
+   ],
+   "excerpt": "With an earlier-than-usual pre-Lunar New Year rush and frontloading ahead of another round of potential new tariffs already underway, the congestion and resulting rail delays in Los Angeles and Long Beach will likely persist through February.",
+   "published": "2026-12-29T15:57:14+00:00"
+  },
+  {
    "id": "https://www.freightwaves.com/?p=589604",
    "title": "Final number: diesel rose about $1.50/g over the course of 2026",
    "url": "https://www.freightwaves.com/news/final-number-diesel-rose-about-1-50-g-over-the-course-of-2026",
@@ -123,6 +139,21 @@
    ],
    "excerpt": "The benchmark diesel price used for most fuel surcharges wrapped up 2026 with an increase of about $1.50/gallon over where it finished 2025. The Department of Energy/Energy Information Administration average weekly retail diesel price, published Tuesday but effective Monday, closed out the year at…",
    "published": "2026-12-29T15:30:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589622",
+   "title": "US shipbuilding capacity targeted by Turkey’s Desan in Virginia defense partnership",
+   "url": "https://www.freightwaves.com/news/us-shipbuilding-capacity-targeted-by-turkeys-desan-in-virginia-defense-partnership",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Capacity"
+   ],
+   "excerpt": "Turkey’s Desan Shipyard and U.S. ship repairer East Coast Repair & Fabrication have signed a memorandum of understanding to jointly pursue a Navy frigate contract . The companies called the agreement a first step toward a U.S. shipbuilding partnership.",
+   "published": "2026-12-29T15:22:00+00:00"
   },
   {
    "id": "https://www.freightwaves.com/?p=589570",
@@ -1129,36 +1160,6 @@
    ],
    "excerpt": "Brent crude fell 2.6% to $91.45 a barrel. Brent has surged about 50% this year, with prices on track for the biggest annual gain since at least 2021.",
    "published": "2026-12-23T13:21:45+00:00"
-  },
-  {
-   "id": "https://theloadstar.com/?p=330475",
-   "title": "Transpacific space squeeze persists despite surge in fleet capacity",
-   "url": "https://theloadstar.com/transpacific-space-squeeze-persists-despite-surge-in-fleet-capacity/",
-   "source": "The Loadstar",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Capacity"
-   ],
-   "excerpt": "While transpacific freight forwarder and North America importers continue to struggle to find space on eastbound voyages out of Asia, new data from Alphaliner today shows the trade experienced one of the largest capacity increases over the course of this year.",
-   "published": "2026-12-23T13:17:52+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589336",
-   "title": "UPS and FedEx win additional Hong Kong air traffic rights",
-   "url": "https://www.freightwaves.com/news/ups-and-fedex-win-additional-hong-kong-air-traffic-rights",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "The U.S. Department of Transportation has granted United Parcel Service and FedEx extra traffic rights to operate all-cargo aircraft from Hong Kong to designated destinations in Asia, allowing the carriers to optimize their networks in response to customer demand.",
-   "published": "2026-12-23T13:17:09+00:00"
   }
  ]
 }
