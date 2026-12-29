@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:08:45+00:00",
+ "updated": "2026-12-29T18:38:43+00:00",
  "items": [
   {
    "id": "https://landline.media/?p=105378",
@@ -12,6 +12,20 @@
    "tags": [],
    "excerpt": "Several states will be increasing tolls at the start of the New Year. Here’s what you need to know to avoid sticker shock at the toll gates.",
    "published": "2026-12-29T18:05:34+00:00"
+  },
+  {
+   "id": "https://www.ttnews.com/articles/china-scoops-soybean-cargoes",
+   "title": "China scoops up soybean cargoes to near U.S. pledge",
+   "url": "https://www.ttnews.com/articles/china-scoops-soybean-cargoes",
+   "source": "Transport Topics",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Tech"
+   ],
+   "excerpt": "Traders are monitoring potential soybean order cancellations amid tensions over U.S. restrictions on China's access to AI chips.",
+   "published": "2026-12-29T18:03:13+00:00"
   },
   {
    "id": "https://www.ccjdigital.com/16614430",
@@ -1145,23 +1159,6 @@
    ],
    "excerpt": "The U.S. Department of Transportation has granted United Parcel Service and FedEx extra traffic rights to operate all-cargo aircraft from Hong Kong to designated destinations in Asia, allowing the carriers to optimize their networks in response to customer demand.",
    "published": "2026-12-23T13:17:09+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16582769",
-   "title": "Higher rates, tighter capacity and rising risk could make 2027 a pivotal year for dedicated contract carriage",
-   "url": "https://www.ccjdigital.com/economic-trends/freight-demand/article/16582769/dedicated-contract-carriage-2027-outlook-rates-capacity-risk",
-   "source": "CCJ",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Rates",
-    "Capacity",
-    "Ports/Rail"
-   ],
-   "excerpt": "As the U.S. trucking industry closes the books on 2026, the dedicated contract carriage marketplace finds itself at an important crossroads. After years of soft freight demand, excess truckload capacity and cutthroat rate competition, market conditions have shifted.",
-   "published": "2026-12-23T12:08:19+00:00"
   }
  ]
 }
