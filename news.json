@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-29T20:43:19+00:00",
+ "updated": "2026-12-29T22:42:37+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=589629",
+   "title": "Police say tire company employee used work truck to steal $200K in Apple Watches from Amazon yard",
+   "url": "https://www.freightwaves.com/news/police-say-tire-company-employee-used-work-truck-to-steal-200k-in-apple-watches-from-amazon-yard",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "A white service truck entered an Amazon fulfillment center in Rialto, California, with its bed empty. It left carrying a covered load. Surveillance cameras captured one of several such trips over two days. According to police, Amazon reported the theft of more than $200,000 worth of Apple Watches…",
+   "published": "2026-12-29T21:55:42+00:00"
+  },
+  {
+   "id": "https://www.ccjdigital.com/16614466",
+   "title": "New hazmat rule targets battery fires, reshapes freight prep",
+   "url": "https://www.ccjdigital.com/regulations/safety-compliance/article/16614466/new-hazmat-rules-for-2027-what-shippers-fleets-must-know",
+   "source": "CCJ",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "Hazmat carriers face tighter emergency-response disclosures, updated EV classifications and new packaging flexibilities under a federal hazardous materials rule finalized this week that aligns U.S. shipping standards with international rules. Set to take effect Jan.",
+   "published": "2026-12-29T21:05:02+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=589630",
    "title": "FAA fines freighter operator 21 Air for lax drug and alcohol testing",
@@ -56,6 +85,21 @@
    ],
    "excerpt": "Traders are monitoring potential soybean order cancellations amid tensions over U.S. restrictions on China's access to AI chips.",
    "published": "2026-12-29T18:03:13+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589657",
+   "title": "Union Pacific train derailment shuts Houston highway",
+   "url": "https://www.freightwaves.com/news/union-pacific-train-derailment-shuts-houston-highway",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "Twenty-one Union Pacific railcars derailed Monday morning in Baytown, about 25 miles east of Houston. The derailment closed State Highway 146 in both directions for most of a day. The derailment happened around 9 a.m. near Highway 146 and Pinehurst Drive, just south of Kilgore Parkway, according to…",
+   "published": "2026-12-29T18:01:00+00:00"
   },
   {
    "id": "https://www.ccjdigital.com/16614430",
@@ -1113,55 +1157,6 @@
    "tags": [],
    "excerpt": "Last-mile delivery company Gofo is offering to redeliver merchants’ packages trapped in UniUni warehouses after the rival carrier abruptly closed its U.S. operations last week, in a last-minute effort to get orders to consumers by the Christmas weekend.",
    "published": "2026-12-23T15:27:27+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589266",
-   "title": "LOAD BOARDS AS BROKERS",
-   "url": "https://www.freightwaves.com/news/load-boards-as-brokers",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Regulation",
-    "Fraud"
-   ],
-   "excerpt": "What FMCSA’s revised broker transparency proposal means for shippers, carriers, brokers and freight tech EXECUTIVE SUMMARY On December 10, 2026, FMCSA published a supplemental proposal (SNPRM) that rewrites its 2024 broker transparency plan. The focus has moved from broker margins to…",
-   "published": "2026-12-23T15:20:39+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589343",
-   "title": "Demand and tariff fears push Asia-US ocean container spot rates up 3% to $6,811",
-   "url": "https://www.freightwaves.com/news/demand-and-tariff-fears-push-asia-us-ocean-container-spot-rates-up-3-to-6811",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Rates",
-    "Tariffs",
-    "Ports/Rail"
-   ],
-   "excerpt": "Container shipping rates rose again on all four major trans-Pacific export lanes, SONAR data contributor Freightos said, as pre-Lunar New Year demand, tariff worries and port congestion lifted prices. Asia-U.S. West Coast prices rose 3% to $6,811 per forty-foot container while Asia-U.S.East Coast…",
-   "published": "2026-12-23T14:34:29+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589360",
-   "title": "WiseTech says Asia-North America ocean schedule reliability forecast plunges on capacity cuts",
-   "url": "https://www.freightwaves.com/news/wisetech-says-asia-north-america-ocean-schedule-reliability-forecast-plunges-on-capacity-cuts",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Capacity"
-   ],
-   "excerpt": "The Asia–North America trade lane has reached high risk in all three categories in the December ocean freight outlook from WiseTech Global. The rating covers capacity, on-time performance and transit time, so the overall risk is high. Carriers are planning less capacity, and the outlook says demand…",
-   "published": "2026-12-23T14:25:00+00:00"
   }
  ]
 }
