@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:08:40+00:00",
+ "updated": "2026-12-29T17:38:49+00:00",
  "items": [
   {
    "id": "https://landline.media/?p=105385",
@@ -53,6 +53,20 @@
    ],
    "excerpt": "United Parcel Service has asked a federal court to order bankrupt last-mile delivery company UniUni to hand over 170,000 e-commerce shipments held in shuttered sortation facilities since the company’s mid-December shutdown or permit access to recover the packages so they can be delivered by other…",
    "published": "2026-12-29T15:57:20+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589604",
+   "title": "Final number: diesel rose about $1.50/g over the course of 2026",
+   "url": "https://www.freightwaves.com/news/final-number-diesel-rose-about-1-50-g-over-the-course-of-2026",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Diesel"
+   ],
+   "excerpt": "The benchmark diesel price used for most fuel surcharges wrapped up 2026 with an increase of about $1.50/gallon over where it finished 2025. The Department of Energy/Energy Information Administration average weekly retail diesel price, published Tuesday but effective Monday, closed out the year at…",
+   "published": "2026-12-29T15:30:00+00:00"
   },
   {
    "id": "https://www.freightwaves.com/?p=589570",
@@ -1148,21 +1162,6 @@
    "tags": [],
    "excerpt": "Davidson Kempner Capital Management has made a strategic investment in Heniff Transportation Systems ( CCJ Top 250 , No. 62) as part of a comprehensive recapitalization, the companies announced Tuesday. The global investment management firm will invest alongside existing shareholder Olympus…",
    "published": "2026-12-23T11:46:20+00:00"
-  },
-  {
-   "id": "https://www.logisticsmgmt.com/article/november_intermodal_volumes_post_strong_annual_gains_reports_iana",
-   "title": "November intermodal volumes post strong annual gains, reports IANA",
-   "url": "https://www.logisticsmgmt.com/article/november_intermodal_volumes_post_strong_annual_gains_reports_iana",
-   "source": "Logistics Management",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "November intermodal volumes maintained strong sustained growth, according to data provided to LM by the Intermodal Association of North America (IANA). Total November volume, at 1,609,038 units, posted a 10.5% annual gain, topping October’s and September’s respective 6.4% and 6.1% increases, as…",
-   "published": "2026-12-23T11:40:00+00:00"
   }
  ]
 }
