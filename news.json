@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-30T16:32:12+00:00",
+ "updated": "2026-12-30T17:02:23+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=589665",
+   "title": "Police recover $400K in New Balance shoes near California railroad tracks",
+   "url": "https://www.freightwaves.com/news/police-recover-400k-in-new-balance-shoes-near-california-railroad-tracks",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "Police recovered approximately $400,000 worth of New Balance shoes near railroad tracks in Elk Grove, California. Someone reported suspicious activity . Responding officers discovered roughly 200 unopened boxes. Investigators believe those goods came from a passing train , according to the Dec.",
+   "published": "2026-12-30T16:09:15+00:00"
+  },
+  {
+   "id": "https://www.logisticsmgmt.com/article/trucking_execs_say_demand_levels_forecasts_are_somewhat_bullish_for_2027",
+   "title": "Trucking execs say demand levels forecasts are somewhat bullish for 2027",
+   "url": "https://www.logisticsmgmt.com/article/trucking_execs_say_demand_levels_forecasts_are_somewhat_bullish_for_2027",
+   "source": "Logistics Management",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Capacity"
+   ],
+   "excerpt": "After three years of soft trucking demand, trucking executives are touting 2027 as perhaps the year stronger calls for truck capacity actually take place. All this is music to the ears of carriers seeking to increase their percentage of dedicated freight in their networks.",
+   "published": "2026-12-30T15:10:00+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=589676",
    "title": "Reefer Capacity Is Breaking Away From Van, and Higher Rates Aren’t Bringing Trucks Back",
@@ -16,6 +45,22 @@
    ],
    "excerpt": "Carriers are rejecting nearly one in four contracted refrigerated loads heading into the new year, and while dry van tightened too in 2026, the two markets have been moving on very different tracks since spring, with reefer holding near or above 20% through the fall while van slipped back, a split…",
    "published": "2026-12-30T14:58:24+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589696",
+   "title": "FMC urged to modernize NVOCC rules for LCL shipping",
+   "url": "https://www.freightwaves.com/news/fmc-urged-to-modernize-nvocc-rules-for-lcl-shipping",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "Three of the largest legacy consolidators in U.S. ocean trade have asked the Federal Maritime Commission to modernize regulations to better fit how their business works . The Global Consolidators Working Group members are Econocaribe Consolidators, Inc., Shipco Transport Inc.",
+   "published": "2026-12-30T14:22:00+00:00"
   },
   {
    "id": "https://www.ccjdigital.com/16614460",
@@ -1075,51 +1120,6 @@
    ],
    "excerpt": "For truckers, broker transparency is about more than just knowing the rates. It can also help defend against cargo theft and freight fraud.",
    "published": "2026-12-23T17:03:30+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105334",
-   "title": "No English, no CDL? Ohio targets truck driver testing",
-   "url": "https://landline.media/no-english-no-cdl-ohio-targets-truck-driver-testing/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "Ohio lawmakers want English-only driver tests, tougher CDL rules and new penalties for cheating. Here’s what could change for truck drivers.",
-   "published": "2026-12-23T17:01:54+00:00"
-  },
-  {
-   "id": "https://www.dcvelocity.com/transportation/trucking/truckload-profit-margins-fell-24-from-2023-to-2025",
-   "title": "Truckload profit margins fell 24% from 2023 to 2025",
-   "url": "https://www.dcvelocity.com/transportation/trucking/truckload-profit-margins-fell-24-from-2023-to-2025",
-   "source": "DC Velocity",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "Gross profit margins among truckload carriers declined approximately 24% between 2023 and 2025, underscoring the importance of identifying performance gaps and controlling operating costs, according to an analysis from the Truckload Carriers Association (TCA).",
-   "published": "2026-12-23T16:48:10+00:00"
-  },
-  {
-   "id": "https://joc.com/article/booking-boost-sparks-carrier-rate-hike-moves-on-indian-westbound-trade-6344680",
-   "title": "Booking boost sparks carrier rate hike moves on Indian westbound trade",
-   "url": "https://joc.com/article/booking-boost-sparks-carrier-rate-hike-moves-on-indian-westbound-trade-6344680",
-   "source": "JOC",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Rates",
-    "Ports/Rail"
-   ],
-   "excerpt": "Forwarders believe the latest demand indicators present an opportunity for carriers to push rates at least $1,000 per container higher for bookings to North America and North Europe.",
-   "published": "2026-12-23T16:36:15+00:00"
   }
  ]
 }
