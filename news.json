@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:33:01+00:00",
+ "updated": "2026-12-30T16:32:12+00:00",
  "items": [
   {
    "id": "https://www.freightwaves.com/?p=589676",
@@ -45,6 +45,20 @@
    "tags": [],
    "excerpt": "There will probably never be another year for the brokerage community like 2026. A defense in lawsuits that worked for years was vanquished as a tool for the 3PL legal bar in a crushing 9-0 defeat before the Supreme Court. A merger of two publicly-traded brokers shocked the markets and drove home…",
    "published": "2026-12-30T12:00:00+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589677",
+   "title": "SSA Panama terminal handles record 3 million TEUs in 2026",
+   "url": "https://www.freightwaves.com/news/ssa-panama-terminal-handles-record-3-million-teus-in-2026",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "SSA Marine, the largest U.S.-based marine terminal operator , announced that its container facility in Colon, Panama , handled 3 million twenty foot equivalent units (TEUs) in 2026 as of early December. It is the first time the terminal has reached that figure.",
+   "published": "2026-12-30T11:02:00+00:00"
   },
   {
    "id": "https://www.ccjdigital.com/16614411",
@@ -1106,60 +1120,6 @@
    ],
    "excerpt": "Forwarders believe the latest demand indicators present an opportunity for carriers to push rates at least $1,000 per container higher for bookings to North America and North Europe.",
    "published": "2026-12-23T16:36:15+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589285",
-   "title": "Freightos shareholders reject founder’s board challenge, though each proposal drew 30%-plus support",
-   "url": "https://www.freightwaves.com/news/freightos-shareholders-reject-founders-board-challenge-though-each-proposal-drew-30-plus-support",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "Freightos shareholders rejected a series of proposals from company founder and former CEO Zvi Schreiber to change the company’s board and redirect its business strategy , leaving Chairman Udo Lange and the company’s current leadership in place. At its annual general meeting on Dec.",
-   "published": "2026-12-23T16:22:18+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589359",
-   "title": "Hub Group stock sinks 20% as auditor EY exits amid accounting turmoil",
-   "url": "https://www.freightwaves.com/news/hub-group-stock-sinks-20-as-auditor-ey-exits-amid-accounting-turmoil",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "Hub Group was notified last week that accounting firm Ernst & Young (EY) will not stand for reappointment as the company’s independent auditor of its 2026 financial statements, according to a Tuesday evening filing with the Securities and Exchange Commission.",
-   "published": "2026-12-23T16:09:02+00:00"
-  },
-  {
-   "id": "https://www.truckingdive.com/news/hub-group-accounting-firm-ernst-young-to-step-down/886679/",
-   "title": "Hub Group accounting firm Ernst & Young to step down",
-   "url": "https://www.truckingdive.com/news/hub-group-accounting-firm-ernst-young-to-step-down/886679/",
-   "source": "Trucking Dive",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "Matters related to the transportation and logistics firm’s investigation into accounting missteps factored into its decision to end a longstanding relationship as the company’s auditor, per a filing a securities filing.",
-   "published": "2026-12-23T16:03:00+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105329",
-   "title": "New year, new permits: Carriers need to get moving on UCR, IFTA and more",
-   "url": "https://landline.media/new-year-new-permits-carriers-need-to-get-moving-on-ucr-ifta-and-more/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "Time is running out for carriers to get their paperwork and permits in order for 2027. Here’s what you need to know to stay compliant.",
-   "published": "2026-12-23T15:55:13+00:00"
   }
  ]
 }

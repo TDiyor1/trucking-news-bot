@@ -1,4 +1,19 @@
 {
  "last_digest": "2026-12-30",
- "queue": []
+ "queue": [
+  {
+   "id": "https://www.freightwaves.com/?p=589677",
+   "title": "SSA Panama terminal handles record 3 million TEUs in 2026",
+   "url": "https://www.freightwaves.com/news/ssa-panama-terminal-handles-record-3-million-teus-in-2026",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "SSA Marine, the largest U.S.-based marine terminal operator , announced that its container facility in Colon, Panama , handled 3 million twenty foot equivalent units (TEUs) in 2026 as of early December. It is the first time the terminal has reached that figure.",
+   "published": "2026-12-30T11:02:00+00:00"
+  }
+ ]
 }
