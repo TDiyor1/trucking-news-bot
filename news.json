@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:32:41+00:00",
+ "updated": "2026-12-30T19:02:29+00:00",
  "items": [
   {
    "id": "https://joc.com/article/overperforming-us-freight-market-needs-2027-volume-growth-analyst-6347053",
@@ -14,6 +14,65 @@
    ],
    "excerpt": "While 2026 was set to become the most profitable year for domestic trucking firms since 2022, the shift in pricing power towards carriers far exceeded expectations, writes Jason Miller.",
    "published": "2026-12-30T18:19:14+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=105409",
+   "title": "Freight report: What can truckers expect in 2027?",
+   "url": "https://landline.media/freight-report-what-can-truckers-expect-in-2027/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "One of the worst freight market recessions materialized in 2026. What will 2027 bring for truckers?",
+   "published": "2026-12-30T18:18:25+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589707",
+   "title": "Small brands, individuals fear shipping losses as UniUni liquidation proceeds",
+   "url": "https://www.freightwaves.com/news/small-brands-individuals-fear-shipping-losses-as-uniuni-liquidation-proceeds",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "The list of victims harmed by the pre-Christmas collapse of UniUni is varied and long, with many individuals and small businesses still desperately trying to track down stranded shipments as proceedings to liquidate the last-mile delivery company’s assets move forward in Canada and the United…",
+   "published": "2026-12-30T18:13:37+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=105405",
+   "title": "Time to cash in on this year’s OOIDA scholarship",
+   "url": "https://landline.media/time-to-cash-in-on-this-years-ooida-scholarship/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [],
+   "excerpt": "The deadline for the OOIDA Mary Johnston Scholarship is just over one month away. Submit your applications now.",
+   "published": "2026-12-30T18:13:24+00:00"
+  },
+  {
+   "id": "https://landline.media/?p=105400",
+   "title": "New name, same commitment: OOIDA updates testing program",
+   "url": "https://landline.media/new-name-same-commitment-ooida-updates-drug-and-alcohol-testing-program/",
+   "source": "Land Line",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "For nearly 30 years, OOIDA has helped carriers navigate drug and alcohol testing regulations. The program is getting a new look.",
+   "published": "2026-12-30T18:11:18+00:00"
   },
   {
    "id": "https://www.freightwaves.com/?p=589665",
@@ -1047,49 +1106,6 @@
    ],
    "excerpt": "A cargo theft investigation in Pennsylvania turned deadly after a police chase ended in a head-on crash. Here’s what we know.",
    "published": "2026-12-23T19:48:35+00:00"
-  },
-  {
-   "id": "https://www.supplychaindive.com/news/tariffs-war-and-automation-a-visual-look-at-2026-supply-chains/886613/",
-   "title": "Tariffs, war and automation: A visual look at 2026 supply chains",
-   "url": "https://www.supplychaindive.com/news/tariffs-war-and-automation-a-visual-look-at-2026-supply-chains/886613/",
-   "source": "Supply Chain Dive",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "Fuel volatility, changes to U.S. trade policy and inventory management tactics were among the topics dominating headlines this year.",
-   "published": "2026-12-23T18:56:00+00:00"
-  },
-  {
-   "id": "https://www.ttnews.com/articles/trucker-toll-hikes-2027",
-   "title": "Truckers face toll increases of up to 30% in 2027",
-   "url": "https://www.ttnews.com/articles/trucker-toll-hikes-2027",
-   "source": "Transport Topics",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Rates"
-   ],
-   "excerpt": "Truckers will face toll increases of up to 30% on some highways beginning in January, with higher rates taking effect on freight corridors in several states.",
-   "published": "2026-12-23T18:50:17+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589386",
-   "title": "Weekly US rail traffic jumps 11.3% as coal and metals surge",
-   "url": "https://www.freightwaves.com/news/weekly-us-rail-traffic-jumps-11-3-as-coal-and-metals-surge",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "Traffic on U.S. railroads increased 11.3% from a year earlier for the week ending Dec. 19, as Association of American Railroads’ data showed strong gains in both carloads and intermodal. Total carloads rose 13.3% from the same week in 2025. Intermodal containers and trailers were higher by 9.8%.…",
-   "published": "2026-12-23T18:33:00+00:00"
   }
  ]
 }
