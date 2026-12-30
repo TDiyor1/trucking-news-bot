@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-30T21:39:30+00:00",
+ "updated": "2026-12-30T22:09:50+00:00",
  "items": [
+  {
+   "id": "https://www.ccjdigital.com/16614512",
+   "title": "DOL joint-employer rule clarifies safety vetting lines for freight brokers, carriers",
+   "url": "https://www.ccjdigital.com/regulations/safety-compliance/article/16614512/dol-jointemployer-rule-freight-broker-carrier-guide",
+   "source": "CCJ",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "A Labor Department rule establishing federal joint-employer standards gives freight brokers and motor carriers clearer guardrails on when contractual safety oversight crosses the line into shared legal responsibility for drivers—a distinction that's taken on additional weight after a l andmark U.S.…",
+   "published": "2026-12-30T21:41:59+00:00"
+  },
   {
    "id": "https://landline.media/?p=105425",
    "title": "Cargo theft incident linked to $1.27M scheme across six states",
@@ -1149,19 +1164,6 @@
    ],
    "excerpt": "CloudTrucks is repositioning itself as a trucking software provider, unveiling an AI-powered fleet management platform Wednesday amid continued uncertainty surrounding its motor carrier operations and owner-operator network. The venture capital-backed FreightTech company announced the launch of the…",
    "published": "2026-12-24T00:42:44+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16582842",
-   "title": "A steel distributor's tech journey to private fleet",
-   "url": "https://www.ccjdigital.com/technology/asset-tracking-management/article/16582842/steel-pipe-supply-builds-private-fleet-with-help-from-tech",
-   "source": "CCJ",
-   "audience": [
-    "Carrier",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "Kansas-based Steel & Pipe Supply Company used a 3PL for years to distribute its carbon steel products, but that model didn’t give the company the control it needed to perform as well as it would’ve liked. The company found that the 3PLs’ equipment was often not optimized for its freight and offered…",
-   "published": "2026-12-23T21:50:09+00:00"
   }
  ]
 }
