@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:29:04+00:00",
+ "updated": "2026-12-31T21:16:38+00:00",
  "items": [
   {
    "id": "https://www.freightwaves.com/?p=589762",
@@ -35,6 +35,20 @@
    "id": "https://joc.com/article/capacity-in-spotlight-ahead-of-us-ocean-contact-talks-6347619",
    "title": "Capacity in spotlight ahead of US ocean contact talks",
    "url": "https://joc.com/article/capacity-in-spotlight-ahead-of-us-ocean-contact-talks-6347619",
+   "source": "JOC",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Capacity"
+   ],
+   "excerpt": "The prospect of industry-wide overcapacity may shift some power back to cargo owners, but analysts warn not to bank on excess supply in the trans-Pacific in 2027.",
+   "published": "2026-12-31T18:29:14+00:00"
+  },
+  {
+   "id": "https://joc.com/article/capacity-in-spotlight-ahead-of-us-ocean-contract-talks-6347619",
+   "title": "Capacity in spotlight ahead of US ocean contract talks",
+   "url": "https://joc.com/article/capacity-in-spotlight-ahead-of-us-ocean-contract-talks-6347619",
    "source": "JOC",
    "audience": [
     "Shipper"
@@ -1156,21 +1170,6 @@
    ],
    "excerpt": "Federal prosecutors accuse 15 people of participating in cargo theft conspiracies involving more than $13 million in stolen and targeted merchandise. Actual losses exceeded $8.2 million, while attempted thefts involved at least another $5.2 million. Crews allegedly targeted warehouses,…",
    "published": "2026-12-28T14:12:55+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589479",
-   "title": "Port of New York and New Jersey awards $126M contract for bulk cargo rebuild project",
-   "url": "https://www.freightwaves.com/news/port-of-new-york-and-new-jersey-awards-126m-contract-for-bulk-cargo-rebuild-project",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper"
-   ],
-   "tags": [
-    "Capacity",
-    "Ports/Rail"
-   ],
-   "excerpt": "The Port Authority of New York and New Jersey has awarded a $126 million design-build contract to replace a disused wharf with a modern structure to handle the heaviest bulk cargo loads. Construction of the renovated Berth 10/12 by Walsh Construction Company II LLC will restore the wharf — shut…",
-   "published": "2026-12-28T12:27:00+00:00"
   }
  ]
 }
