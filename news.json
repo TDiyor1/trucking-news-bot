@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-31T09:19:05+00:00",
+ "updated": "2026-12-31T12:27:48+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=589700",
+   "title": "New joint employer rule at Labor restores standard from Trump 45",
+   "url": "https://www.freightwaves.com/news/new-joint-employer-rule-at-labor-restores-standard-from-trump-45",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation",
+    "Ports/Rail"
+   ],
+   "excerpt": "The Department of Labor has finalized its rule on determining whether there is a joint employer relationship governing an employee, flipping back to standards in place during the first Trump administration that were later withdrawn by the Biden administration.",
+   "published": "2026-12-31T12:00:00+00:00"
+  },
   {
    "id": "https://www.ccjdigital.com/16614467",
    "title": "Diesel average hits record $5.19 a gallon in 2026 before late-year retreat",
@@ -1139,32 +1156,6 @@
    ],
    "excerpt": "Trucking news and briefs for Friday, Dec. 25, 2026: Schneider touts first-year success of Fast Track intermodal service Schneider National ( CCJ Top 250 , No. 7) is highlighting strong performance from the first year of its Fast Track intermodal service.",
    "published": "2026-12-25T06:23:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589377",
-   "title": "Anti-trafficking push by CVSA on passengers open for FMCSA comments",
-   "url": "https://www.freightwaves.com/news/anti-trafficking-push-by-cvsa-on-passengers-open-for-fmcsa-comments",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Regulation"
-   ],
-   "excerpt": "An initiative by the Commercial Vehicle Safety Alliance to require proof of authorization to ride as a passenger in a commercial motor vehicle has led the Federal Motor Carrier Safety Administration to open the issue for comments. At the heart of the request is the issue of trafficking.",
-   "published": "2026-12-24T12:00:00+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16582500",
-   "title": "A tool built for one carrier's bids is now open for business",
-   "url": "https://www.ccjdigital.com/business/article/16582500/bidright-helps-carriers-speed-up-freight-bid-pricing",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "What began as an application in an Excel spreadsheet is now a standalone platform that helps carriers price bids faster. Nussbaum Technology officially launched BidRight, ending a year of early access in which carriers put the bid automation and pricing intelligence platform through its paces.",
-   "published": "2026-12-24T11:51:43+00:00"
   }
  ]
 }
