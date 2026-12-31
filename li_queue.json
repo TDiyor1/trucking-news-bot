@@ -1,4 +1,19 @@
 {
  "last_digest": "2026-12-31",
- "queue": []
+ "queue": [
+  {
+   "id": "https://joc.com/article/capacity-in-spotlight-ahead-of-us-ocean-contact-talks-6347619",
+   "title": "Capacity in spotlight ahead of US ocean contact talks",
+   "url": "https://joc.com/article/capacity-in-spotlight-ahead-of-us-ocean-contact-talks-6347619",
+   "source": "JOC",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Capacity"
+   ],
+   "excerpt": "The prospect of industry-wide overcapacity may shift some power back to cargo owners, but analysts warn not to bank on excess supply in the trans-Pacific in 2027.",
+   "published": "2026-12-31T18:29:14+00:00"
+  }
+ ]
 }

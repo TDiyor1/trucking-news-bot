@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-31T18:18:44+00:00",
+ "updated": "2026-12-31T18:48:49+00:00",
  "items": [
+  {
+   "id": "https://joc.com/article/capacity-in-spotlight-ahead-of-us-ocean-contact-talks-6347619",
+   "title": "Capacity in spotlight ahead of US ocean contact talks",
+   "url": "https://joc.com/article/capacity-in-spotlight-ahead-of-us-ocean-contact-talks-6347619",
+   "source": "JOC",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Capacity"
+   ],
+   "excerpt": "The prospect of industry-wide overcapacity may shift some power back to cargo owners, but analysts warn not to bank on excess supply in the trans-Pacific in 2027.",
+   "published": "2026-12-31T18:29:14+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=589752",
    "title": "FMCSA loses key figure in fight against trucking fraud",
@@ -1154,21 +1168,6 @@
    ],
    "excerpt": "Transportation professionals expect artificial intelligence to play a prominent role in managing traffic signals within the next few years, even as agencies weigh cybersecurity risks, funding constraints and coordination challenges, according to the 2026 Transportation Professional Survey released…",
    "published": "2026-12-28T07:13:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589434",
-   "title": "Borderlands Mexico: US risks alienating key trade partners",
-   "url": "https://www.freightwaves.com/news/borderlands-mexico-us-risks-alienating-key-trade-partners",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Tariffs"
-   ],
-   "excerpt": "Borderlands Mexico is a weekly rundown of developments in the world of United States-Mexico cross-border trucking and trade. This week in Borderlands Mexico: US risks alienating key trade partners; Vehicle traffic at Mexican ports falls 7.9% in November; and Mexico’s export manufacturing employment…",
-   "published": "2026-12-27T12:00:00+00:00"
   }
  ]
 }
