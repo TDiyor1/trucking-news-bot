@@ -1,6 +1,21 @@
 {
- "updated": "2026-12-31T21:16:38+00:00",
+ "updated": "2026-12-31T21:46:39+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=589766",
+   "title": "C.H. Robinson: 2027 insurance increases limited despite courtroom setbacks",
+   "url": "https://www.freightwaves.com/news/c-h-robinson-2027-insurance-increases-limited-despite-courtroom-setbacks",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Rates"
+   ],
+   "excerpt": "True to what C.H. Robinson executives have been saying for months–that the double whammy of Montgomery vs. Caribe Transport II and the Lipe vs. Lupus Superior verdict was not going to have a major impact on the company’s insurance rates–the 3PL has publicly announced that it is satisfied with the…",
+   "published": "2026-12-31T21:21:23+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=589762",
    "title": "Gofo redelivers 50% of abandoned UniUni packages requested by retailers",
@@ -1154,22 +1169,6 @@
    "tags": [],
    "excerpt": "Parcel carrier UniUni’s collapse 10 days before Christmas was not simply due to financial pressures, but the result of a conspiracy with rival Gofo to divide the U.S. and Canadian markets, eliminate competition and grab market power, an UniUni investor has alleged in a new lawsuit.",
    "published": "2026-12-28T15:07:14+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589443",
-   "title": "$13M cargo theft case reveals how crews targeted trucks with drivers behind the wheel",
-   "url": "https://www.freightwaves.com/news/13m-cargo-theft-case-reveals-how-crews-targeted-trucks-with-drivers-behind-the-wheel",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [
-    "Fraud"
-   ],
-   "excerpt": "Federal prosecutors accuse 15 people of participating in cargo theft conspiracies involving more than $13 million in stolen and targeted merchandise. Actual losses exceeded $8.2 million, while attempted thefts involved at least another $5.2 million. Crews allegedly targeted warehouses,…",
-   "published": "2026-12-28T14:12:55+00:00"
   }
  ]
 }
