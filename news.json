@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-31T01:57:07+00:00",
+ "updated": "2026-12-31T09:19:05+00:00",
  "items": [
+  {
+   "id": "https://www.ccjdigital.com/16614467",
+   "title": "Diesel average hits record $5.19 a gallon in 2026 before late-year retreat",
+   "url": "https://www.ccjdigital.com/economic-trends/indicators/article/16614467/diesel-average-hits-record-519-a-gallon-in-2026-before-lateyear-retreat",
+   "source": "CCJ",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Diesel"
+   ],
+   "excerpt": "Trucking news and briefs for Thursday, Dec. 31, 2026: Diesel closes 2026 under $5 after record-breaking year of volatility The average U.S. retail price of diesel fuel finished 2026 at $4.71 a gallon, capping a turbulent year that saw prices shatter all-time records before retreating steadily…",
+   "published": "2026-12-31T09:14:00+00:00"
+  },
+  {
+   "id": "https://theloadstar.com/?p=330472",
+   "title": "Forwarders warned over customs liability as US enforcement bites",
+   "url": "https://theloadstar.com/forwarders-warned-over-customs-liability-as-us-enforcement-bites/",
+   "source": "The Loadstar",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "Amid intensifying customs enforcement, which has seen BMW hit with a $24m settlement, lawyers have warned forwarders and customs brokers to independently verify information supplied by importers and overseas manufacturers, rather than rely on customer assurances.",
+   "published": "2026-12-31T09:00:37+00:00"
+  },
   {
    "id": "https://www.ccjdigital.com/16614512",
    "title": "DOL joint-employer rule clarifies safety vetting lines for freight brokers, carriers",
@@ -1136,20 +1165,6 @@
    "tags": [],
    "excerpt": "What began as an application in an Excel spreadsheet is now a standalone platform that helps carriers price bids faster. Nussbaum Technology officially launched BidRight, ending a year of early access in which carriers put the bid automation and pricing intelligence platform through its paces.",
    "published": "2026-12-24T11:51:43+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16582815",
-   "title": "Truck tonnage on pace for best year-over-year gain since 2022",
-   "url": "https://www.ccjdigital.com/economic-trends/article/16582815/truck-tonnage-on-pace-for-best-yearoveryear-gain-since-2022",
-   "source": "CCJ",
-   "audience": [
-    "Carrier",
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "Trucking news and briefs for Thursday, Dec. 24, 2026: Truck tonnage on pace for best year-over-year performance since ‘22 The amount of freight hauled by trucks in November increased 1.1% in November after falling 1.7% in October, according to the American Trucking Associations’ monthly For-Hire…",
-   "published": "2026-12-24T06:22:00+00:00"
   }
  ]
 }
