@@ -1,6 +1,65 @@
 {
- "updated": "2026-12-31T12:27:48+00:00",
+ "updated": "2026-12-31T16:49:02+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=589752",
+   "title": "FMCSA loses key figure in fight against trucking fraud",
+   "url": "https://www.freightwaves.com/news/fmcsa-loses-key-figure-in-fight-against-trucking-fraud",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier"
+   ],
+   "tags": [
+    "Regulation",
+    "Fraud"
+   ],
+   "excerpt": "Ken Riddle, the Federal Motor Carrier Safety Administration official who spearheaded one of the most significant overhauls of the federal trucking registration system in decades, is reportedly retiring Thursday. Riddle, director of FMCSA’s Office of Registration, is retiring after more than 40…",
+   "published": "2026-12-31T15:23:40+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589748",
+   "title": "TQL backed by appellate court in transparency fight with Pink Cheetah",
+   "url": "https://www.freightwaves.com/news/tql-backed-by-appellate-court-in-transparency-fight-with-pink-cheetah",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Broker"
+   ],
+   "tags": [
+    "Regulation"
+   ],
+   "excerpt": "Not even a week after the Federal Motor Carrier Safety Administration revealed its proposed rule on broker transparency , Total Quality Logistics (TQL) won another victory over the issue of whether it was required to disclose a raft of data to a carrier it hired. The U.S.",
+   "published": "2026-12-31T14:56:37+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589740",
+   "title": "Nasdaq grants Hub Group conditional extension on overdue filings",
+   "url": "https://www.freightwaves.com/news/nasdaq-grants-hub-group-conditional-extension-on-overdue-filings",
+   "source": "FreightWaves",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Ports/Rail"
+   ],
+   "excerpt": "Hub Group announced it received an extension from Nasdaq to complete its delayed financial filings and that its shares will continue to be listed on the exchange through the process. The intermodal and logistics provider has been working since February to correct an accounting error and restate…",
+   "published": "2026-12-31T13:27:13+00:00"
+  },
+  {
+   "id": "https://www.freightwaves.com/?p=589710",
+   "title": "Trucking company owner collected $4.75 million for shipments that never happened",
+   "url": "https://www.freightwaves.com/news/trucking-company-owner-collected-4-75-million-for-shipments-that-never-happened",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Fraud"
+   ],
+   "excerpt": "A South Carolina trucking company collected approximately $4.75 million for shipments that never happened . Federal prosecutors identified fraudulent billing involving a driver who had already died. Another individual no longer worked there. A third had never driven commercially.",
+   "published": "2026-12-31T12:27:11+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=589700",
    "title": "New joint employer rule at Labor restores standard from Trump 45",
@@ -1110,52 +1169,6 @@
    ],
    "excerpt": "Borderlands Mexico is a weekly rundown of developments in the world of United States-Mexico cross-border trucking and trade. This week in Borderlands Mexico: US risks alienating key trade partners; Vehicle traffic at Mexican ports falls 7.9% in November; and Mexico’s export manufacturing employment…",
    "published": "2026-12-27T12:00:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589428",
-   "title": "Parcel carrier UniUni ceases Canada operations, completing collapse",
-   "url": "https://www.freightwaves.com/news/parcel-carrier-uniuni-ceases-canada-operations-completing-collapse",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Tariffs",
-    "Capacity"
-   ],
-   "excerpt": "UniUni, by all indications, has shut down parcel delivery operations in Canada one week after exiting the U.S. market. Despite plans to focus on its mature Canadian network, the company quickly ran out of money when it was unable to secure additional financing amid shrinking demand for its service.…",
-   "published": "2026-12-26T18:37:53+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16542104",
-   "title": "Are purpose-built trailers the next frontier for electric freight?",
-   "url": "https://www.ccjdigital.com/alternative-power/battery-electric/article/16542104/how-lightweight-semitrailers-solve-electric-truck-payload-limits",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Diesel",
-    "Tech"
-   ],
-   "excerpt": "Transport companies transitioning to battery-electric semis face an expensive tradeoff: heavy battery packs eat into the vehicle’s permissible payload, forcing operators to haul smaller loads. Yes, there's a 2,000 pound exemption but that doesn't change the math: electric trucks are at least a ton…",
-   "published": "2026-12-25T07:08:00+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16582857",
-   "title": "Schneider touts first-year success of Fast Track intermodal program",
-   "url": "https://www.ccjdigital.com/business/article/16582857/schneider-touts-firstyear-success-of-fast-track-intermodal-program",
-   "source": "CCJ",
-   "audience": [
-    "Carrier",
-    "Shipper"
-   ],
-   "tags": [
-    "Ports/Rail"
-   ],
-   "excerpt": "Trucking news and briefs for Friday, Dec. 25, 2026: Schneider touts first-year success of Fast Track intermodal service Schneider National ( CCJ Top 250 , No. 7) is highlighting strong performance from the first year of its Fast Track intermodal service.",
-   "published": "2026-12-25T06:23:00+00:00"
   }
  ]
 }
