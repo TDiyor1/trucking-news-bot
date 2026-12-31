@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-31T19:48:54+00:00",
+ "updated": "2026-12-31T20:29:04+00:00",
  "items": [
+  {
+   "id": "https://www.freightwaves.com/?p=589762",
+   "title": "Gofo redelivers 50% of abandoned UniUni packages requested by retailers",
+   "url": "https://www.freightwaves.com/news/gofo-redelivers-50-of-abandoned-uniuni-packages-requested-by-retailers",
+   "source": "FreightWaves",
+   "audience": [
+    "Carrier",
+    "Shipper"
+   ],
+   "tags": [
+    "Capacity"
+   ],
+   "excerpt": "Last-mile delivery company Gofo said it has delivered more than 50% of the packages retrieved from shuttered UniUni facilities after being delegated a week ago as the shipping custodian for the bankrupt parcel carrier’s undelivered parcels For packages still stuck at UniUni facilities, Gofo is…",
+   "published": "2026-12-31T20:01:59+00:00"
+  },
+  {
+   "id": "https://joc.com/article/east-coast-ports-expect-to-bounce-back-after-uneven-2026-6347573",
+   "title": "East Coast ports expect to bounce back after uneven 2026",
+   "url": "https://joc.com/article/east-coast-ports-expect-to-bounce-back-after-uneven-2026-6347573",
+   "source": "JOC",
+   "audience": [
+    "Shipper"
+   ],
+   "tags": [
+    "Tariffs",
+    "Ports/Rail"
+   ],
+   "excerpt": "Container gateways on the US East Coast expect imports to rebound this year after an up and down 2026.",
+   "published": "2026-12-31T20:00:00+00:00"
+  },
   {
    "id": "https://joc.com/article/capacity-in-spotlight-ahead-of-us-ocean-contact-talks-6347619",
    "title": "Capacity in spotlight ahead of US ocean contact talks",
@@ -1141,33 +1171,6 @@
    ],
    "excerpt": "The Port Authority of New York and New Jersey has awarded a $126 million design-build contract to replace a disused wharf with a modern structure to handle the heaviest bulk cargo loads. Construction of the renovated Berth 10/12 by Walsh Construction Company II LLC will restore the wharf — shut…",
    "published": "2026-12-28T12:27:00+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589453",
-   "title": "Denmark forwarder gets regulatory OK to acquire OIA Global of US in its largest-ever deal",
-   "url": "https://www.freightwaves.com/news/denmark-forwarder-gets-regulatory-ok-to-acquire-oia-global-of-us-in-its-largest-ever-deal",
-   "source": "FreightWaves",
-   "audience": [
-    "Shipper",
-    "Broker"
-   ],
-   "tags": [],
-   "excerpt": "Freight forwarder Scan Global Logistics of Denmark announced it has secured regulatory approvals for its agreement to acquire OIA Global, a Portland, Ore.-based provider of end-to-end supply chain and logistics solutions. SGL called it the largest investment in its history, and said the deal would…",
-   "published": "2026-12-28T11:00:00+00:00"
-  },
-  {
-   "id": "https://www.ccjdigital.com/16542352",
-   "title": "Survey: 94% see AI taking over traffic signal timing as cybersecurity concerns rise",
-   "url": "https://www.ccjdigital.com/technology/artificial-intelligence/article/16542352/ai-traffic-signals-cybersecurity-2026-survey-results",
-   "source": "CCJ",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [
-    "Tech"
-   ],
-   "excerpt": "Transportation professionals expect artificial intelligence to play a prominent role in managing traffic signals within the next few years, even as agencies weigh cybersecurity risks, funding constraints and coordination challenges, according to the 2026 Transportation Professional Survey released…",
-   "published": "2026-12-28T07:13:00+00:00"
   }
  ]
 }
