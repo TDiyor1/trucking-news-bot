@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-31T22:50:23+00:00",
+ "updated": "2027-01-01T03:45:38+00:00",
  "items": [
+  {
+   "id": "https://www.supplychaindive.com/news/us-to-install-15-tariff-on-refined-copper-starting-jan-1/886822/",
+   "title": "US to install 15% tariff on refined copper starting Jan. 1",
+   "url": "https://www.supplychaindive.com/news/us-to-install-15-tariff-on-refined-copper-starting-jan-1/886822/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs",
+    "Ports/Rail"
+   ],
+   "excerpt": "The levy, which will increase to 30% in 2028, is the latest step the White House is taking to address overreliance on imports of the metal, per a proclamation signed Wednesday.",
+   "published": "2027-01-01T00:43:00+00:00"
+  },
+  {
+   "id": "https://www.supplychaindive.com/news/trump-hikes-tariffs-on-cars-auto-parts-from-canada/886823/",
+   "title": "Trump hikes tariffs on cars, auto parts from Canada",
+   "url": "https://www.supplychaindive.com/news/trump-hikes-tariffs-on-cars-auto-parts-from-canada/886823/",
+   "source": "Supply Chain Dive",
+   "audience": [
+    "Shipper",
+    "Broker"
+   ],
+   "tags": [
+    "Tariffs"
+   ],
+   "excerpt": "The president said he would increase levies to 35% on passenger vehicles and auto parts from the U.S.’ northern neighbor in a proclamation signed Thursday.",
+   "published": "2026-12-31T23:24:49+00:00"
+  },
   {
    "id": "https://www.freightwaves.com/?p=589766",
    "title": "C.H. Robinson: 2027 insurance increases limited despite courtroom setbacks",
@@ -1145,30 +1176,6 @@
    "tags": [],
    "excerpt": "Every license plate reader scan can add to a truck’s travel history. See why lawmakers are fighting over who can track, store and use that data.",
    "published": "2026-12-28T17:28:14+00:00"
-  },
-  {
-   "id": "https://landline.media/?p=105356",
-   "title": "Work ethic, character set 2026 Pilot Road Warrior winner apart",
-   "url": "https://landline.media/work-ethic-character-set-2026-pilot-road-warrior-winner-apart/",
-   "source": "Land Line",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "The Pilot Road Warrior contest honors professional drivers who go the extra mile. Read about this year’s winner.",
-   "published": "2026-12-28T17:23:57+00:00"
-  },
-  {
-   "id": "https://www.freightwaves.com/?p=589464",
-   "title": "Failed parcel carrier UniUni schemed with Gofo to curb competition, suit claims",
-   "url": "https://www.freightwaves.com/news/failed-parcel-carrier-uniuni-schemed-with-gofo-to-curb-competition-suit-claims",
-   "source": "FreightWaves",
-   "audience": [
-    "Carrier"
-   ],
-   "tags": [],
-   "excerpt": "Parcel carrier UniUni’s collapse 10 days before Christmas was not simply due to financial pressures, but the result of a conspiracy with rival Gofo to divide the U.S. and Canadian markets, eliminate competition and grab market power, an UniUni investor has alleged in a new lawsuit.",
-   "published": "2026-12-28T15:07:14+00:00"
   }
  ]
 }
